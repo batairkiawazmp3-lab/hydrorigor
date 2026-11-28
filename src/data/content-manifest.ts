@@ -401,6 +401,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['samarakoon-lettuce-ec-ph-tipburn-2020', 'anderson-butterhead-ph-alkalinity-2017', 'uky-hydroponic-lettuce', 'purdue-lettuce-ec-ho309', 'aces-greenhouse-lettuce-anr2903', 'vt-nft-systems', 'ifas-lettuce-small-systems', 'osu-ph-ec-guide', 'kratky-noncirculating-lettuce', 'wortman-ec-ph-ebb-flow-2015', 'egro-lettuce-tipburn-2023'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 54,
+    collection: 'articles',
+    category: 'nutrients',
+    title: 'Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes',
+    route: 'hydroponic-tomato-ph-ec',
+    primaryIntent: 'informational',
+    primaryTopic: 'ph for hydroponic tomatoes',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['ifas-hydroponic-tomato-formulation', 'tennessee-fruiting-crops', 'ua-ceac-tomato-nutrition', 'ramut-tomato-ph-struvite-2025', 'li-stanghellini-challa-tomato-ec-2001', 'wu-kubota-tomato-high-ec-lycopene-2008', 'wu-buck-kubota-tomato-ec-cultivars-2004', 'horttech-tomato-ec-gas-exchange-2008', 'dunn-nattrass-tomato-nutrient-strategy-2024', 'ohio-state-tomato-nutrient-solution', 'aces-greenhouse-tomato-anr2955', 'msstate-tomato-ph', 'osu-ph-ec-guide', 'uky-monitoring-ph-ec', 'ifas-perlite-tomato-cucumber-hs169', 'mu-nutrient-solutions', 'psu-plant-nutrition', 'msstate-blossom-end-rot', 'msu-calibrate-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

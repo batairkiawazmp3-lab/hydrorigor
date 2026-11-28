@@ -143,7 +143,8 @@ impressions in 28 days).
         ~~ID 51 `/crops/hydroponic-strawberry-yield/`~~ (published 2026-11-27, "Hydroponic Strawberry Yield per Plant: Varieties & Light").
         ~~ID 52 `/crops/hydroponic-strawberry-nutrient-schedule/`~~ (published 2026-11-27, "Hydroponic Strawberry Nutrient Schedule: EC & pH by Stage").
         ~~ID 53 `/nutrients-water/hydroponic-lettuce-ph-ec/`~~ (published 2026-11-28, "Hydroponic Lettuce pH & EC: Targets, ppm & Fixes").
-        Next: ID 54 (see `docs/research/PHASE2_CONTENT_PLAN.md`).
+        ~~ID 54 `/nutrients-water/hydroponic-tomato-ph-ec/`~~ (published 2026-11-28, "Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes").
+        Next: ID 55 (see `docs/research/PHASE2_CONTENT_PLAN.md`).
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the
