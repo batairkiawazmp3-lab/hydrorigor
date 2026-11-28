@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">High EC for tomatoes: gains and costs</title>
+  <desc id="d">What raising tomato EC from about 2 to 4.5 mS/cm does. Gains: soluble solids up 12 to 23 percent and lycopene up 34 to 85 percent versus EC 2.6 in four varieties; lycopene up 30 to 40 percent in Durinta versus EC 2.3 (University of Arizona). Costs: marketable yield down 5.1 percent for each mS/cm above 2 and fruit weight down 3.8 percent per unit, with fruit number unchanged (Wageningen); leaf transpiration down 29 percent in young plants at EC 8.4 (Arizona).</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">High EC: flavor vs size</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Trial results; mS/cm</text>
+    <rect x="20" y="120" width="600" height="358" rx="16" fill="#DCEBE2"/>
+    <text x="44" y="168" font-size="26" font-weight="800" fill="#0E1A14">Gains at EC 4.5</text>
+    <text x="44" y="220" font-size="28" font-weight="800" fill="#0E1A14">Soluble solids +12–23%</text>
+    <text x="44" y="254" font-size="20" fill="#3F5248">°Brix, four varieties vs EC 2.6 (Arizona)</text>
+    <text x="44" y="316" font-size="28" font-weight="800" fill="#0E1A14">Lycopene +34–85%</text>
+    <text x="44" y="350" font-size="20" fill="#3F5248">Four varieties vs EC 2.6 (Arizona)</text>
+    <text x="44" y="412" font-size="28" font-weight="800" fill="#0E1A14">Lycopene +30–40%</text>
+    <text x="44" y="446" font-size="20" fill="#3F5248">'Durinta' vs EC 2.3 (Arizona)</text>
+    <rect x="20" y="502" width="600" height="358" rx="16" fill="#F6E1DA"/>
+    <text x="44" y="550" font-size="26" font-weight="800" fill="#0E1A14">Costs</text>
+    <text x="44" y="602" font-size="28" font-weight="800" fill="#0E1A14">Yield −5.1% per unit</text>
+    <text x="44" y="636" font-size="20" fill="#3F5248">Per mS/cm above 2 (Wageningen)</text>
+    <text x="44" y="698" font-size="28" font-weight="800" fill="#0E1A14">Fruit weight −3.8%</text>
+    <text x="44" y="732" font-size="20" fill="#3F5248">Per unit; fruit number unchanged</text>
+    <text x="44" y="794" font-size="28" font-weight="800" fill="#0E1A14">Transpiration −29%</text>
+    <text x="44" y="828" font-size="20" fill="#3F5248">Young plants at EC 8.4 (Arizona)</text>
+  </g>
+</svg>

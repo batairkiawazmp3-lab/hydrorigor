@@ -1,0 +1,308 @@
+---
+title: "Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes"
+description: "Keep hydroponic tomatoes at pH 5.8–6.2 and EC 2.0–3.0 when fruiting (1.0–1.5 at transplant). pH 7.0 halved yield in a 2025 trial. Fixes inside."
+route: "hydroponic-tomato-ph-ec"
+publishDate: 2026-11-28
+updatedDate: 2026-11-28
+author: "HydroRigor Editorial"
+category: "nutrients"
+tags: ["tomatoes", "ph", "ec", "nutrient-solution"]
+sources:
+  - id: "ifas-hydroponic-tomato-formulation"
+    title: "Nutrient Solution Formulation for Hydroponic (Perlite, Rockwool, NFT) Tomatoes in Florida (HS796)"
+    url: "https://ask.ifas.ufl.edu/publication/CV216"
+    publisher: "UF/IFAS Extension (G. J. Hochmuth, R. C. Hochmuth)"
+    accessedDate: 2026-11-06
+  - id: "tennessee-fruiting-crops"
+    title: "Tomatoes, Peppers and Cucumbers in Small-Scale and Soilless Hydroponics Systems"
+    url: "https://uthort.tennessee.edu/wp-content/uploads/sites/228/2023/11/W844-C.pdf"
+    publisher: "University of Tennessee Extension"
+    accessedDate: 2026-11-06
+  - id: "ua-ceac-tomato-nutrition"
+    title: "Hydroponic Tomatoes: Nutrition"
+    url: "https://cales.arizona.edu/hydroponictomatoes/nutritio.htm"
+    publisher: "University of Arizona College of Agriculture and Life Sciences"
+    accessedDate: 2026-11-28
+  - id: "ramut-tomato-ph-struvite-2025"
+    title: "Optimization of struvite application in stagnant hydroponic in tomato cultivation"
+    url: "https://jsite.uwm.edu.pl/get-file/3616"
+    publisher: "Journal of Elementology 30(4):659–684 (Ramut, Jama-Rodzeńska, Gałka and Czaplicka, Wrocław University of Environmental and Life Sciences), 2025"
+    accessedDate: 2026-11-28
+  - id: "li-stanghellini-challa-tomato-ec-2001"
+    title: "Effect of EC and transpiration on production of greenhouse tomato (Lycopersicon esculentum L.)"
+    url: "https://research.wur.nl/en/publications/effect-of-ec-and-transpiration-on-production-of-greenhouse-tomato"
+    publisher: "Scientia Horticulturae 88:11–29 (Li, Stanghellini and Challa, Wageningen), 2001"
+    accessedDate: 2026-11-28
+  - id: "wu-kubota-tomato-high-ec-lycopene-2008"
+    title: "Effects of high electrical conductivity of nutrient solution and its application timing on lycopene, chlorophyll and sugar concentrations of hydroponic tomatoes during ripening"
+    url: "https://experts.arizona.edu/en/publications/effects-of-high-electrical-conductivity-of-nutrient-solution-and-/"
+    publisher: "Scientia Horticulturae 116(2):122–129 (Wu and Kubota, University of Arizona), 2008"
+    accessedDate: 2026-11-28
+  - id: "wu-buck-kubota-tomato-ec-cultivars-2004"
+    title: "Effects of nutrient solution EC, plant microclimate and cultivars on fruit quality and yield of hydroponic tomatoes (Lycopersicon esculentum)"
+    url: "https://experts.arizona.edu/en/publications/effects-of-nutrient-solution-ec-plant-microclimate-and-cultivars-/"
+    publisher: "Acta Horticulturae 659:541–547 (Wu, Buck and Kubota, University of Arizona), 2004"
+    accessedDate: 2026-11-28
+  - id: "horttech-tomato-ec-gas-exchange-2008"
+    title: "Effects of Electrical Conductivity of Hydroponic Nutrient Solution on Leaf Gas Exchange of Five Greenhouse Tomato Cultivars"
+    url: "https://journals.ashs.org/view/journals/horttech/18/2/article-p271.xml"
+    publisher: "HortTechnology 18(2):271 (University of Arizona trial)"
+    accessedDate: 2026-11-28
+  - id: "dunn-nattrass-tomato-nutrient-strategy-2024"
+    title: "Response of Hydroponic Tomato Yield and Yield-correlated Morphological Characteristics to Constant or Growth Stage-based Nutrient Management Strategies"
+    url: "https://par.nsf.gov/servlets/purl/10608794"
+    publisher: "HortScience 59(10):1534–1542 (Dunn and Nattrass, Tennessee Technological University), 2024"
+    accessedDate: 2026-11-28
+  - id: "ohio-state-tomato-nutrient-solution"
+    title: "Hydroponic Nutrient Solution for Optimized Greenhouse Tomato Production (HYG-1437)"
+    url: "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production"
+    publisher: "The Ohio State University CFAES (M. Kroggel, C. Kubota)"
+    accessedDate: 2026-11-15
+  - id: "aces-greenhouse-tomato-anr2955"
+    title: "Greenhouse Tomato Production (ANR-2955)"
+    url: "https://www.aces.edu/wp-content/uploads/2023/02/ANR-2955_GreenhouseTomatoProduction_022223L-G.pdf"
+    publisher: "Alabama Cooperative Extension System (Auburn University)"
+    accessedDate: 2026-11-10
+  - id: "msstate-tomato-ph"
+    title: "Greenhouse Tomatoes: What pH Should I Use?"
+    url: "https://extension.msstate.edu/agriculture/crops/commercial-horticulture/greenhouse-tomatoes/what-ph-should-i-use"
+    publisher: "Mississippi State University Extension"
+    accessedDate: 2026-11-06
+  - id: "osu-ph-ec-guide"
+    title: "Electrical Conductivity and pH Guide for Hydroponics"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-16
+  - id: "uky-monitoring-ph-ec"
+    title: "Monitoring pH and EC (CCD-TA-01)"
+    url: "https://ccd.uky.edu/sites/default/files/2025-06/ccd-ta-01_monitoring-ph-ec.pdf"
+    publisher: "University of Kentucky Center for Crop Diversification"
+    accessedDate: 2026-11-06
+  - id: "ifas-perlite-tomato-cucumber-hs169"
+    title: "Keys to Successful Tomato and Cucumber Production in Perlite Media (HS169)"
+    url: "https://ask.ifas.ufl.edu/publication/HS169"
+    publisher: "UF/IFAS Extension (G. J. Hochmuth, R. C. Hochmuth)"
+    accessedDate: 2026-11-20
+  - id: "mu-nutrient-solutions"
+    title: "Hydroponic Nutrient Solutions"
+    url: "https://extension.missouri.edu/publications/g6984"
+    publisher: "University of Missouri Extension"
+    accessedDate: 2026-09-12
+  - id: "psu-plant-nutrition"
+    title: "Hydroponics Systems and Principles of Plant Nutrition"
+    url: "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess"
+    publisher: "Penn State Extension"
+    accessedDate: 2026-09-12
+  - id: "msstate-blossom-end-rot"
+    title: "How Can I Prevent Blossom End Rot?"
+    url: "https://extension.msstate.edu/agriculture/crops/commercial-horticulture/tomato-pepper-and-eggplant/how-can-i-prevent-blossom-end-rot"
+    publisher: "Mississippi State University Extension"
+    accessedDate: 2026-11-06
+  - id: "msu-calibrate-ph-ec"
+    title: "Calibrate your pH and EC meter in your greenhouse"
+    url: "https://www.canr.msu.edu/news/calibrate_your_ph_and_ec_meter_in_your_greenhouse"
+    publisher: "Michigan State University Extension (H. Wollaeger)"
+    accessedDate: 2026-11-07
+affiliateDisclosure: false
+commercialDestinationIds: []
+draft: false
+---
+
+import KeyTargets from '../../components/content/KeyTargets.astro';
+
+Hydroponic tomatoes grow best with the nutrient solution at **pH 5.8–6.2** and an EC that rises with the plant: **0.5–1.0 mS/cm for seedlings, 1.0–1.5 at transplanting and 2.0–3.0 once plants are flowering and fruiting**. The pH band is UF/IFAS's figure for hydroponic tomatoes; the EC steps come from the University of Tennessee's guide for small-scale systems. Most other extension ranges overlap them.
+
+Two numbers show what is at stake. In a 2025 Polish trial, tomatoes held at **pH 7.0 gave about half the yield** of plants at pH 5.5 (153.6 vs 298.1 g per plant; Ramut et al. 2025). And pushing EC well above the usual range trades size for flavor: a Wageningen study found marketable yield fell **5.1% for every 1 mS/cm above 2**, while University of Arizona trials found sugars and lycopene rose at EC 4.5.
+
+<KeyTargets
+  title="Hydroponic tomatoes: pH and EC"
+  source="UF/IFAS HS796, University of Tennessee W 844-C and Ramut et al. 2025"
+  items={[
+    { label: 'Solution pH', value: '5.8–6.2', note: 'all stages' },
+    { label: 'EC, seedlings', value: '0.5–1.0', note: 'mS/cm' },
+    { label: 'EC, transplant', value: '1.0–1.5', note: 'mS/cm' },
+    { label: 'EC, fruiting', value: '2.0–3.0', note: 'mS/cm' },
+  ]}
+/>
+
+## Quick answer: tomato pH and EC targets
+
+| Measure | Target | Source |
+| --- | --- | --- |
+| Solution pH | 5.8–6.2 | UF/IFAS HS796 |
+| Other pH ranges | 5.5–6.0 to 6.0–6.5 | Arizona, Tennessee, Mississippi State, Ohio State, Alabama, Oklahoma State |
+| Cost of pH 7.0 | About half the yield of pH 5.5 in one trial | Ramut et al. 2025 |
+| EC, seedlings | 0.5–1.0 mS/cm | Tennessee W 844-C |
+| EC, at transplanting | 1.0–1.5 mS/cm | Tennessee W 844-C |
+| EC, flowering and fruiting | 2.0–3.0 mS/cm for most of the season | Tennessee W 844-C |
+| Yield cost of high EC | −5.1% marketable yield per mS/cm above 2.0 | Li et al. 2001 |
+| Flavor gain at EC 4.5 | Soluble solids +12–23%, lycopene +34–85% (vs 2.6) | Wu, Buck and Kubota 2004 |
+| Source water EC | Below 0.5 mS/cm | University of Arizona |
+| Check | Daily, at the same time of day | Oklahoma State HLA-6722 |
+| Change the solution | Every 1–2 weeks in small recirculating tanks | Tennessee; University of Arizona |
+
+On a meter that reads ppm, the fruiting range of EC 2.0–3.0 is **1,000–1,500 ppm** on a 0.5 scale or **1,400–2,100 ppm** on a 0.7 scale (our conversion; the full table is below). For light, spacing, pruning and days to harvest, see the main [hydroponic tomatoes guide](/crops/hydroponic-tomatoes/). For the ppm of each nutrient by cluster stage, see [hydroponic nutrients for tomatoes](/nutrients-water/hydroponic-nutrients-for-tomatoes/). To compare tomatoes with other crops, use the [pH and EC target table](/tools/ph-ec-targets/).
+
+## Tomato pH: what the sources say
+
+Every extension source we read puts tomatoes somewhere between pH 5.5 and 6.5. They differ on where in that band to aim.
+
+![Chart of hydroponic tomato pH ranges by source on a scale from 5.0 to 7.5: University of Arizona 5.5 to 6.0, Tennessee 5.5 to 6.0, Mississippi State 5.6 to 5.8, UF/IFAS 5.8 to 6.2, Ohio State 5.5 to 6.5, Alabama 5.5 to 6.5, Oklahoma State 6.0 to 6.5, and a 2025 trial where pH 7.0 gave about half the yield of pH 5.5.](/images/guides/hydroponic-tomato-ph-sources.svg)
+
+*Tomato solution pH by source. University of Arizona CEAC course pages; Tennessee W 844-C ("often"); Mississippi State (aggregate media); UF/IFAS HS796 (final solution); Ohio State HYG-1437 (at the drip); Alabama ANR-2955; Oklahoma State HLA-6722; Ramut et al. 2025 (dwarf 'Maskotka' in non-circulating containers).*
+
+| Source | pH | Notes |
+| --- | --- | --- |
+| University of Arizona | 5.5–6.0 | Raw water itself should be 5.0–7.0 |
+| Tennessee W 844-C | Often 5.5–6.0 | Small-scale systems |
+| Mississippi State | 5.6–5.8 | Tomatoes in aggregate media |
+| UF/IFAS HS796 | 5.8–6.2 | Final solution for perlite, rockwool and NFT |
+| Ohio State HYG-1437 | 5.5–6.5 | Measured at the drip |
+| Alabama ANR-2955 | 5.5–6.5 | Greenhouse tomatoes |
+| Kentucky CCD-TA-01 | 5.5–6.5 | Fruiting crops |
+| Oklahoma State HLA-6722 | 6.0–6.5 | General crop table; the high outlier |
+
+**The conflict:** Arizona and Tennessee aim low (5.5–6.0), Oklahoma State aims high (6.0–6.5), and Mississippi State gives a band only 0.2 wide. We recommend **5.8–6.2**, the UF/IFAS range, because it comes from a tomato-specific solution guide and overlaps or touches every other range. Treat readings below 5.5 or above 6.5 as outside every source and correct them.
+
+### What a high pH costs
+
+The clearest numbers come from a 2025 trial at Wrocław University of Environmental and Life Sciences. Dwarf tomatoes grown in still (non-circulating) solution at EC 1.7–1.8 gave:
+
+| Solution pH | Total yield (g per plant) | Mean fruit (g) |
+| --- | --- | --- |
+| 4.5 | 357.2 | 11.1 |
+| 5.5 | 298.1 | 12.1 |
+| 7.0 | 153.6 | 10.2 |
+
+At pH 7.0 the plants gave **48% less fruit** than at 5.5 (our arithmetic), and fruit phosphorus was lowest at 7.0. Penn State explains the usual reason: at high pH, iron becomes unavailable and new leaves yellow between the veins.
+
+Do not read the table as a case for pH 4.5. It is one trial of a dwarf variety with fruit of about 10–12 g, in containers that were never circulated, and the paper prints its low level as both 4.0 and 4.5. Every extension source sets the floor at 5.5. What the trial does show, in line with those sources, is that drifting up to 7.0 is expensive.
+
+## Tomato EC: how strong at each stage
+
+EC (electrical conductivity) measures the total fertilizer salt in the water. Tomatoes start weak and finish strong, so the right EC depends on the stage.
+
+![Timeline of tomato EC by stage: seedlings 0.5 to 1.0 mS/cm; at transplanting 1.0 to 1.5; flowering and fruiting 2.0 to 3.0 for most of the season. Ohio State runs about 2.0 early and closer to 2.4 after the fifth truss. Above the range, fruit get smaller.](/images/guides/hydroponic-tomato-ec-by-stage.svg)
+
+*EC steps for hydroponic tomatoes in mS/cm. Stage ranges: Tennessee W 844-C. Truss-stage values: Ohio State HYG-1437. The size penalty at high EC (3.8% lighter fruit per mS/cm above 2): Li et al. 2001.*
+
+| Source | Seedlings | Transplant | Fruiting |
+| --- | --- | --- | --- |
+| Tennessee W 844-C | 0.5–1.0 | 1.0–1.5 | 2.0–3.0 |
+| Ohio State HYG-1437 | About 2.0 (stage 1) | About 2.0 | Closer to 2.4 after the 5th truss |
+| Alabama ANR-2955 | Not given | Not given | 2.0–2.5 |
+| Kentucky CCD-TA-01 | Not given | Not given | Up to 2.5–3.5 |
+| Oklahoma State HLA-6722 | Not given | Not given | 2.0–4.0 |
+
+**The conflict:** Alabama stops at 2.5, Oklahoma State goes up to 4.0. We recommend **Tennessee's 2.0–3.0** for fruiting plants because it was written for small home and hobby systems and overlaps every other range. Start near 2.0 when flowering begins and move up as clusters set.
+
+### Does a stronger solution grow more fruit?
+
+Not by itself. A 2024 Tennessee Tech trial grew six varieties in coco coir bags on two programs: one constant solution at about **EC 1.7**, and one that changed with growth stage and averaged about **EC 2.6**. Total yield was the same (6.85 vs 7.00 kg per plant), and the constant, weaker solution gave **bigger fruit** (164 vs 141 g on average). Variety mattered far more: 'Big Beef' gave 9.25 kg per plant and 'Tropic' 4.48 kg.
+
+This does not mean a weak solution is best for every system; the trial plants were in coir, which holds nutrients, with fresh drip feed. It does mean that EC above about 2.5 is not a shortcut to a bigger harvest.
+
+## High EC for flavor: the trade-off
+
+This is the part most tomato pages skip. Raising EC makes fruit sweeter and redder, but smaller.
+
+![Two-column chart of what raising EC from about 2 to 4.5 mS/cm does to tomatoes. Gains: soluble solids up 12 to 23 percent and lycopene up 34 to 85 percent (Arizona, four varieties); lycopene up 30 to 40 percent (Arizona, Durinta). Costs: marketable yield down 5.1 percent for each mS/cm above 2, from smaller fruit, with fruit number unchanged (Wageningen); leaf transpiration down 29 percent at the highest EC (Arizona).](/images/guides/hydroponic-tomato-high-ec-trade-off.svg)
+
+*What high EC buys and costs. Gains: Wu, Buck and Kubota 2004; Wu and Kubota 2008. Costs: Li, Stanghellini and Challa 2001 (abstract); HortTechnology 18(2) Arizona trial at inflow EC 8.4.*
+
+| Trial | EC tested (mS/cm) | Result |
+| --- | --- | --- |
+| Wu, Buck and Kubota 2004 (Arizona, 4 varieties, rockwool) | 2.6 vs 4.5 from first truss | Soluble solids +12–23%, lycopene +34–85%; no yield difference at 7 weeks |
+| Wu and Kubota 2008 (Arizona, 'Durinta') | 2.3 vs 4.5 | Lycopene +30–40%; soluble solids 6.1% when high EC started at flowering, 5.7% when started 4 weeks later |
+| Li, Stanghellini and Challa 2001 (Wageningen) | 2 vs 6.5, 8 and 9.5 | Marketable yield −5.1% per mS/cm above 2; fruit weight −3.8% per unit; fruit number unchanged |
+| HortTechnology 18(2) (Arizona, 5 varieties) | 2.3, 4.8 and 8.4 | At 8.4, leaf conductance −28% and transpiration −29% in young plants |
+
+The Wageningen team also found the loss was smaller, **3.4% per unit**, when the greenhouse was kept humid so plants transpired less. Dry, hot air makes salty solutions harder on the plant.
+
+What we recommend from this: **run 2.0–3.0 for a full harvest.** If flavor matters more than size, try the top of that range or a little above once the first truss has set, as the Arizona trials did. At EC 4.5, the Wageningen slope predicts about **13% less marketable fruit** than at 2.0 (our arithmetic: 2.5 × 5.1%). The Arizona trials did not find that loss in seven weeks of harvest, which is a conflict we cannot settle from abstracts. Note too that the Arizona trials raised EC partly with table salt and calcium chloride; with a fertilizer-only solution, results may differ.
+
+## Feed EC vs root-zone EC
+
+The EC you mix is not the EC around the roots. Roots take up water faster than salts, so the root zone runs saltier. In the Arizona HortTechnology trial, solutions fed at **2.3, 4.8 and 8.4** came out of the slabs at **5.9, 8.7 and 14.3**.
+
+UF/IFAS gives a home-scale rule for perlite bags: with a 2.0 feed, a media EC of **2.5–2.8** is tolerable; with a 1.0 feed, about 1.5. If the drain or media reading keeps climbing, the plants need more water per irrigation, not less feed. UF/IFAS suggests letting about 10–15% of each irrigation run out as drainage for tomatoes.
+
+In deep water culture or NFT there is no separate root zone: the reservoir reading is what the roots see, so EC creeps up as plants drink. Tennessee says big plants unbalance small tanks quickly.
+
+## EC to ppm conversion for tomatoes
+
+Meters that show ppm (TDS) multiply EC by a fixed factor, usually 500 or 700. Check which yours uses before comparing numbers.
+
+| EC (mS/cm) | ppm, 0.5 scale | ppm, 0.7 scale | Stage |
+| --- | --- | --- | --- |
+| 0.5 | 250 | 350 | Young seedlings |
+| 1.0 | 500 | 700 | Seedlings, early transplant |
+| 1.5 | 750 | 1,050 | Transplant |
+| 2.0 | 1,000 | 1,400 | Flowering starts |
+| 2.5 | 1,250 | 1,750 | Fruiting |
+| 3.0 | 1,500 | 2,100 | Top of the fruiting range |
+
+*Conversions are our arithmetic, EC × 500 or × 700. The [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/) explains the two scales.*
+
+## Source water and pH drift
+
+Start by measuring your tap water. The University of Arizona wants raw water below **EC 0.5** and between pH 5.0 and 7.0; Missouri gives 0.2–0.8, ideally below 1.0. Tennessee sets **75 ppm** as the upper limit for sodium and chloride, and Arizona calls salt above 50 ppm too high in dry areas.
+
+Alkalinity is what makes pH creep up. Oklahoma State says alkalinity above 75 ppm pushes pH up, and suggests acidic fertilizer, phosphoric or citric acid, vinegar or reverse osmosis. Arizona lowers pH with phosphoric or nitric acid. Large tomatoes drink a lot (about 2 quarts, 1.9 L, per plant per day in Alabama's greenhouses; UF/IFAS gives 3–5 pints, about 1.4–2.4 L, on warm spring days), so alkaline top-up water raises pH fast.
+
+## Step by step: setting and holding tomato pH and EC
+
+1. **Calibrate both meters.** Michigan State uses pH 4.01 and 7.01 buffers and a 1.41 mS/cm EC standard. Our [pH meter guide](/best/hydroponic-ph-meter/) covers the routine.
+2. **Test the source water** for pH, EC and, if you can, alkalinity and sodium.
+3. **Mix a tomato fertilizer to the label** and stir; let the EC reading settle (Oklahoma State). The [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) scales label rates to your reservoir.
+4. **Set EC for the stage:** 0.5–1.0 for seedlings, 1.0–1.5 at transplant, 2.0–3.0 once flowering. Add concentrate to raise it, water to lower it.
+5. **Then set pH** to 5.8–6.2. Oklahoma State adjusts pH only after EC is in range; add acid slowly and wait several minutes.
+6. **Check daily** at the same time of day (Oklahoma State). Log EC, pH and the number of clusters set.
+7. **Top up with plain water** when EC climbs and the level falls, then recheck both readings.
+8. **Replace the solution** every one to two weeks in small recirculating tanks (Tennessee); Arizona says every two weeks if you cannot analyze it.
+
+For a single plant, a 5-gallon [DWC bucket](/systems/deep-water-culture-hydroponics/) or a [Dutch bucket](/systems/dutch-bucket-hydroponics/) on a drip line both work; see our [reservoir size guide](/equipment/hydroponic-reservoir-size/) for tank volume.
+
+## Troubleshooting tomato pH and EC problems
+
+| Symptom | Likely cause | What to do | Source |
+| --- | --- | --- | --- |
+| Yellowing between the veins of new leaves | Iron unavailable at high pH | Bring pH back to 5.8–6.2; use chelated iron | Penn State |
+| Slow growth, few fruit, pH near 7 | pH drifted up | Lower pH; acidify top-up water | Ramut et al. 2025; Oklahoma State |
+| pH climbs after every adjustment | Alkaline source water (over 75 ppm) | Acidify top-ups or use RO water | Oklahoma State |
+| Wilting, burned leaf edges | EC too high | Dilute with water to the stage target | Penn State; Oklahoma State |
+| Small fruit, plants otherwise healthy | EC well above 3 | Lower EC toward 2.0–3.0 | Li et al. 2001 |
+| Leafy plants, bland watery fruit | Low EC once fruiting | Raise EC toward 2.5–3.0 after the first truss sets | Tennessee; Wu, Buck and Kubota 2004 |
+| Media or drain EC far above feed EC | Too little water per irrigation | Water more, aim for 10–15% drainage | UF/IFAS HS169 |
+| Dark sunken patch at the fruit base | Blossom-end rot: uneven water, calcium not reaching fruit | Keep watering steady; avoid wilting | Mississippi State; Tennessee |
+| Readings jump around | Meter out of calibration | Recalibrate with fresh standards | Michigan State |
+
+Blossom-end rot is often blamed on EC or pH, but Mississippi State says moisture stress severe enough to wilt plants all but guarantees it. Our [tomato nutrients guide](/nutrients-water/hydroponic-nutrients-for-tomatoes/) covers calcium in more detail.
+
+## Frequently asked questions
+
+### What is the best pH for hydroponic tomatoes?
+
+5.8–6.2, the UF/IFAS range. Other extension sources range from 5.5–6.0 (Arizona, Tennessee) to 6.0–6.5 (Oklahoma State).
+
+### Is pH 6.5 too high for tomatoes?
+
+It is the top of what Ohio State, Alabama and Kentucky allow, so bring it down toward 6.0. At pH 7.0 a 2025 trial found about half the yield of pH 5.5.
+
+### What EC should tomatoes be at?
+
+0.5–1.0 mS/cm for seedlings, 1.0–1.5 at transplant and 2.0–3.0 when flowering and fruiting (Tennessee).
+
+### What ppm is that?
+
+EC 2.0–3.0 is about 1,000–1,500 ppm on a 0.5-scale meter or 1,400–2,100 ppm on a 0.7-scale meter (our conversion).
+
+### Does higher EC make tomatoes taste better?
+
+Yes, up to a point. Arizona trials at EC 4.5 raised soluble solids 12–23% and lycopene 34–85% over 2.6, but a Wageningen study found marketable yield fell 5.1% for each mS/cm above 2, through smaller fruit and more unmarketable fruit.
+
+### How often should I check pH and EC for tomatoes?
+
+Daily, at the same time of day (Oklahoma State), because large plants change a small reservoir quickly.
+
+*Figures in this guide come from the university and peer-reviewed sources listed below. The Wageningen paper and both University of Arizona quality trials were read as abstracts only; the Wageningen abstract's percent signs were garbled on the portal and are read here as percentages. The HortTechnology paper was read as full text, but its author names were not shown in the copy we read. The Wrocław pH trial was read as full text; its tissue figures are in charts we could not read and are not used. The 48% and 13% figures, the ppm conversions and our recommended ranges are our reading of the cited figures. HydroRigor has not grown tomatoes for this guide.*

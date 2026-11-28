@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800" role="img" aria-labelledby="t d">
+  <title id="t">Tomato EC by growth stage</title>
+  <desc id="d">EC for hydroponic tomatoes in mS/cm, rising from the bottom. Seedlings 0.5 to 1.0, half strength (Tennessee). At transplanting 1.0 to 1.5 (Tennessee). Flowering and fruiting 2.0 to 3.0 for most of the season (Tennessee). Ohio State runs closer to 2.4 after the fifth truss. Above the 2.0 to 3.0 range, fruit get smaller: Wageningen measured 3.8 percent lighter fruit per mS/cm above 2.</desc>
+  <rect width="640" height="800" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Tomato EC by stage</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">mS/cm; not to scale, young plants at the bottom</text>
+    <rect x="20" y="120" width="150" height="104" rx="12" fill="#C2533A"/>
+    <text x="95" y="182" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">3.0+</text>
+    <text x="190" y="164" font-size="24" font-weight="800" fill="#0E1A14">Above the range</text>
+    <text x="190" y="198" font-size="20" fill="#3F5248">Fruit shrink (Wageningen)</text>
+    <rect x="20" y="244" width="150" height="104" rx="12" fill="#2E8B63"/>
+    <text x="95" y="306" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">2.4</text>
+    <text x="190" y="288" font-size="24" font-weight="800" fill="#0E1A14">After 5th truss</text>
+    <text x="190" y="322" font-size="20" fill="#3F5248">Ohio State</text>
+    <rect x="20" y="368" width="150" height="104" rx="12" fill="#2E8B63"/>
+    <text x="95" y="430" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">2.0–3.0</text>
+    <text x="190" y="412" font-size="24" font-weight="800" fill="#0E1A14">Flowering, fruiting</text>
+    <text x="190" y="446" font-size="20" fill="#3F5248">Most of the season</text>
+    <rect x="20" y="492" width="150" height="104" rx="12" fill="#8CC5A6"/>
+    <text x="95" y="554" font-size="28" font-weight="800" fill="#0E1A14" text-anchor="middle">1.0–1.5</text>
+    <text x="190" y="536" font-size="24" font-weight="800" fill="#0E1A14">At transplanting</text>
+    <text x="190" y="570" font-size="20" fill="#3F5248">Tennessee</text>
+    <rect x="20" y="616" width="150" height="104" rx="12" fill="#DCEBE2"/>
+    <text x="95" y="678" font-size="28" font-weight="800" fill="#0E1A14" text-anchor="middle">0.5–1.0</text>
+    <text x="190" y="660" font-size="24" font-weight="800" fill="#0E1A14">Seedlings</text>
+    <text x="190" y="694" font-size="20" fill="#3F5248">Half strength</text>
+    <text x="20" y="776" font-size="20" fill="#3F5248">Raise EC as clusters set, not by date.</text>
+  </g>
+</svg>

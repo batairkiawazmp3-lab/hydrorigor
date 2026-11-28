@@ -164,6 +164,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-strawberry-nutrient-schedule': 'strawberries-gutter',
   // Butterhead lettuce heads, the lettuce type in both pH and EC trials cited; no home-grow photo yet.
   'hydroponic-lettuce-ph-ec': 'butterhead-lettuce-hands',
+  // A truss of ripening greenhouse tomatoes: the fruit whose size, sugars and color this guide's EC trials measure; no home-grow photo yet.
+  'hydroponic-tomato-ph-ec': 'tomato-truss',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
