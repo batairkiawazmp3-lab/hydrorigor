@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 974" width="640" height="974" role="img" aria-labelledby="t d">
+  <title id="t">Days from seed to first harvest for beginner and fruiting hydroponic crops</title>
+  <desc id="d">Days from sowing to first harvest. Baby kale about 13, baby spinach 14 to 16, microgreens 7 to 21, basil leaves from 42, lettuce heads 35 to 56, cucumbers 50 to 70, green onions 60 to 80, ripe tomatoes 90 to 120. Leafy greens and herbs are ready in weeks; fruiting crops take two to four months.</desc>
+  <rect width="640" height="974" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Seed to first harvest</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Days from sowing, scale 0 to 120</text>
+    <text x="40" y="128" font-size="20" fill="#3F5248" text-anchor="middle">0</text>
+    <text x="180" y="128" font-size="20" fill="#3F5248" text-anchor="middle">30</text>
+    <text x="320" y="128" font-size="20" fill="#3F5248" text-anchor="middle">60</text>
+    <text x="460" y="128" font-size="20" fill="#3F5248" text-anchor="middle">90</text>
+    <text x="600" y="128" font-size="20" fill="#3F5248" text-anchor="middle">120</text>
+    <line x1="180" y1="140" x2="180" y2="844" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="320" y1="140" x2="320" y2="844" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="460" y1="140" x2="460" y2="844" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="40" y="174" font-size="22" font-weight="700" fill="#0E1A14">Baby kale</text>
+    <text x="600" y="174" font-size="21" fill="#3F5248" text-anchor="end">about 13 days</text>
+    <rect x="40" y="186" width="61" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="262" font-size="22" font-weight="700" fill="#0E1A14">Baby spinach</text>
+    <text x="600" y="262" font-size="21" fill="#3F5248" text-anchor="end">14–16 days</text>
+    <rect x="40" y="274" width="75" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="350" font-size="22" font-weight="700" fill="#0E1A14">Microgreens</text>
+    <text x="600" y="350" font-size="21" fill="#3F5248" text-anchor="end">7–21 days</text>
+    <rect x="40" y="362" width="98" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="438" font-size="22" font-weight="700" fill="#0E1A14">Basil leaves</text>
+    <text x="600" y="438" font-size="21" fill="#3F5248" text-anchor="end">from 42 days</text>
+    <rect x="40" y="450" width="196" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="526" font-size="22" font-weight="700" fill="#0E1A14">Lettuce heads</text>
+    <text x="600" y="526" font-size="21" fill="#3F5248" text-anchor="end">35–56 days</text>
+    <rect x="40" y="538" width="261" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="614" font-size="22" font-weight="700" fill="#0E1A14">Cucumbers</text>
+    <text x="600" y="614" font-size="21" fill="#3F5248" text-anchor="end">50–70 days</text>
+    <rect x="40" y="626" width="327" height="30" rx="6" fill="#C2533A"/>
+    <text x="40" y="702" font-size="22" font-weight="700" fill="#0E1A14">Green onions</text>
+    <text x="600" y="702" font-size="21" fill="#3F5248" text-anchor="end">60–80 days</text>
+    <rect x="40" y="714" width="373" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="790" font-size="22" font-weight="700" fill="#0E1A14">Ripe tomatoes</text>
+    <text x="600" y="790" font-size="21" fill="#3F5248" text-anchor="end">90–120 days</text>
+    <rect x="40" y="802" width="560" height="30" rx="6" fill="#C2533A"/>
+    <rect x="20" y="864" width="600" height="96" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="40" y="886" width="22" height="22" rx="4" fill="#2E8B63"/>
+    <text x="72" y="905" font-size="20" fill="#0E1A14">Start here: greens and herbs</text>
+    <rect x="40" y="920" width="22" height="22" rx="4" fill="#C2533A"/>
+    <text x="72" y="939" font-size="20" fill="#0E1A14">Second grow: fruiting crops</text>
+  </g>
+</svg>

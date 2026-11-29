@@ -116,7 +116,7 @@ impressions in 28 days).
         1 at 10.0, "hydroponic tomato fertilizer" 1 at 54.0), more internal links. Search Console
         (Nov 1–24, checked 2026-11-26): 44 impressions, position 20.0, 0 clicks; previous check
         42 impressions, position 20.9. Keep the route and title intent; never invent figures.
-25. [ ] New guides from the 100-article plan (IDs 26–55), in plan order, skipping IDs already done.
+25. [x] New guides from the 100-article plan (IDs 26–55), in plan order, skipping IDs already done.
         Done: ~~ID 26 `/systems/what-is-hydroponics/`~~ (published 2026-11-18, "What Is Hydroponics? How It Works, Systems & Key Numbers").
         ~~ID 27 `/systems/types-of-hydroponic-systems/`~~ (published 2026-11-18, "Types of Hydroponic Systems: DWC, NFT, Drip & 5 More").
         ~~ID 29 `/systems/nft-hydroponic-system/`~~ (published 2026-11-19, "NFT Hydroponic System: Slope, Flow, Spacing & Setup").
@@ -144,7 +144,8 @@ impressions in 28 days).
         ~~ID 52 `/crops/hydroponic-strawberry-nutrient-schedule/`~~ (published 2026-11-27, "Hydroponic Strawberry Nutrient Schedule: EC & pH by Stage").
         ~~ID 53 `/nutrients-water/hydroponic-lettuce-ph-ec/`~~ (published 2026-11-28, "Hydroponic Lettuce pH & EC: Targets, ppm & Fixes").
         ~~ID 54 `/nutrients-water/hydroponic-tomato-ph-ec/`~~ (published 2026-11-28, "Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes").
-        Next: ID 55 (see `docs/research/PHASE2_CONTENT_PLAN.md`).
+        ~~ID 55 `/crops/best-hydroponic-plants-for-beginners/`~~ (published 2026-11-29, "Best Hydroponic Plants for Beginners: 8 Easy Crops & Targets"; Stage 3, IDs 26–55, now complete).
+        Next: Stage 3 is done. IDs 56–58 and 60–65 and 67 wait for an affiliate programme (plan notes); the next item needs a queue decision by the monthly SEO review (2026-12-01), e.g. Stage 5 troubleshooting guides (IDs 81+) in plan order.
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the

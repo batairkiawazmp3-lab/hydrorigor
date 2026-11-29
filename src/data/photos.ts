@@ -166,6 +166,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-lettuce-ph-ec': 'butterhead-lettuce-hands',
   // A truss of ripening greenhouse tomatoes: the fruit whose size, sugars and color this guide's EC trials measure; no home-grow photo yet.
   'hydroponic-tomato-ph-ec': 'tomato-truss',
+  // A hand reaching toward bok choy in a white indoor growing unit: a leafy green in a home system, the kind of first crop this guide recommends; no home-grow photo yet.
+  'best-hydroponic-plants-for-beginners': 'bok-choy-indoor-unit',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
