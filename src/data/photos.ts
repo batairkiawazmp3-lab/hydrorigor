@@ -168,6 +168,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-tomato-ph-ec': 'tomato-truss',
   // A hand reaching toward bok choy in a white indoor growing unit: a leafy green in a home system, the kind of first crop this guide recommends; no home-grow photo yet.
   'best-hydroponic-plants-for-beginners': 'bok-choy-indoor-unit',
+  // A gloved hand holding a digital meter probe: checking the solution is the first step this troubleshooting guide sets out; no photo of a pH test in a home reservoir yet.
+  'hydroponic-ph-too-high': 'meter-probe',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

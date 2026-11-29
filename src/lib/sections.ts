@@ -268,8 +268,8 @@ export const sectionDefinitions = [
     title: 'Hydroponic troubleshooting',
     description: 'Fix yellow leaves, root rot, slow growth and pH swings by checking the likely causes in order.',
     eyebrow: 'Fix a problem',
-    intro: 'Troubleshooting guides are on the way. The lettuce and strawberry guides already include symptom-and-fix tables.',
-    availability: 'Troubleshooting guides are being written. The strawberry guide already includes a symptom-and-fix table for common problems.',
+    intro: 'Troubleshooting guides work through the likely causes of a problem in order, with sourced numbers for each check. Start with high pH; more guides are on the way, and the crop guides include symptom-and-fix tables.',
+    availability: 'The first troubleshooting guide covers high pH. Guides on low pH, pH drift, EC, root rot and algae follow; meanwhile the lettuce and strawberry guides include symptom-and-fix tables.',
     groups: [
       {
         title: 'Record the symptom',

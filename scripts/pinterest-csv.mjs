@@ -34,6 +34,7 @@ export const BOARDS = {
   'nutrients-water': { board: 'Hydroponic Nutrients & pH', keyword: 'hydroponic nutrients' },
   best: { board: 'Hydroponic Systems & DIY Builds', keyword: 'best hydroponic system' },
   reviews: { board: 'Hydroponic Nutrients & pH', keyword: 'hydroponic nutrients' },
+  problems: { board: 'Hydroponic Nutrients & pH', keyword: 'hydroponic ph' },
 };
 
 /** The board for one guide: tomato, nutrient and meter guides go to their topic board whatever their section. */
