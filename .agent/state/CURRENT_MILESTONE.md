@@ -146,6 +146,13 @@ impressions in 28 days).
         ~~ID 54 `/nutrients-water/hydroponic-tomato-ph-ec/`~~ (published 2026-11-28, "Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes").
         ~~ID 55 `/crops/best-hydroponic-plants-for-beginners/`~~ (published 2026-11-29, "Best Hydroponic Plants for Beginners: 8 Easy Crops & Targets"; Stage 3, IDs 26–55, now complete).
         Next: Stage 3 is done. IDs 56–58 and 60–65 and 67 wait for an affiliate programme (plan notes); the next item needs a queue decision by the monthly SEO review (2026-12-01), e.g. Stage 5 troubleshooting guides (IDs 81+) in plan order.
+Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
+item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
+
+26. [ ] Stage 5 troubleshooting guides from the 100-article plan (IDs 81–98), in plan order, in `/problems/`
+        unless the plan names another section; IDs 99–100 improve the existing tool pages instead.
+        Done: ~~ID 81 `/problems/hydroponic-ph-too-high/`~~ (published 2026-11-29, "Hydroponic pH Too High: Causes, Fixes & How to Lower It"; first troubleshooting guide, `/problems/` removed from `EMPTY_SECTION_PATHS`).
+        Next: ID 82 `/problems/hydroponic-ph-too-low/`.
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the

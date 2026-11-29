@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Iron availability by solution pH and chelate</title>
+  <desc id="d">A pH scale from 5.0 to 8.0. Target band for most crops 5.5 to 6.5, and 5.5 to 6.0 for leafy greens and basil. EDTA iron is about half available above pH 6.5 and very little is available by pH 7.0. DTPA iron becomes increasingly unavailable above pH 7.5. EDDHA iron is stable to pH 11.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Iron fades as pH climbs</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Band: target 5.5–6.5; darker 5.5–6.0 for greens</text>
+    <rect x="118" y="120" width="160" height="560" fill="#DCEBE2"/>
+    <rect x="118" y="120" width="80" height="560" fill="#C3DECF"/>
+    <text x="124" y="148" font-size="20" font-weight="700" fill="#1F6B4A">Target</text>
+    <text x="124" y="172" font-size="20" fill="#1F6B4A">5.5–6.5</text>
+    <line x1="40" y1="680" x2="600" y2="680" stroke="#3F5248" stroke-width="2"/>
+    <text x="26" y="714" font-size="20" fill="#3F5248">5.0</text>
+    <text x="186" y="714" font-size="20" fill="#3F5248">6.0</text>
+    <text x="346" y="714" font-size="20" fill="#3F5248">7.0</text>
+    <text x="506" y="714" font-size="20" fill="#3F5248">8.0</text>
+    <text x="40" y="236" font-size="22" font-weight="800" fill="#0E1A14">EDTA iron</text>
+    <rect x="40" y="252" width="238" height="32" rx="8" fill="#2E8B63"/>
+    <rect x="278" y="252" width="80" height="32" fill="#E3A33B"/>
+    <rect x="358" y="252" width="240" height="32" rx="8" fill="#C2533A"/>
+    <text x="40" y="314" font-size="20" fill="#3F5248">Half gone above 6.5; little at 7.0</text>
+    <text x="40" y="396" font-size="22" font-weight="800" fill="#0E1A14">DTPA iron</text>
+    <rect x="40" y="412" width="398" height="32" rx="8" fill="#2E8B63"/>
+    <rect x="438" y="412" width="160" height="32" rx="8" fill="#E3A33B"/>
+    <text x="40" y="474" font-size="20" fill="#3F5248">Fades above 7.5</text>
+    <text x="40" y="556" font-size="22" font-weight="800" fill="#0E1A14">EDDHA iron</text>
+    <rect x="40" y="572" width="558" height="32" rx="8" fill="#2E8B63"/>
+    <text x="40" y="634" font-size="20" fill="#3F5248">Stable to pH 11 (costliest)</text>
+    <rect x="20" y="752" width="28" height="22" fill="#2E8B63"/>
+    <text x="58" y="771" font-size="20" fill="#3F5248">available</text>
+    <rect x="190" y="752" width="28" height="22" fill="#E3A33B"/>
+    <text x="228" y="771" font-size="20" fill="#3F5248">fading</text>
+    <rect x="340" y="752" width="28" height="22" fill="#C2533A"/>
+    <text x="378" y="771" font-size="20" fill="#3F5248">mostly gone</text>
+    <text x="20" y="830" font-size="20" fill="#3F5248">Source: e-GRO iron alert, 2016</text>
+  </g>
+</svg>

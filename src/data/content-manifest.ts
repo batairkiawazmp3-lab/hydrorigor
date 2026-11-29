@@ -425,6 +425,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['illinois-good-growing-hydroponics-2026', 'umn-small-scale-hydroponics', 'isu-growing-herbs-indoors', 'uky-hydroponic-lettuce', 'osu-ph-ec-guide', 'vt-nft-systems', 'vt-system-crop-comparisons', 'mu-hydroponic-farming', 'ifas-kratky-set-and-forget', 'ifas-tabletop-hydroponics', 'gomez-basil-small-scale-2020', 'walters-basil-dli-temperature-2023', 'mattson-hydroponic-leafy-greens-gpn-2016', 'yang-kale-collard-ec-2024', 'cornell-cea-spinach-2005', 'vt-microgreens-spes-756', 'kane-onion-nutrient-ph-2006', 'ucmg-santa-clara-bunching-onions', 'ucmg-riverside-scallions-2021', 'hazrati-mint-ngs-2024', 'purdue-supplemental-light-lettuce', 'runkle-lighting-greenhouse-vegetables-2011', 'ua-ceac-berries-cea', 'tennessee-fruiting-crops', 'aces-greenhouse-tomato-anr2955', 'uaf-greenhouse-cucumbers-hga00434', 'sdsu-small-scale-hydroponics-p00337', 'vt-peppers-spes-684', 'sfa-home-growing-kit'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 81,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic pH Too High: Causes, Fixes & How to Lower It',
+    route: 'hydroponic-ph-too-high',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic ph too high',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['mu-nutrient-solutions', 'egro-iron-deficiency-leafy-greens-2016', 'langenfeld-bugbee-ammonium-ph-2025', 'purdue-alkalinity-ho242', 'msu-media-ph-too-high', 'umass-iron-deficiency-inefficient', 'osu-ph-ec-guide', 'anderson-butterhead-ph-alkalinity-2017', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'uky-hydroponic-lettuce', 'aces-greenhouse-lettuce-anr2903', 'psu-plant-nutrition', 'umass-ph-ec-pens'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

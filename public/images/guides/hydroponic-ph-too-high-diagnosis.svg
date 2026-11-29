@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1060" width="640" height="1060" role="img" aria-labelledby="t d">
+  <title id="t">Why is my hydroponic pH high? A diagnosis flowchart</title>
+  <desc id="d">Step 1: calibrate the meter; if the reading changes, the meter was the problem. Step 2: test source water alkalinity; above about 120 ppm points to hard water. Step 3: watch the pattern. A slow climb over days points to nitrate uptake, which is normal. A rebound within hours of adding acid points to alkaline water. A jump right after pH up points to overshoot.</desc>
+  <rect width="640" height="1060" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">pH high? Check in order</text>
+    <rect x="20" y="86" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="126" font-size="24" font-weight="800" fill="#1F6B4A">1. Calibrate the meter</text>
+    <text x="40" y="162" font-size="20" fill="#3F5248">Fresh pH 4 and 7 buffer</text>
+    <text x="40" y="194" font-size="20" fill="#3F5248">Reading changed? It was the meter.</text>
+    <line x1="320" y1="216" x2="320" y2="256" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,252 332,252 320,268" fill="#3F5248"/>
+    <rect x="20" y="270" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="310" font-size="24" font-weight="800" fill="#1F6B4A">2. Test your water</text>
+    <text x="40" y="346" font-size="20" fill="#3F5248">Alkalinity as CaCO₃</text>
+    <text x="40" y="378" font-size="20" fill="#3F5248">Above about 120 ppm? Hard water.</text>
+    <line x1="320" y1="400" x2="320" y2="440" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,436 332,436 320,452" fill="#3F5248"/>
+    <rect x="20" y="454" width="600" height="80" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="503" font-size="24" font-weight="800" fill="#1F6B4A">3. Watch the pattern</text>
+    <line x1="320" y1="534" x2="320" y2="574" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,570 332,570 320,586" fill="#3F5248"/>
+    <rect x="20" y="590" width="600" height="120" rx="14" fill="#DCEBE2"/>
+    <text x="40" y="630" font-size="22" font-weight="800" fill="#0E1A14">Slow climb over days</text>
+    <text x="40" y="664" font-size="20" fill="#3F5248">Nitrate uptake (normal)</text>
+    <text x="40" y="694" font-size="20" fill="#3F5248">Correct daily; some ammonium</text>
+    <rect x="20" y="726" width="600" height="120" rx="14" fill="#F6E3C4"/>
+    <text x="40" y="766" font-size="22" font-weight="800" fill="#0E1A14">Back up within hours</text>
+    <text x="40" y="800" font-size="20" fill="#3F5248">Alkaline water</text>
+    <text x="40" y="830" font-size="20" fill="#3F5248">Acidify top-ups; blend in RO</text>
+    <rect x="20" y="862" width="600" height="120" rx="14" fill="#F3D5CC"/>
+    <text x="40" y="902" font-size="22" font-weight="800" fill="#0E1A14">Jumped after pH up</text>
+    <text x="40" y="936" font-size="20" fill="#3F5248">Overshoot</text>
+    <text x="40" y="966" font-size="20" fill="#3F5248">Add acid in small steps</text>
+    <text x="20" y="1030" font-size="20" fill="#3F5248">Patterns are our reading of the sources</text>
+  </g>
+</svg>
