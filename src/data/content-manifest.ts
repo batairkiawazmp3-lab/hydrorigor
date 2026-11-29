@@ -413,6 +413,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ifas-hydroponic-tomato-formulation', 'tennessee-fruiting-crops', 'ua-ceac-tomato-nutrition', 'ramut-tomato-ph-struvite-2025', 'li-stanghellini-challa-tomato-ec-2001', 'wu-kubota-tomato-high-ec-lycopene-2008', 'wu-buck-kubota-tomato-ec-cultivars-2004', 'horttech-tomato-ec-gas-exchange-2008', 'dunn-nattrass-tomato-nutrient-strategy-2024', 'ohio-state-tomato-nutrient-solution', 'aces-greenhouse-tomato-anr2955', 'msstate-tomato-ph', 'osu-ph-ec-guide', 'uky-monitoring-ph-ec', 'ifas-perlite-tomato-cucumber-hs169', 'mu-nutrient-solutions', 'psu-plant-nutrition', 'msstate-blossom-end-rot', 'msu-calibrate-ph-ec'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 55,
+    collection: 'articles',
+    category: 'crops',
+    title: 'Best Hydroponic Plants for Beginners: 8 Easy Crops & Targets',
+    route: 'best-hydroponic-plants-for-beginners',
+    primaryIntent: 'informational',
+    primaryTopic: 'best hydroponic plants for beginners',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['illinois-good-growing-hydroponics-2026', 'umn-small-scale-hydroponics', 'isu-growing-herbs-indoors', 'uky-hydroponic-lettuce', 'osu-ph-ec-guide', 'vt-nft-systems', 'vt-system-crop-comparisons', 'mu-hydroponic-farming', 'ifas-kratky-set-and-forget', 'ifas-tabletop-hydroponics', 'gomez-basil-small-scale-2020', 'walters-basil-dli-temperature-2023', 'mattson-hydroponic-leafy-greens-gpn-2016', 'yang-kale-collard-ec-2024', 'cornell-cea-spinach-2005', 'vt-microgreens-spes-756', 'kane-onion-nutrient-ph-2006', 'ucmg-santa-clara-bunching-onions', 'ucmg-riverside-scallions-2021', 'hazrati-mint-ngs-2024', 'purdue-supplemental-light-lettuce', 'runkle-lighting-greenhouse-vegetables-2011', 'ua-ceac-berries-cea', 'tennessee-fruiting-crops', 'aces-greenhouse-tomato-anr2955', 'uaf-greenhouse-cucumbers-hga00434', 'sdsu-small-scale-hydroponics-p00337', 'vt-peppers-spes-684', 'sfa-home-growing-kit'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

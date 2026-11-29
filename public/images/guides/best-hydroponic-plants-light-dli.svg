@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 886" width="640" height="886" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Daily light integral needed by beginner and fruiting hydroponic crops</title>
+  <desc id="d2">Daily light integral in moles per square meter per day. Winter greenhouse sunlight about 5. Microgreens 9 to 16. Lettuce 12 to 17. Leafy greens 15 to 20. Greens and herbs 17 or more. Strawberries at least 12, about 20 best. Tomato, pepper and cucumber at least 15 and preferably more than 20. A DLI of 17 over 16 hours takes about 300 micromoles per square meter per second.</desc>
+  <rect width="640" height="886" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Light each crop needs</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">DLI, mol/m²/day, scale 0 to 30</text>
+    <text x="40" y="128" font-size="20" fill="#3F5248" text-anchor="middle">0</text>
+    <text x="227" y="128" font-size="20" fill="#3F5248" text-anchor="middle">10</text>
+    <text x="413" y="128" font-size="20" fill="#3F5248" text-anchor="middle">20</text>
+    <text x="600" y="128" font-size="20" fill="#3F5248" text-anchor="middle">30</text>
+    <line x1="227" y1="140" x2="227" y2="756" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="413" y1="140" x2="413" y2="756" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="40" y="174" font-size="22" font-weight="700" fill="#0E1A14">Winter sun, greenhouse</text>
+    <text x="600" y="174" font-size="21" fill="#3F5248" text-anchor="end">about 5</text>
+    <rect x="40" y="186" width="93" height="30" rx="6" fill="#9DBFAE"/>
+    <text x="40" y="262" font-size="22" font-weight="700" fill="#0E1A14">Microgreens</text>
+    <text x="600" y="262" font-size="21" fill="#3F5248" text-anchor="end">9–16</text>
+    <rect x="208" y="274" width="131" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="350" font-size="22" font-weight="700" fill="#0E1A14">Lettuce</text>
+    <text x="600" y="350" font-size="21" fill="#3F5248" text-anchor="end">12–17</text>
+    <rect x="264" y="362" width="93" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="438" font-size="22" font-weight="700" fill="#0E1A14">Leafy greens</text>
+    <text x="600" y="438" font-size="21" fill="#3F5248" text-anchor="end">15–20</text>
+    <rect x="320" y="450" width="93" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="526" font-size="22" font-weight="700" fill="#0E1A14">Greens and herbs</text>
+    <text x="600" y="526" font-size="21" fill="#3F5248" text-anchor="end">17 or more</text>
+    <rect x="357" y="538" width="243" height="30" rx="6" fill="#2E8B63"/>
+    <text x="40" y="614" font-size="22" font-weight="700" fill="#0E1A14">Strawberries</text>
+    <text x="600" y="614" font-size="21" fill="#3F5248" text-anchor="end">12 min, 20 best</text>
+    <rect x="264" y="626" width="149" height="30" rx="6" fill="#C2533A"/>
+    <text x="40" y="702" font-size="22" font-weight="700" fill="#0E1A14">Tomato, pepper, cucumber</text>
+    <text x="600" y="702" font-size="21" fill="#3F5248" text-anchor="end">15 min, 20+ best</text>
+    <rect x="320" y="714" width="280" height="30" rx="6" fill="#C2533A"/>
+    <rect x="20" y="776" width="600" height="96" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="40" y="816" font-size="21" font-weight="700" fill="#0E1A14">DLI 17 over 16 hours</text>
+    <text x="40" y="850" font-size="20" fill="#3F5248">needs about 300 µmol/m²/s at the leaves</text>
+  </g>
+</svg>
