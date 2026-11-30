@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1026" width="640" height="1026" role="img" aria-labelledby="t d">
+  <title id="t">Why is my hydroponic pH low? A diagnosis flowchart</title>
+  <desc id="d">Step 1: calibrate the meter; if the reading changes, the meter was the problem. Step 2: if you just added pH down or acidified top-up water, it is overshoot. Step 3: test source water; alkalinity under 40 ppm means little buffer. Step 4: read the fertilizer label; a lot of ammoniacal nitrogen pulls pH down. Step 5: a slow fall over days, faster as plants grow, points to ammonium uptake.</desc>
+  <rect width="640" height="1026" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">pH low? Check in order</text>
+    <rect x="20" y="86" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="126" font-size="24" font-weight="800" fill="#1F6B4A">1. Calibrate the meter</text>
+    <text x="40" y="162" font-size="20" fill="#3F5248">Fresh pH 4 and 7 buffer</text>
+    <text x="40" y="194" font-size="20" fill="#3F5248">Reading changed? It was the meter.</text>
+    <line x1="320" y1="216" x2="320" y2="256" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,252 332,252 320,268" fill="#3F5248"/>
+    <rect x="20" y="270" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="310" font-size="24" font-weight="800" fill="#1F6B4A">2. What did you just add?</text>
+    <text x="40" y="346" font-size="20" fill="#3F5248">pH down or acidified top-up?</text>
+    <text x="40" y="378" font-size="20" fill="#3F5248">Then it is overshoot.</text>
+    <line x1="320" y1="400" x2="320" y2="440" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,436 332,436 320,452" fill="#3F5248"/>
+    <rect x="20" y="454" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="494" font-size="24" font-weight="800" fill="#1F6B4A">3. Test your water</text>
+    <text x="40" y="530" font-size="20" fill="#3F5248">Alkalinity as CaCO₃</text>
+    <text x="40" y="562" font-size="20" fill="#3F5248">Under 40 ppm? Little buffer.</text>
+    <line x1="320" y1="584" x2="320" y2="624" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,620 332,620 320,636" fill="#3F5248"/>
+    <rect x="20" y="638" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="678" font-size="24" font-weight="800" fill="#1F6B4A">4. Read the label</text>
+    <text x="40" y="714" font-size="20" fill="#3F5248">Ammoniacal vs nitrate N</text>
+    <text x="40" y="746" font-size="20" fill="#3F5248">Lots of ammonium pulls pH down.</text>
+    <line x1="320" y1="768" x2="320" y2="808" stroke="#3F5248" stroke-width="3"/>
+    <polygon points="308,804 332,804 320,820" fill="#3F5248"/>
+    <rect x="20" y="822" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="40" y="862" font-size="24" font-weight="800" fill="#1F6B4A">5. Watch the pattern</text>
+    <text x="40" y="898" font-size="20" fill="#3F5248">Slow fall over days, faster</text>
+    <text x="40" y="930" font-size="20" fill="#3F5248">as plants grow: ammonium uptake.</text>
+  </g>
+</svg>

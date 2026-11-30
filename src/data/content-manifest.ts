@@ -437,6 +437,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['mu-nutrient-solutions', 'egro-iron-deficiency-leafy-greens-2016', 'langenfeld-bugbee-ammonium-ph-2025', 'purdue-alkalinity-ho242', 'msu-media-ph-too-high', 'umass-iron-deficiency-inefficient', 'osu-ph-ec-guide', 'anderson-butterhead-ph-alkalinity-2017', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'uky-hydroponic-lettuce', 'aces-greenhouse-lettuce-anr2903', 'psu-plant-nutrition', 'umass-ph-ec-pens'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 82,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic pH Too Low: Causes, Fixes & How to Raise It',
+    route: 'hydroponic-ph-too-low',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic ph too low',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['mu-nutrient-solutions', 'egro-iron-deficiency-leafy-greens-2016', 'gillespie-basil-low-ph-2020', 'hortsci-spinach-acidic-solution-2021', 'ramut-tomato-ph-struvite-2025', 'currey-herb-nutrition-producegrower-2024', 'msu-phix-substrate-ph', 'msu-low-substrate-ph-corrective', 'langenfeld-bugbee-ammonium-ph-2025', 'purdue-alkalinity-ho242', 'purdue-fertilizer-mixing-tips', 'osu-ph-ec-guide', 'aces-greenhouse-lettuce-anr2903', 'uky-hydroponic-lettuce', 'psu-plant-nutrition', 'umass-ph-ec-pens'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
