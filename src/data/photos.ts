@@ -172,6 +172,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-ph-too-high': 'meter-probe',
   // A gloved hand holding a measuring beaker of clear liquid: measuring out a small dose of pH up is the fix this guide sets out; no photo of a home reservoir pH test yet.
   'hydroponic-ph-too-low': 'beaker-measure',
+  // Long white roots hanging below a lifted net pot: the root zone whose uptake moves solution pH; no photo of a home reservoir pH log yet.
+  'hydroponic-ph-keeps-changing': 'dwc-net-pot-roots',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

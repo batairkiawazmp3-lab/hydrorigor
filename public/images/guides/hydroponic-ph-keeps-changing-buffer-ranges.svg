@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">How far hydroponic pH moved in published tests</title>
+  <desc id="d">On a pH scale from 3.5 to 7.5 with the 5.5 to 6.5 target band shaded: a nitrate-only solution rose from 5.5 to 7.0 in a week; strawberry solutions with ammonium fell from 5.7 to 4.2 in 2 to 3 days; a solution with 11 percent ammonium held 5.0 to 6.0; a 5 millimolar MES buffer held 5.6 plus or minus 0.2; automated acid dosing held 5.8 plus or minus 0.1; a 0.8 millimolar potassium bicarbonate buffer held 5.8 plus or minus 0.04.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Buffers keep pH in the band</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">How far pH moved, by solution</text>
+    <rect x="330" y="112" width="135" height="618" fill="#DCEFE4"/>
+    <text x="398" y="136" font-size="20" font-weight="800" fill="#1F6B4A" text-anchor="middle">target 5.5–6.5</text>
+    <text x="40" y="180" font-size="22" font-weight="800" fill="#0E1A14">Nitrate only, no buffer</text>
+    <rect x="330" y="194" width="202" height="34" rx="8" fill="#C2410C"/>
+    <text x="318" y="219" font-size="20" fill="#0E1A14" text-anchor="end">5.5 → 7.0 in a week</text>
+    <text x="40" y="272" font-size="22" font-weight="800" fill="#0E1A14">Ammonium, strawberry</text>
+    <rect x="155" y="286" width="202" height="34" rx="8" fill="#C2410C"/>
+    <text x="369" y="311" font-size="20" fill="#0E1A14" text-anchor="start">5.7 → 4.2 in 2–3 days</text>
+    <text x="40" y="364" font-size="22" font-weight="800" fill="#0E1A14">11% ammonium</text>
+    <rect x="262" y="378" width="135" height="34" rx="8" fill="#D97706"/>
+    <text x="410" y="403" font-size="20" fill="#0E1A14" text-anchor="start">held 5.0–6.0</text>
+    <text x="40" y="456" font-size="22" font-weight="800" fill="#0E1A14">5 mM MES buffer</text>
+    <rect x="317" y="470" width="54" height="34" rx="8" fill="#2E8B63"/>
+    <text x="382" y="495" font-size="20" fill="#0E1A14" text-anchor="start">held 5.6 ± 0.2</text>
+    <text x="40" y="548" font-size="22" font-weight="800" fill="#0E1A14">Automated acid dosing</text>
+    <rect x="357" y="562" width="27" height="34" rx="8" fill="#2E8B63"/>
+    <text x="396" y="587" font-size="20" fill="#0E1A14" text-anchor="start">held 5.8 ± 0.1</text>
+    <text x="40" y="640" font-size="22" font-weight="800" fill="#0E1A14">0.8 mM bicarbonate</text>
+    <rect x="364" y="654" width="12" height="34" rx="8" fill="#2E8B63"/>
+    <text x="388" y="679" font-size="20" fill="#0E1A14" text-anchor="start">held 5.8 ± 0.04</text>
+    <line x1="60" y1="740" x2="600" y2="740" stroke="#3F5248" stroke-width="2"/>
+    <line x1="128" y1="732" x2="128" y2="748" stroke="#3F5248" stroke-width="2"/>
+    <text x="128" y="776" font-size="20" fill="#3F5248" text-anchor="middle">pH 4</text>
+    <line x1="262" y1="732" x2="262" y2="748" stroke="#3F5248" stroke-width="2"/>
+    <text x="262" y="776" font-size="20" fill="#3F5248" text-anchor="middle">pH 5</text>
+    <line x1="398" y1="732" x2="398" y2="748" stroke="#3F5248" stroke-width="2"/>
+    <text x="398" y="776" font-size="20" fill="#3F5248" text-anchor="middle">pH 6</text>
+    <line x1="532" y1="732" x2="532" y2="748" stroke="#3F5248" stroke-width="2"/>
+    <text x="532" y="776" font-size="20" fill="#3F5248" text-anchor="middle">pH 7</text>
+    <text x="20" y="830" font-size="20" fill="#3F5248">Red: no buffer · Green: buffered or dosed</text>
+    <text x="20" y="862" font-size="20" fill="#3F5248">Tests ran for different lengths of time</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" width="640" height="820" role="img" aria-labelledby="t d">
+  <title id="t">Five pH drift patterns and their likely causes</title>
+  <desc id="d">A slow rise over days points to nitrate uptake. A rebound within hours of adding acid points to alkaline water. A slow fall over days points to ammonium in the fertilizer. Swings both ways point to too little buffer or a small reservoir. Jumps with no pattern point to a meter that needs calibrating.</desc>
+  <rect width="640" height="820" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Read the pH pattern</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">What you see, then the likely cause</text>
+    <rect x="20" y="112" width="600" height="116" rx="14" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+    <rect x="20" y="112" width="14" height="116" rx="7" fill="#C2410C"/>
+    <text x="54" y="158" font-size="24" font-weight="800" fill="#0E1A14">Rises slowly over days</text>
+    <text x="54" y="200" font-size="22" fill="#C2410C" font-weight="700">→ Nitrate uptake</text>
+    <rect x="20" y="248" width="600" height="116" rx="14" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+    <rect x="20" y="248" width="14" height="116" rx="7" fill="#C2410C"/>
+    <text x="54" y="294" font-size="24" font-weight="800" fill="#0E1A14">Rebounds hours after acid</text>
+    <text x="54" y="336" font-size="22" fill="#C2410C" font-weight="700">→ Alkaline (hard) water</text>
+    <rect x="20" y="384" width="600" height="116" rx="14" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+    <rect x="20" y="384" width="14" height="116" rx="7" fill="#1D4ED8"/>
+    <text x="54" y="430" font-size="24" font-weight="800" fill="#0E1A14">Falls slowly over days</text>
+    <text x="54" y="472" font-size="22" fill="#1D4ED8" font-weight="700">→ Ammonium in fertilizer</text>
+    <rect x="20" y="520" width="600" height="116" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="3"/>
+    <rect x="20" y="520" width="14" height="116" rx="7" fill="#D97706"/>
+    <text x="54" y="566" font-size="24" font-weight="800" fill="#0E1A14">Swings both ways</text>
+    <text x="54" y="608" font-size="22" fill="#D97706" font-weight="700">→ Little buffer or small tank</text>
+    <rect x="20" y="656" width="600" height="116" rx="14" fill="#FFFFFF" stroke="#3F5248" stroke-width="3"/>
+    <rect x="20" y="656" width="14" height="116" rx="7" fill="#3F5248"/>
+    <text x="54" y="702" font-size="24" font-weight="800" fill="#0E1A14">Jumps with no pattern</text>
+    <text x="54" y="744" font-size="22" fill="#3F5248" font-weight="700">→ Meter needs calibrating</text>
+  </g>
+</svg>

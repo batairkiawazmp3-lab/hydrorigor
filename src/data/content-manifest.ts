@@ -449,6 +449,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['mu-nutrient-solutions', 'egro-iron-deficiency-leafy-greens-2016', 'gillespie-basil-low-ph-2020', 'hortsci-spinach-acidic-solution-2021', 'ramut-tomato-ph-struvite-2025', 'currey-herb-nutrition-producegrower-2024', 'msu-phix-substrate-ph', 'msu-low-substrate-ph-corrective', 'langenfeld-bugbee-ammonium-ph-2025', 'purdue-alkalinity-ho242', 'purdue-fertilizer-mixing-tips', 'osu-ph-ec-guide', 'aces-greenhouse-lettuce-anr2903', 'uky-hydroponic-lettuce', 'psu-plant-nutrition', 'umass-ph-ec-pens'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 83,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It',
+    route: 'hydroponic-ph-keeps-changing',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic ph keeps changing',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['egro-iron-deficiency-leafy-greens-2016', 'hansen-greenhouse-grower-ph-2012', 'mu-nutrient-solutions', 'langenfeld-bugbee-ammonium-ph-2025', 'langenfeld-bugbee-zero-discharge-2024', 'yafuso-boldt-strawberry-dwc-protocol-2024', 'bugbee-salisbury-mes-1985', 'msu-phix-substrate-ph', 'purdue-alkalinity-ho242', 'vt-nft-systems', 'osu-hydro-hints-buckets', 'ifas-common-hydroponic-media-ep623', 'okstate-soilless-growing-mediums', 'okstate-algae-control-greenhouse', 'osu-ph-ec-guide', 'umass-ph-ec-pens', 'purdue-inhouse-ph-ec', 'aces-greenhouse-lettuce-anr2903', 'uky-hydroponic-lettuce'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

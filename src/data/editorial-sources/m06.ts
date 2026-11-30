@@ -10,6 +10,33 @@ export interface M06EditorialSource {
 
 export const m06EditorialSources = [
   {
+    id: 'langenfeld-bugbee-zero-discharge-2024',
+    title: 'Sustainable Hydroponics Using Zero-discharge Nutrient Management and Automated pH Control',
+    publisher: 'HortScience 59(8):1202–1206 (N. J. Langenfeld and B. Bugbee, Utah State University), August 2024, doi:10.21273/HORTSCI17975-24',
+    url: 'https://doi.org/10.21273/HORTSCI17975-24',
+    accessedDate: '2026-11-30',
+    sourceType: 'university-research',
+    locator: 'ASHS PDF read 2026-11-30 through a fetch tool (page numbers from printed footers). Abstract: ample solution volume (at least 20 cm deep) stabilizes nutrient concentrations. p. 1203: solution depth of at least 20 cm provides an ample root zone volume for many crops; opaque tanks block light and eliminate algae growth; aeration about 100 mL/min per L, DO near saturation at 7 to 8 mg/L. p. 1204: electrodes recalibrated at least once a month and reconditioned if slow; electrodes begin to drift after about 1 year of continuous use; relay opens the solenoid for 5 s per trigger, 1-s doses could not keep up with acid demand as growth increased; refill more than 5 L per day when plants are mature, 10% of a 50-L volume. p. 1205: "The form of nitrogen in solution dictates pH changes"; nitrate taken up with a proton increases rhizosphere pH, ammonium uptake releases a proton and pH decreases; because many solutions include only nitrate-nitrogen, pH increases over time and acid is added; higher ammonium concentrations led to a rapid decrease in solution pH; bicarbonate in tap water is converted to CO2 by adjusting pH to 6 before adding the refill solution, giving little to no variation in pH control among source water alkalinities; phosphoric acid can help buffer pH but contributes excess P; sulfate accumulates when sulfuric acid is used; acid and base injectors will often counteract each other; control solution 50 mM nitric acid and 25 mM ammonium nitrate (3:1 molar nitrate to ammonium). Conclusions: pH varies less than 0.1 units under control. No recommended pH set point printed in the parts read',
+  },
+  {
+    id: 'bugbee-salisbury-mes-1985',
+    title: 'An Evaluation of MES (2(N-Morpholino)ethanesulfonic acid) and Amberlite IRC-50 as pH Buffers for Nutrient Solution Studies',
+    publisher: 'Journal of Plant Nutrition 8(7) (B. G. Bugbee and F. B. Salisbury, Utah State University), 1985; NASA Technical Reports Server record 20040121540',
+    url: 'https://ntrs.nasa.gov/citations/20040121540',
+    accessedDate: '2026-11-30',
+    sourceType: 'university-research',
+    locator: 'Abstract only, read 2026-11-30 on the NTRS record (no full text available there). Inorganic buffers are absorbed and may become phytotoxic; solid carbonate salts temporarily mitigate decreasing pH but provide almost no protection against increasing pH, and they alter nutrient absorption; exchange resins are more effective but remove magnesium and manganese; MES tested at 1 and 10 mM with beans, corn, lettuce, tomatoes and wheat; MES appears biologically inert and does not interact significantly with other solution ions; relative growth rates of controls and MES treatments nearly identical; pH stabilized by 1 mM MES',
+  },
+  {
+    id: 'hansen-greenhouse-grower-ph-2012',
+    title: 'Manage pH and Soluble Salts in Hydroponics',
+    publisher: 'Greenhouse Grower, September 6, 2012 (byline R. Hansen, retired adjunct assistant professor, Food, Agricultural and Biological Engineering, The Ohio State University; research at OARDC, Wooster; page metadata names a different author)',
+    url: 'https://www.greenhousegrower.com/crops/varieties/manage-ph-and-soluble-salts-in-hydroponics/',
+    accessedDate: '2026-11-30',
+    sourceType: 'industry-technical',
+    locator: 'Web page read in full 2026-11-30 through a fetch tool. Acquiring Target pH In Hydroponics Takes Practice: peat, vermiculite, coir and wood products have moderate pH buffering; in containers about a week for a 0.5 to 1.0 unit pH change; water and inert substrates such as perlite or rockwool have very little pH buffering; "We have frequently observed pH changes of 1 to 2 units in one day"; in hydroponics monitor pH at least every day; target about 5.5 to 6.5 depending on the crop, lower side (5.5) often followed; ammonium and urea are acidic forms of nitrogen, nitrate increases pH, adjusting the ratio of nitrogen sources controls pH; in a large reservoir allow time for mixing, check after mixing, be careful not to overshoot by adding too much at first. Study Looks At pH And EC Control: manual checks two to three times a day could not keep up; pH often climbed 1 unit above set points within a few hours; automatic dilute sulfuric acid dosing used. The article gives two different yield advantages for pH 5.4 vs 6.0 (24% and 5%); not used',
+  },
+  {
     id: 'gillespie-basil-low-ph-2020',
     title: 'Effects of Low pH of Hydroponic Nutrient Solution on Plant Growth, Nutrient Uptake, and Root Rot Disease Incidence of Basil (Ocimum basilicum L.)',
     publisher: 'HortScience 55(8):1251–1258 (D. P. Gillespie, C. Kubota and S. A. Miller, The Ohio State University), 2020, doi:10.21273/HORTSCI14986-20; with D. P. Gillespie, Influence of nutrient solution pH on hydroponic basil plant growth and nutrient content, Ohio State Knowledge Bank, March 2019',
