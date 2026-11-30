@@ -152,7 +152,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
 26. [ ] Stage 5 troubleshooting guides from the 100-article plan (IDs 81–98), in plan order, in `/problems/`
         unless the plan names another section; IDs 99–100 improve the existing tool pages instead.
         Done: ~~ID 81 `/problems/hydroponic-ph-too-high/`~~ (published 2026-11-29, "Hydroponic pH Too High: Causes, Fixes & How to Lower It"; first troubleshooting guide, `/problems/` removed from `EMPTY_SECTION_PATHS`).
-        Next: ID 82 `/problems/hydroponic-ph-too-low/`.
+        ~~ID 82 `/problems/hydroponic-ph-too-low/`~~ (published 2026-11-30, "Hydroponic pH Too Low: Causes, Fixes & How to Raise It").
+        Next: ID 83 `/problems/hydroponic-ph-keeps-changing/`.
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the

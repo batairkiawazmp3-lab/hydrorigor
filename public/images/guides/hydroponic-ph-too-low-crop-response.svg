@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" width="640" height="820" role="img" aria-labelledby="t d">
+  <title id="t">Growth at low pH compared with pH 5.5, by crop</title>
+  <desc id="d">Spinach at pH 4.5 made 52 percent of the fresh weight it made at pH 5.5, and at pH 4.0 only 12 percent. Basil at pH 4.0 showed no significant growth loss. Tomato at pH 4.5 gave 120 percent of the total yield at pH 5.5.</desc>
+  <rect width="640" height="820" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Low pH hits crops unevenly</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Growth vs pH 5.5 (dashed line = 100%)</text>
+    <text x="40" y="150" font-size="22" font-weight="800" fill="#0E1A14">Spinach, pH 4.5</text>
+    <rect x="40" y="166" width="208" height="40" rx="8" fill="#C2410C"/>
+    <text x="260" y="194" font-size="22" font-weight="800" fill="#0E1A14">52%</text>
+    <text x="40" y="290" font-size="22" font-weight="800" fill="#0E1A14">Spinach, pH 4.0</text>
+    <rect x="40" y="306" width="48" height="40" rx="8" fill="#C2410C"/>
+    <text x="100" y="334" font-size="22" font-weight="800" fill="#0E1A14">12%</text>
+    <text x="40" y="430" font-size="22" font-weight="800" fill="#0E1A14">Basil, pH 4.0</text>
+    <rect x="40" y="446" width="400" height="40" rx="8" fill="#2E8B63"/>
+    <text x="452" y="474" font-size="22" font-weight="800" fill="#0E1A14">no loss</text>
+    <text x="40" y="570" font-size="22" font-weight="800" fill="#0E1A14">Tomato, pH 4.5</text>
+    <rect x="40" y="586" width="480" height="40" rx="8" fill="#2E8B63"/>
+    <text x="532" y="614" font-size="22" font-weight="800" fill="#0E1A14">120%</text>
+    <line x1="440" y1="110" x2="440" y2="650" stroke="#3F5248" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="20" y="720" font-size="20" fill="#3F5248">Spinach: DWC, 19–20 days</text>
+    <text x="20" y="752" font-size="20" fill="#3F5248">Basil: no significant difference</text>
+    <text x="20" y="784" font-size="20" fill="#3F5248">Tomato: stagnant culture, total yield</text>
+  </g>
+</svg>

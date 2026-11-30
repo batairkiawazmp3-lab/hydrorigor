@@ -170,6 +170,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'best-hydroponic-plants-for-beginners': 'bok-choy-indoor-unit',
   // A gloved hand holding a digital meter probe: checking the solution is the first step this troubleshooting guide sets out; no photo of a pH test in a home reservoir yet.
   'hydroponic-ph-too-high': 'meter-probe',
+  // A gloved hand holding a measuring beaker of clear liquid: measuring out a small dose of pH up is the fix this guide sets out; no photo of a home reservoir pH test yet.
+  'hydroponic-ph-too-low': 'beaker-measure',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

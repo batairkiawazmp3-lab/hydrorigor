@@ -10,6 +10,33 @@ export interface M06EditorialSource {
 
 export const m06EditorialSources = [
   {
+    id: 'gillespie-basil-low-ph-2020',
+    title: 'Effects of Low pH of Hydroponic Nutrient Solution on Plant Growth, Nutrient Uptake, and Root Rot Disease Incidence of Basil (Ocimum basilicum L.)',
+    publisher: 'HortScience 55(8):1251–1258 (D. P. Gillespie, C. Kubota and S. A. Miller, The Ohio State University), 2020, doi:10.21273/HORTSCI14986-20; with D. P. Gillespie, Influence of nutrient solution pH on hydroponic basil plant growth and nutrient content, Ohio State Knowledge Bank, March 2019',
+    url: 'https://doi.org/10.21273/HORTSCI14986-20',
+    accessedDate: '2026-11-30',
+    sourceType: 'university-research',
+    locator: 'Read 2026-11-30 through a fetch tool: paper abstract (University of Arizona research record; full text not read) and the full text of the 2019 report (kb.osu.edu item db44d848-fa33-49db-8396-6aeeb6a3ec2f). Abstract: pH 4.0, 4.5, 5.0 and 5.5, with or without micronutrient adjustment; Dolce Fresca and Nufar in greenhouse DWC, harvested 20–28 days after transplant; no significant effect of pH on growth; leaf P, Ca, Mg, S, B, Mn and Zn significantly declined with decreasing pH, K and Al increased; Pythium aphanidermatum trial at pH 4.0 vs 5.5 in a growth chamber: oospores confirmed only in inoculated plants at pH 5.5, where growth was significantly reduced; maintaining pH 4.0 can suppress root rot severity without influencing basil growth. 2019 report (Nufar only, two trials, harvest after 20–21 days, half-strength University of Arizona recipe at EC about 1.4, pH held ±0.25 with sulfuric acid or sodium hydroxide): pH main effect not significant for height, leaves, fresh and dry weights; Table 6 leaf Ca standard solution 2.47% (pH 5.5), 1.86% (5.0), 1.39% (4.5), 1.07% (4.0); leaf Mg 0.43, 0.38, 0.37, 0.29%; Table 7 leaf Mn 103.58, 87.31, 74.11, 52.07 mg/kg; leaf values not statistically analyzed; leaf Al relatively higher at pH 4.0; Mn, B, Cu and Zn did not rise at low pH as toxicity would predict; no nutrient-disorder symptoms at any pH',
+  },
+  {
+    id: 'msu-phix-substrate-ph',
+    title: 'pHix It! Getting substrate pH just right',
+    publisher: 'Michigan State University Extension (no author or date shown in the fetched text)',
+    url: 'https://www.canr.msu.edu/news/phix-it-getting-substrate-ph-just-right',
+    accessedDate: '2026-11-30',
+    sourceType: 'university-extension',
+    locator: 'Web page read 2026-11-30 through a fetch tool. Most nutrients available at roughly 5.5–6.5; general target 5.5–6.5; high-pH problems generally between 6.5 and 7.0 (Fe, Mn, B deficiency); low-pH problems "typically below 5.0 for many crops", when Fe, Mn, Zn and B become more soluble; low-pH toxicity in geranium: brown speckling toward leaf margins, chlorosis at the edges, upward cupping, stunting when severe; ammonium sulfate or urea fertilizers cause pH to drift lower (reaction NH4+ to NO3- releases 2H+); alkalinity of 80–120 ppm CaCO3 buffers containers and below this level pH fluctuations can occur very rapidly; crop groups 5.4–6.2 (iron inefficient), 5.8–6.4, 6.0–6.6 (iron efficient). Container media, not solution culture; no corrective rates',
+  },
+  {
+    id: 'msu-low-substrate-ph-corrective',
+    title: 'Testing and corrective procedures for low substrate pH',
+    publisher: 'Michigan State University Extension (W. Garrett Owen), February 16, 2017',
+    url: 'https://www.canr.msu.edu/news/testing_and_corrective_procedures_for_low_substrate_ph',
+    accessedDate: '2026-11-30',
+    sourceType: 'university-extension',
+    locator: 'Web page read 2026-11-30 through a fetch tool. Low substrate pH problems include bronzing, purpling or spotting of leaves; photo caption: iron/manganese toxicity, bronzing on lower leaves of African marigold. Corrective table (after Whipker, e-GRO Alert 2014): flowable lime 1–2 qt per 100 gal (2 qt gives about 0.5 unit rise); hydrated lime 1 lb in 3–5 gal warm water, caustic; potassium bicarbonate 2 lb per 100 gal gives about 0.8 unit rise and provides 933 ppm K, rinse foliage, leach the next day, rates greater than 2 lb per 100 gal can cause phytotoxicity. Substrate drenches for container crops, not reservoir doses; no numeric low-pH threshold',
+  },
+  {
     id: 'purdue-alkalinity-ho242',
     title: 'Alkalinity Management in Soilless Substrates (HO-242-W)',
     publisher: 'Purdue Extension (R. G. Lopez, M. V. Mickelbart; C. Pasian, Ohio State University), March 2010',
@@ -367,7 +394,7 @@ export const m06EditorialSources = [
     url: 'https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics',
     accessedDate: '2026-11-16',
     sourceType: 'university-extension',
-    locator: 'HLA-6722 Table 2: tomato EC 2.0–4.0 mS/cm, pH 6.0–6.5; lettuce EC 1.2–1.8, pH 6.0–7.0; basil EC 1.0–1.6, pH 5.5–6.0; spinach EC 1.8–2.3, pH 6.0–7.0; strawberry EC 1.8–2.2, pH 6; broccoli EC 2.8–3.5, pH 6.0–6.8; kale and Swiss chard not listed; check pH and EC daily at the same time; adjust pH only after EC is in range; dilute with water if EC is high, add concentrate if low; pH adjusters; test source water for pH, EC and alkalinity; alkalinity above 75 ppm raises pH; solution temperature about 72–75 °F (22–24 °C); replace the solution completely about every two weeks; EC calibration standard 1.41 mS/cm; pepper EC 0.8–1.8, pH 5.5–6.0 (Table 2); EC Management steps: base fertilizer on the manufacturer recommendation, stir and let the reading stabilize (may take a couple of minutes); pH Management: lower pH with phosphoric acid, citric acid, vinegar or pH-down slowly and wait several minutes before adding more, raise with potassium hydroxide, potassium carbonate or pH-up; calibrate pH with buffer 4, 7 or 10; alkalinity can be removed with acidic fertilizer, phosphoric or citric acid, vinegar or reverse osmosis (read 2026-11-15); Table 2 read in full 2026-11-16, further vegetable and herb rows: asparagus EC 1.4–1.8, pH 6.0–6.8; bean 2.0–4.0, 6; cabbage 2.5–3.0, 6.5–7.0; celery 1.8–2.4, 6.5; courgettes and marrow 1.8–2.4, 6; cucumber 1.7–2.0, 5.0–5.5; eggplant 2.5–3.5, 6; leek 1.4–1.8, 6.5–7.0; okra 2.0–2.4, 6.5; pak choi 1.5–2.0, 7; parsley 1.8–2.2, 6.0–6.5; rhubarb 1.6–2.0, 5.5–6.0; sage 1.0–1.6, 5.5–6.5. Table 2 gives no ppm values or conversion factor',
+    locator: 'HLA-6722 Table 2: tomato EC 2.0–4.0 mS/cm, pH 6.0–6.5; lettuce EC 1.2–1.8, pH 6.0–7.0; basil EC 1.0–1.6, pH 5.5–6.0; spinach EC 1.8–2.3, pH 6.0–7.0; strawberry EC 1.8–2.2, pH 6; broccoli EC 2.8–3.5, pH 6.0–6.8; kale and Swiss chard not listed; check pH and EC daily at the same time; adjust pH only after EC is in range; dilute with water if EC is high, add concentrate if low; pH adjusters; test source water for pH, EC and alkalinity; alkalinity above 75 ppm raises pH; solution temperature about 72–75 °F (22–24 °C); replace the solution completely about every two weeks; EC calibration standard 1.41 mS/cm; pepper EC 0.8–1.8, pH 5.5–6.0 (Table 2); EC Management steps: base fertilizer on the manufacturer recommendation, stir and let the reading stabilize (may take a couple of minutes); pH Management: lower pH with phosphoric acid, citric acid, vinegar or pH-down slowly and wait several minutes before adding more, raise with potassium hydroxide, potassium carbonate or pH-up; calibrate pH with buffer 4, 7 or 10; alkalinity can be removed with acidic fertilizer, phosphoric or citric acid, vinegar or reverse osmosis (read 2026-11-15); re-read 2026-11-30 (Singh and Dunn): "Nutrient solutions used for soilless culture should have a pH between 5 to 6 (usually 5.5), so the pH in the root environment is maintained between 6 to 6.5"; "If the pH is low, add potassium hydroxide, potassium carbonate or a pH up product slowly. Repeat until the pH reaches the optimum range"; no low-pH threshold given; Table 2 read in full 2026-11-16, further vegetable and herb rows: asparagus EC 1.4–1.8, pH 6.0–6.8; bean 2.0–4.0, 6; cabbage 2.5–3.0, 6.5–7.0; celery 1.8–2.4, 6.5; courgettes and marrow 1.8–2.4, 6; cucumber 1.7–2.0, 5.0–5.5; eggplant 2.5–3.5, 6; leek 1.4–1.8, 6.5–7.0; okra 2.0–2.4, 6.5; pak choi 1.5–2.0, 7; parsley 1.8–2.2, 6.0–6.5; rhubarb 1.6–2.0, 5.5–6.0; sage 1.0–1.6, 5.5–6.5. Table 2 gives no ppm values or conversion factor',
   },
   {
     id: 'usda-organic-certification',
