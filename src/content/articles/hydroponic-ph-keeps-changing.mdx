@@ -1,0 +1,294 @@
+---
+title: "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It"
+description: "Hydroponic pH can move 1–2 units a day. A rise, a fall or a swing each points to a cause; hold 5.5–6.5 with buffered water and one daily check."
+route: "hydroponic-ph-keeps-changing"
+publishDate: 2026-11-30
+updatedDate: 2026-11-30
+author: "HydroRigor Editorial"
+category: "problems"
+tags: ["ph", "troubleshooting", "nutrient-solution", "alkalinity"]
+sources:
+  - id: "egro-iron-deficiency-leafy-greens-2016"
+    title: "Iron Deficiency of Hydroponic Leafy Greens and Herbs (e-GRO Alert vol. 1 no. 8)"
+    url: "https://cea.cals.cornell.edu/files/2019/06/Fe-Def-Spr2016.pdf"
+    publisher: "e-GRO Alert, April 2016 (hosted by the Cornell University CEA program)"
+    accessedDate: 2026-11-29
+  - id: "hansen-greenhouse-grower-ph-2012"
+    title: "Manage pH and Soluble Salts in Hydroponics"
+    url: "https://www.greenhousegrower.com/crops/varieties/manage-ph-and-soluble-salts-in-hydroponics/"
+    publisher: "Greenhouse Grower (R. Hansen, Ohio State University, OARDC), September 2012"
+    accessedDate: 2026-11-30
+  - id: "mu-nutrient-solutions"
+    title: "Hydroponic Nutrient Solutions (G6984)"
+    url: "https://extension.missouri.edu/publications/g6984"
+    publisher: "University of Missouri Extension (J. Cabrera-Garcia)"
+    accessedDate: 2026-11-29
+  - id: "langenfeld-bugbee-ammonium-ph-2025"
+    title: "Adding Ammonium through Automated pH Control in Zero-discharge Liquid Hydroponics to Maintain Low, Steady-state Concentrations"
+    url: "https://doi.org/10.21273/HORTSCI18771-25"
+    publisher: "HortScience 60(9):1555–1560 (Langenfeld and Bugbee, Utah State University), 2025"
+    accessedDate: 2026-11-29
+  - id: "langenfeld-bugbee-zero-discharge-2024"
+    title: "Sustainable Hydroponics Using Zero-discharge Nutrient Management and Automated pH Control"
+    url: "https://doi.org/10.21273/HORTSCI17975-24"
+    publisher: "HortScience 59(8):1202–1206 (Langenfeld and Bugbee, Utah State University), 2024"
+    accessedDate: 2026-11-30
+  - id: "yafuso-boldt-strawberry-dwc-protocol-2024"
+    title: "Development of a Hydroponic Growing Protocol for Vegetative Strawberry Production"
+    url: "https://doi.org/10.21273/HORTSCI17523-23"
+    publisher: "HortScience 59(3):384–393 (Yafuso and Boldt, USDA-ARS), 2024"
+    accessedDate: 2026-11-27
+  - id: "bugbee-salisbury-mes-1985"
+    title: "An Evaluation of MES (2(N-Morpholino)ethanesulfonic acid) and Amberlite IRC-50 as pH Buffers for Nutrient Solution Studies"
+    url: "https://ntrs.nasa.gov/citations/20040121540"
+    publisher: "Journal of Plant Nutrition 8(7) (Bugbee and Salisbury, Utah State University), 1985"
+    accessedDate: 2026-11-30
+  - id: "msu-phix-substrate-ph"
+    title: "pHix It! Getting substrate pH just right"
+    url: "https://www.canr.msu.edu/news/phix-it-getting-substrate-ph-just-right"
+    publisher: "Michigan State University Extension"
+    accessedDate: 2026-11-30
+  - id: "purdue-alkalinity-ho242"
+    title: "Alkalinity Management in Soilless Substrates (HO-242-W)"
+    url: "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf"
+    publisher: "Purdue Extension (Lopez, Mickelbart and Pasian), March 2010"
+    accessedDate: 2026-11-29
+  - id: "vt-nft-systems"
+    title: "Hydroponic Production of Edible Crops: Nutrient Film Technique (NFT) Systems (SPES-463)"
+    url: "https://ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-463/spes-463.html"
+    publisher: "Virginia Cooperative Extension"
+    accessedDate: 2026-11-21
+  - id: "osu-hydro-hints-buckets"
+    title: "Hydro hints: Buckets (EM 9456)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets"
+    publisher: "Oregon State University Extension Service"
+    accessedDate: 2026-11-20
+  - id: "ifas-common-hydroponic-media-ep623"
+    title: "Common Media Used in Hydroponics (EP623)"
+    url: "https://ask.ifas.ufl.edu/publication/EP623"
+    publisher: "UF/IFAS Extension"
+    accessedDate: 2026-11-22
+  - id: "okstate-soilless-growing-mediums"
+    title: "Soilless Growing Mediums (HLA-6728)"
+    url: "https://extension.okstate.edu/fact-sheets/soilless-growing-mediums.html"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-22
+  - id: "okstate-algae-control-greenhouse"
+    title: "Algae Control for Greenhouse Production"
+    url: "https://extension.okstate.edu/fact-sheets/algae-control-for-greenhouse-production.html"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-21
+  - id: "osu-ph-ec-guide"
+    title: "Electrical Conductivity and pH Guide for Hydroponics (HLA-6722)"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-30
+  - id: "umass-ph-ec-pens"
+    title: "How to Use pH and EC Pens to Monitor Greenhouse Crop Nutrition"
+    url: "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/how-to-use-ph-ec-pens-to-monitor-greenhouse-crop-nutrition"
+    publisher: "UMass Extension"
+    accessedDate: 2026-11-14
+  - id: "purdue-inhouse-ph-ec"
+    title: "In-House pH and Electrical Conductivity Measurements in Soilless Substrates (OFA Bulletin 917)"
+    url: "https://www.canr.msu.edu/uploads/resources/pdfs/ofa_ph_and_ec.pdf"
+    publisher: "Purdue University (Camberato and Lopez), 2009"
+    accessedDate: 2026-11-07
+  - id: "aces-greenhouse-lettuce-anr2903"
+    title: "Greenhouse Lettuce Production (ANR-2903)"
+    url: "https://www.aces.edu/wp-content/uploads/2022/08/ANR-2903_GreenhouseLettuceProduction_072822L-G.pdf"
+    publisher: "Alabama Cooperative Extension System (Pickens, Wells and Blanchard, Auburn University), July 2022"
+    accessedDate: 2026-11-19
+  - id: "uky-hydroponic-lettuce"
+    title: "Hydroponic Lettuce Production in Controlled Environments (CCD-CP-63)"
+    url: "https://ccd.uky.edu/sites/default/files/2026-02/ccd-cp-63_hydrolettuce-updated_accessible.pdf"
+    publisher: "University of Kentucky Center for Crop Diversification"
+    accessedDate: 2026-11-28
+affiliateDisclosure: false
+commercialDestinationIds: []
+draft: false
+---
+
+import KeyTargets from '../../components/content/KeyTargets.astro';
+
+Some pH change is normal in hydroponics. Water and inert media such as rockwool and perlite hold almost no buffer, so a nutrient solution can move **1–2 pH units in a day** (e-GRO; Ohio State's Robert Hansen saw the same). The direction tells you why. A slow **rise** usually means plants are taking up nitrate. A slow **fall** means your fertilizer carries ammonium. **Swings both ways** from a few drops mean the water has too little buffer, the reservoir is small for the plants, or the meter is off.
+
+The fix is rarely more pH up and pH down. Keep the solution inside **5.5–6.5** (University of Missouri), check once a day at the same time, and correct only when it leaves that band. Then steady the solution itself: water with **40–160 ppm alkalinity** (Missouri's source-water range), enough volume per plant, and a fertilizer with a small ammonium share.
+
+<KeyTargets
+  title="Hydroponic pH drift: the numbers"
+  source="University of Missouri, e-GRO (Cornell), Ohio State, Utah State"
+  items={[
+    { label: 'Target band', value: '5.5–6.5', note: 'most crops' },
+    { label: 'Normal movement', value: 'up to 1–2', note: 'pH units a day' },
+    { label: 'Source-water alkalinity', value: '40–160 ppm', note: 'as CaCO₃' },
+    { label: 'Check pH', value: 'once a day', note: 'at least' },
+  ]}
+/>
+
+## Quick answer: pH drift numbers
+
+| Question | Answer | Source |
+| --- | --- | --- |
+| Target pH, most crops | 5.5–6.5 | University of Missouri G6984 |
+| Target pH, leafy greens and basil | 5.5–6.0 | e-GRO 2016 (Cornell CEA) |
+| How fast pH can move | 1–2 units a day | e-GRO 2016; Hansen 2012 (Ohio State) |
+| Nitrate-only solution, no buffer | pH 5.5 to 7.0 in a week | Clark 1982, cited in Langenfeld and Bugbee 2025 |
+| Solution with 11% ammonium | Stable at pH 5.0–6.0 | Clark 1982, cited in Langenfeld and Bugbee 2025 |
+| Ammonium solutions, strawberry | pH 5.7 to 4.2 within 2–3 days | Yafuso and Boldt 2024 (USDA-ARS) |
+| Water that swings easily | Alkalinity below 40 ppm CaCO₃ | University of Missouri |
+| Source-water alkalinity range | 40–160 ppm CaCO₃ | University of Missouri |
+| Reservoir volume, NFT | ¼–1 gal (about 1–4 L) per plant; oversize it to buffer pH | Virginia Tech SPES-463 |
+| Solution depth that steadies nutrients | At least 20 cm (8 in) | Langenfeld and Bugbee 2024 |
+| How often to check | At least once a day | e-GRO 2016; Hansen 2012; Oklahoma State |
+| Research buffers | 1 mM MES stabilized pH; 5 mM held 5.6 ± 0.2; 0.8 mM potassium bicarbonate held 5.8 ± 0.04 | Bugbee and Salisbury 1985; Yafuso and Boldt 2024 |
+
+If your pH only ever goes one way, the dedicated guides go deeper: [hydroponic pH too high](/problems/hydroponic-ph-too-high/) and [hydroponic pH too low](/problems/hydroponic-ph-too-low/). Crop-by-crop targets are in the [pH and EC targets tool](/tools/ph-ec-targets/).
+
+## How much pH drift is normal?
+
+More than most growers expect. e-GRO's alert on hydroponic leafy greens says pH "can change much more quickly than in container production, often 1 to 2 units a day." Hansen, writing from Ohio State's research center in Wooster, reports the same 1–2 units in a day and explains why: water and inert substrates such as perlite or rockwool have very little pH buffering. In potting mixes with peat or coir, his group needed about a week to move pH 0.5–1.0 units.
+
+His trial also shows what a fast-growing crop does: solution pH "often climbed 1 pH unit higher than the set points within a few hours," faster than staff could correct it by hand two to three times a day. Only automatic acid dosing kept it on target. Utah State's automated system now holds pH to within **0.1 units** (Langenfeld and Bugbee 2024), but that takes an electrode, a controller and a dosing valve.
+
+**Our recommendation:** for a home reservoir, a change of a few tenths of a unit between daily checks is ordinary and needs only the usual correction. Act on the pattern when pH leaves 5.5–6.5 every day, or when one correction doesn't last until the next check. Those cut-offs are our reading of the sources above, not a published rule.
+
+## Read the pattern: what your meter is telling you
+
+Write down the pH at the same time each day for a week, with a note of every addition. The shape of that log points to the cause.
+
+![Five patterns of pH change and their likely causes. A slow rise over days points to nitrate uptake. A rebound within hours of adding acid points to alkaline water. A slow fall over days points to ammonium in the fertilizer. Swings both ways from a few drops point to too little buffer, from soft or RO water or a small reservoir. Jumps with no pattern point to the meter.](/images/guides/hydroponic-ph-keeps-changing-patterns.svg)
+
+*Drift patterns and their usual causes. Nitrogen effects from Langenfeld and Bugbee (2024, 2025); water limits from Missouri G6984 and Purdue HO-242-W; meter drift from UMass. Matching patterns to causes is our reading of those sources, not a published test.*
+
+| Pattern | Likely cause | Go to |
+| --- | --- | --- |
+| Rises slowly over days, faster as plants grow | Nitrate uptake | Cause 1 |
+| Falls slowly over days | Ammonium in the fertilizer | Cause 1 |
+| Back up within hours of adding acid; jumps after top-ups | Alkaline (hard) water | Cause 2 |
+| Big moves both ways from a few drops | Soft or RO water, little buffer | Cause 3 |
+| Steady early, moving faster later in the crop | Reservoir small for the plants | Cause 4 |
+| Moves in the first days after planting, then settles | New growing media | Cause 5 |
+| Up after pH up, down after pH down, never settling | Over-correcting | Cause 6 |
+| Readings jump with no pattern, or two meters disagree | Meter drift | Cause 7 |
+
+## Why hydroponic pH keeps changing: seven causes
+
+### 1. The plants themselves
+
+"The form of nitrogen in solution dictates pH changes," write Utah State's Langenfeld and Bugbee (2024). Roots take up nitrate along with a proton, which raises pH; ammonium uptake releases a proton and lowers it. Because many hydroponic fertilizers contain only nitrate, pH rises over time and acid has to be added. In the trial they cite (Clark 1982), a nitrate-only solution rose from **5.5 to 7.0 in a week**, while one with **11% ammonium** stayed between 5.0 and 6.0.
+
+Too much ammonium swings it the other way. In a USDA strawberry study, solutions containing ammonium fell from **pH 5.7 to 4.2 within 2–3 days** (Yafuso and Boldt 2024). Alabama Extension notes that lettuce solution pH tends to drop as plants age. Michigan State adds that microbes turning ammonium into nitrate release acid; in organic or microbe-rich reservoirs that can add to a fall (our reading).
+
+### 2. Hard water that keeps pulling pH back up
+
+Alkalinity is the carbonate and bicarbonate in your water, in ppm (mg/L) as calcium carbonate (CaCO₃). Purdue says it is usually alkalinity, not water pH, that causes high-pH problems. Acid you add is spent neutralizing it, and every top-up brings in more. Missouri says that above **160 ppm** more acid is needed to change pH.
+
+Utah State's fix is simple: they bring top-up water to **pH 6** before it goes into the reservoir, which converts the bicarbonate to carbon dioxide, and found little difference in pH control between waters of different alkalinity (Langenfeld and Bugbee 2024).
+
+### 3. Water with no buffer at all
+
+The opposite problem. Missouri warns that below **40 ppm** alkalinity, pH "changes constantly" and needs constant monitoring. Reverse osmosis (RO), distilled and rainwater fall in this group. Michigan State puts the buffering level for containers at 80–120 ppm and says pH can fluctuate very rapidly below it. With nothing to soak up acid or base, a drop of pH down can overshoot and the next drop of pH up overshoots back.
+
+![Range chart of how far pH moved in published hydroponic tests, on a scale from pH 3.5 to 7.5 with the 5.5 to 6.5 target band shaded. A nitrate-only solution rose from 5.5 to 7.0 in a week. Strawberry solutions with ammonium fell from 5.7 to 4.2 in 2 to 3 days. A solution with 11 percent ammonium stayed between 5.0 and 6.0. A 5 millimolar MES buffer held 5.4 to 5.8. Automated acid dosing held 5.7 to 5.9. A 0.8 millimolar potassium bicarbonate buffer held 5.76 to 5.84.](/images/guides/hydroponic-ph-keeps-changing-buffer-ranges.svg)
+
+*How far pH moved, by solution. Nitrate-only and 11% ammonium: Clark 1982, cited in Langenfeld and Bugbee 2025. Ammonium solutions, MES and bicarbonate: Yafuso and Boldt 2024 (MES as 5.6 ± 0.2, bicarbonate as 5.8 ± 0.04). Automated dosing: Langenfeld and Bugbee 2025 (5.80 ± 0.10). The tests ran for different lengths of time.*
+
+### 4. A reservoir that is small for the plants
+
+Less water means each plant's uptake moves pH further. Virginia Tech advises **¼–1 gallon (about 1–4 L) of reservoir per plant** in NFT and says to oversize the reservoir to buffer pH and nutrient changes. Utah State says a solution depth of at least **20 cm (8 in)** stabilizes nutrient concentrations. Oregon State notes that Dutch buckets give greater buffering capacity than NFT, and Alabama that recirculating NFT runs on a smaller working volume. Mature plants also drink faster: Utah State refilled more than **5 L (about 1.3 gal) a day, 10% of a 50 L (13 gal) tank**. See [reservoir size by system](/equipment/hydroponic-reservoir-size/).
+
+### 5. New growing media
+
+Rockwool starts alkaline: UF/IFAS gives **pH 7–8.5** and says soaking to lower it may be required; Oklahoma State gives 7.0–8.0 and says to condition it with a low-pH soak to 5.5–6.0. Peat runs the other way at **pH 3.8–4.5** (Oklahoma State), and UF/IFAS says to rinse coir before use. Fresh media can move pH for the first days after planting (our reading). Our [rockwool vs coco coir guide](/equipment/rockwool-vs-coco-coir/) covers preparing both.
+
+### 6. Chasing the number
+
+Adding pH down, then pH up, then pH down again is a pattern of its own. Hansen's advice: let the solution mix, check after mixing, and "be careful not to overshoot the mark by adding too much at first." Utah State notes that acid and base injectors "will often counteract each other." Oklahoma State also advises against algicides in hydroponic systems because they cause pH swings; cover the reservoir to keep light out instead.
+
+### 7. A meter that drifts
+
+UMass says readings "drift over time even on expensive meters," so calibrate at the start of each session until you know how much yours drifts. Missouri calibrates weekly at pH 4 and 7. Purdue recommends meters with automatic temperature compensation. Utah State recalibrates its continuous electrodes at least once a month and finds they begin to drift after about a year of constant use. Our [pH meter guide](/best/hydroponic-ph-meter/) covers calibration.
+
+## How often should you check? Sources differ
+
+| Source | How often | Context |
+| --- | --- | --- |
+| e-GRO (Cornell) | At least once a day | Hydroponic leafy greens and herbs |
+| Hansen (Ohio State) | At least every day | Hydroponics generally |
+| Oklahoma State | Daily, at the same time | Hydroponics |
+| Virginia Tech | Two to three times a week | NFT leafy greens |
+| Missouri | Constantly when alkalinity is under 40 ppm | Low-buffer water |
+
+The gap reflects how much each system buffers: a larger NFT reservoir moves less than a small tank with fast-growing plants. **Our recommendation:** check daily for the first two weeks of every new setup, new water source or new fertilizer. Once your log shows pH staying inside 5.5–6.5 between checks, two or three checks a week, as Virginia Tech advises, is a reasonable minimum.
+
+## How to stop pH drifting
+
+Each fix targets one of the causes above. Choose by your pattern.
+
+| Fix | What it does | Best for | Source |
+| --- | --- | --- | --- |
+| Pre-adjust top-up water to about pH 6 | Removes bicarbonate before it enters | Hard water, rebound after acid | Langenfeld and Bugbee 2024 |
+| Blend tap water into RO water | Brings alkalinity into 40–160 ppm | Swings both ways | University of Missouri |
+| Fertilizer with a small ammonium share | Balances nitrate's upward push | Steady rise | Clark 1982 via Langenfeld and Bugbee 2025 |
+| Bigger reservoir, at least 20 cm (8 in) deep | Dilutes each day's uptake | Faster drift as plants grow | Virginia Tech; Langenfeld and Bugbee 2024 |
+| Pre-soak rockwool | Removes the starting alkalinity | Drift right after planting | UF/IFAS; Oklahoma State |
+| Calibrate the meter | Removes false drift | Erratic readings | UMass; Missouri |
+| Change the solution on schedule | Resets the chemistry | Long-running reservoirs | Oklahoma State; Kentucky |
+
+**About ammonium:** Clark's solution held steady at 11% ammonium, and Utah State cites lettuce taking up less potassium and calcium above **25%** ammonium-N. Your label's guaranteed analysis lists nitrate and ammoniacal nitrogen separately. Utah State's own control solution uses a **3:1 molar ratio** of nitrate to ammonium, dosed only when pH rises, rather than a fixed share in the fertilizer.
+
+**About buffers:** research labs steady pH with MES, a buffer Bugbee and Salisbury describe as biologically inert. They found **1 mM** MES stabilized pH with no growth difference across beans, corn, lettuce, tomatoes and wheat; the USDA strawberry study held **5.6 ± 0.2** with 5 mM. They also found that solid carbonate salts temporarily slow a falling pH but give almost no protection against a rising one. Bicarbonate held a nitrate-only solution at **5.8 ± 0.04** in the strawberry study (0.8 mM potassium bicarbonate), because bicarbonate is alkalinity. Phosphoric acid helps buffer too, but adds excess phosphorus (Langenfeld and Bugbee 2024). No source we read gives a home dose for MES, and it is a lab chemical; the more practical home buffer is water in Missouri's 40–160 ppm range.
+
+## Step by step: a routine that keeps pH steady
+
+1. **Calibrate the meter** with fresh pH 4 and 7 buffer (Missouri, UMass).
+2. **Know your water.** Get the supplier's report or test alkalinity. Under 40 ppm, blend in some tap water; well above 120 ppm, plan to acidify top-up water (Missouri; Purdue).
+3. **Prepare the media.** Soak new rockwool to bring it toward 5.5–6.0 (Oklahoma State); rinse coir (UF/IFAS).
+4. **Mix nutrients, then set EC, then pH.** Oklahoma State adjusts pH only after EC is in range. See [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) and the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/).
+5. **Bring pH into 5.5–6.5** (5.8–6.0 for greens and herbs) in small additions, stirring and waiting several minutes between them (Oklahoma State; Hansen).
+6. **Read at the same time each day** with the pump or air stone running, and log the number and anything you added.
+7. **Correct only outside the band**, and only part of the way at first, so you don't overshoot.
+8. **Pre-treat top-up water** to about pH 6 if your log shows a jump after every top-up (Langenfeld and Bugbee 2024).
+9. **Change the solution** about every two weeks (Oklahoma State) or every 3–4 weeks for lettuce (Kentucky).
+
+In [Kratky](/systems/kratky-hydroponics/) setups you don't adjust after planting, so start mid-band with buffered water. In [deep water culture](/systems/deep-water-culture-hydroponics/), a larger tank per plant makes pH easier to hold.
+
+## Troubleshooting pH that won't stay put
+
+| What you see | Likely cause | What to do | Source |
+| --- | --- | --- | --- |
+| pH up a little every day | Nitrate uptake (normal) | Correct daily; consider a little ammonium | Langenfeld and Bugbee 2024, 2025 |
+| pH down a little every day | Ammonium in the fertilizer | Use a fertilizer with less ammonium | Yafuso and Boldt 2024 |
+| pH back up within hours of acid | High-alkalinity water | Pre-adjust top-up water; blend in RO | Purdue; Langenfeld and Bugbee 2024 |
+| Swings both ways from a few drops | Under 40 ppm alkalinity | Blend in tap water; smaller doses | University of Missouri |
+| Drift speeds up as plants grow | Reservoir small for the plants | Add volume; top up more often | Virginia Tech; Kentucky |
+| pH rises in the first days | New rockwool | Pre-soak next time; correct gently | UF/IFAS; Oklahoma State |
+| pH swings after an algae treatment | Algicide | Stop it; cover the reservoir | Oklahoma State |
+| Readings jump around | Meter drift | Recalibrate with fresh buffer | UMass; Purdue |
+| pH won't hold after several corrections | Solution worn out | Change the solution | Oklahoma State |
+
+The [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/) covers EC targets and change intervals.
+
+## Frequently asked questions
+
+### Is it normal for hydroponic pH to change every day?
+
+Yes. e-GRO and Ohio State's Hansen both report changes of 1–2 units in a day, because water and inert media hold little buffer. What matters is whether it stays inside 5.5–6.5 between checks.
+
+### Why does my pH go up after I lower it?
+
+Usually hard water. The bicarbonate in it neutralizes the acid and pulls pH back up, and each top-up adds more. Bring top-up water to about pH 6 before adding it, as Utah State does.
+
+### Why does my pH go up and down?
+
+Swings in both directions usually mean too little buffer (alkalinity under 40 ppm, Missouri), a small reservoir, over-correcting, or a meter that needs calibrating.
+
+### Should I adjust pH every day?
+
+Check daily, but adjust only when pH leaves 5.5–6.5 (5.5–6.0 for greens and basil). Small, partial corrections avoid overshooting, which Hansen warns against.
+
+### Does a bigger reservoir really help?
+
+Yes. Virginia Tech advises oversizing the reservoir to buffer pH changes, and Utah State keeps solutions at least 20 cm (8 in) deep to stabilize nutrient concentrations.
+
+*Figures in this guide come from the university, government and peer-reviewed sources listed below. Clark's 1982 results are as cited by Langenfeld and Bugbee (2025); we did not read Clark's paper. Bugbee and Salisbury (1985) was read as its abstract only. Hansen's article appeared in a trade magazine and describes his Ohio State research. Michigan State and Purdue HO-242-W were written for container media; we use them for buffering principles. The drift patterns, the "few tenths a day" guide, the checking schedule after two weeks and the note on fresh media are our reading, not published values. No source gives a home dose for MES. HydroRigor has not run these tests itself.*
