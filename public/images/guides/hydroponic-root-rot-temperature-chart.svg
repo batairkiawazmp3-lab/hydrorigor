@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" width="640" height="820" role="img" aria-labelledby="t d">
+  <title id="t">Cooler water slowed Pythium root rot in Cornell's spinach trial</title>
+  <desc id="d">Spinach inoculated with Pythium aphanidermatum, 28 days later. In solution at 18 °C (64 °F), 50 percent of roots were still white and 6 percent of leaves were damaged. At 24 °C (75 °F), no roots were still white and 50 percent of leaves were damaged.</desc>
+  <rect width="640" height="820" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Cool water slows rot</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Spinach with Pythium, day 28</text>
+
+    <rect x="20" y="110" width="22" height="22" rx="4" fill="#0F766E"/>
+    <text x="52" y="129" font-size="20" fill="#0E1A14">18 °C (64 °F) solution</text>
+    <rect x="340" y="110" width="22" height="22" rx="4" fill="#B45309"/>
+    <text x="372" y="129" font-size="20" fill="#0E1A14">24 °C (75 °F)</text>
+
+    <rect x="20" y="156" width="600" height="280" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="40" y="196" font-size="24" font-weight="800" fill="#0E1A14">Roots still white</text>
+    <rect x="40" y="226" width="270" height="56" rx="6" fill="#0F766E"/>
+    <text x="324" y="264" font-size="26" font-weight="800" fill="#0F766E">50%</text>
+    <rect x="40" y="306" width="4" height="56" fill="#B45309"/>
+    <text x="58" y="344" font-size="26" font-weight="800" fill="#B45309">0%</text>
+    <text x="40" y="412" font-size="20" fill="#3F5248">Bar length: share of 100%</text>
+
+    <rect x="20" y="456" width="600" height="280" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="40" y="496" font-size="24" font-weight="800" fill="#0E1A14">Leaves damaged</text>
+    <rect x="40" y="526" width="32" height="56" rx="6" fill="#0F766E"/>
+    <text x="86" y="564" font-size="26" font-weight="800" fill="#0F766E">6%</text>
+    <rect x="40" y="606" width="270" height="56" rx="6" fill="#B45309"/>
+    <text x="324" y="644" font-size="26" font-weight="800" fill="#B45309">50%</text>
+    <text x="40" y="712" font-size="20" fill="#3F5248">Lower is better</text>
+
+    <text x="20" y="782" font-size="20" fill="#3F5248">Cornell CEA spinach report, 2005, Ch. 1</text>
+  </g>
+</svg>

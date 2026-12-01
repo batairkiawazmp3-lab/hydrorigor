@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 940" width="640" height="940" role="img" aria-labelledby="t d">
+  <title id="t">Healthy hydroponic roots compared with root rot</title>
+  <desc id="d">Healthy roots are white or cream, firm and well branched with fine root hairs. Roots with root rot turn brown, grey-brown or yellow-brown, look soft and water-soaked, have few root hairs, and the outer layer slips off when pulled, leaving a thin inner strand. Above the water, rot shows first as wilting in the heat of the day, tip burn and stunting.</desc>
+  <rect width="640" height="940" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Healthy roots or root rot?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Lift a net pot and compare</text>
+
+    <rect x="20" y="112" width="290" height="560" rx="14" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+    <text x="40" y="150" font-size="24" font-weight="800" fill="#15803D">Healthy</text>
+    <path d="M110 200 L 220 200 L 205 240 L 125 240 Z" fill="#94A3B8"/>
+    <path d="M165 175 C 150 150, 120 150, 112 168 C 130 176, 150 178, 165 190 Z" fill="#4D7C0F"/>
+    <path d="M165 175 C 180 150, 210 150, 218 168 C 200 176, 180 178, 165 190 Z" fill="#4D7C0F"/>
+    <path d="M165 240 C 160 330, 150 420, 140 520 M150 260 C 130 330, 110 400, 96 480 M180 260 C 200 340, 215 420, 228 500 M165 280 C 175 380, 180 460, 176 560 M140 300 C 120 380, 120 450, 116 540 M190 300 C 210 380, 205 460, 200 540" stroke="#F1EEDC" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M150 360 L 128 372 M146 420 L 124 430 M178 380 L 200 392 M176 450 L 198 460 M140 480 L 120 492 M200 470 L 222 480" stroke="#E7E3C6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="40" y="606" font-size="22" font-weight="700" fill="#0E1A14">White or cream</text>
+    <text x="40" y="640" font-size="22" font-weight="700" fill="#0E1A14">Firm, many hairs</text>
+
+    <rect x="330" y="112" width="290" height="560" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <text x="350" y="150" font-size="24" font-weight="800" fill="#B45309">Root rot</text>
+    <path d="M420 200 L 530 200 L 515 240 L 435 240 Z" fill="#94A3B8"/>
+    <path d="M475 190 C 462 168, 438 172, 430 192 C 446 192, 462 194, 475 200 Z" fill="#65A30D"/>
+    <path d="M475 190 C 488 168, 512 172, 520 192 C 504 192, 488 194, 475 200 Z" fill="#65A30D"/>
+    <path d="M475 240 C 470 300, 462 350, 456 400 M462 255 C 446 300, 432 340, 424 380 M490 255 C 504 300, 512 340, 518 390 M478 270 C 484 330, 486 380, 482 430" stroke="#8B5E34" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M456 400 L 452 470 M482 430 L 482 500" stroke="#8B5E34" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="424" cy="382" r="8" fill="#5B3A1E"/>
+    <circle cx="518" cy="392" r="8" fill="#5B3A1E"/>
+    <text x="350" y="538" font-size="22" font-weight="700" fill="#0E1A14">Brown and soft</text>
+    <text x="350" y="572" font-size="22" font-weight="700" fill="#0E1A14">Water-soaked</text>
+    <text x="350" y="606" font-size="22" font-weight="700" fill="#0E1A14">Few root hairs</text>
+    <text x="350" y="640" font-size="22" font-weight="700" fill="#0E1A14">Outer skin slips off</text>
+
+    <rect x="20" y="692" width="600" height="190" rx="14" fill="#FFFFFF" stroke="#3F5248" stroke-width="3"/>
+    <text x="40" y="732" font-size="24" font-weight="800" fill="#0E1A14">Above the water</text>
+    <text x="40" y="770" font-size="22" fill="#0E1A14">1. Stunting, before any wilting</text>
+    <text x="40" y="806" font-size="22" fill="#0E1A14">2. Wilting on hot afternoons</text>
+    <text x="40" y="842" font-size="22" fill="#0E1A14">3. Tip burn, then lasting wilt</text>
+    <text x="20" y="920" font-size="20" fill="#3F5248">CSU, UMass, UConn; Sutton et al. 2006</text>
+  </g>
+</svg>
