@@ -174,6 +174,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-ph-too-low': 'beaker-measure',
   // Long white roots hanging below a lifted net pot: the root zone whose uptake moves solution pH; no photo of a home reservoir pH log yet.
   'hydroponic-ph-keeps-changing': 'dwc-net-pot-roots',
+  // Plain water pouring into a clear glass: diluting with plain water is the fix this guide sets out; no photo of a home reservoir EC test yet.
+  'hydroponic-ec-too-high': 'water-pour-glass',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

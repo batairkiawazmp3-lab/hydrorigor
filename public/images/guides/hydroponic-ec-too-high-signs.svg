@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Five signs that hydroponic EC is too high</title>
+  <desc id="d">Brown, dry leaf edges and tips. Wilting even though roots sit in water. Dark root tips or roots dying back. Slow growth and dropped lower leaves. A white salt crust on media or the reservoir rim. Confirm with a calibrated EC meter.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Signs EC is too high</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Check the meter before you act</text>
+    <rect x="20" y="112" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <path d="M60 220 C 40 180, 60 140, 110 128 C 140 160, 140 200, 60 220 Z" fill="#4D7C0F"/>
+    <path d="M110 128 C 125 140, 136 160, 134 180 L 122 176 C 124 158, 116 142, 104 132 Z" fill="#92400E"/>
+    <path d="M60 220 C 80 214, 100 204, 116 192 L 122 200 C 104 212, 82 220, 62 224 Z" fill="#92400E"/>
+    <text x="164" y="168" font-size="24" font-weight="800" fill="#0E1A14">Brown, dry leaf edges</text>
+    <text x="164" y="206" font-size="20" fill="#B45309" font-weight="700">Tips and margins burn first</text>
+    <rect x="20" y="256" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <path d="M90 360 L 90 300" stroke="#4D7C0F" stroke-width="6" fill="none"/>
+    <path d="M90 300 C 70 300, 56 316, 52 340" stroke="#4D7C0F" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M90 300 C 110 300, 124 316, 128 340" stroke="#4D7C0F" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <text x="164" y="312" font-size="24" font-weight="800" fill="#0E1A14">Wilting in water</text>
+    <text x="164" y="350" font-size="20" fill="#B45309" font-weight="700">Salt pulls water from roots</text>
+    <rect x="20" y="400" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <path d="M90 420 L 90 470 M90 440 L 66 500 M90 440 L 114 500 M90 460 L 90 510" stroke="#E7E5C8" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="66" cy="502" r="7" fill="#78350F"/>
+    <circle cx="114" cy="502" r="7" fill="#78350F"/>
+    <circle cx="90" cy="512" r="7" fill="#78350F"/>
+    <text x="164" y="456" font-size="24" font-weight="800" fill="#0E1A14">Dark root tips</text>
+    <text x="164" y="494" font-size="20" fill="#B45309" font-weight="700">Roots die back</text>
+    <rect x="20" y="544" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <rect x="56" y="620" width="20" height="30" rx="4" fill="#4D7C0F"/>
+    <rect x="86" y="600" width="20" height="50" rx="4" fill="#4D7C0F"/>
+    <rect x="116" y="578" width="20" height="72" rx="4" fill="#4D7C0F"/>
+    <text x="164" y="600" font-size="24" font-weight="800" fill="#0E1A14">Slow growth</text>
+    <text x="164" y="638" font-size="20" fill="#B45309" font-weight="700">Lower leaves drop</text>
+    <rect x="20" y="688" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#3F5248" stroke-width="3"/>
+    <rect x="50" y="730" width="90" height="60" rx="6" fill="#CBD5E1"/>
+    <rect x="50" y="722" width="90" height="14" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+    <text x="164" y="744" font-size="24" font-weight="800" fill="#0E1A14">White crust</text>
+    <text x="164" y="782" font-size="20" fill="#3F5248" font-weight="700">On media or the tank rim</text>
+    <text x="20" y="846" font-size="20" fill="#3F5248">UMass and Maryland Extension</text>
+  </g>
+</svg>

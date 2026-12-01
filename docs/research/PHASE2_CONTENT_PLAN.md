@@ -71,7 +71,7 @@ Stages from the workbook's Publishing Sequence:
 | 81 | Stage 5 | problems | articles | Hydroponic pH Too High: Causes and Fixes | hydroponic ph too high | Informational | Editorial gap |  |  | `hydroponic-ph-too-high` | Published 2026-11-29 as "Hydroponic pH Too High: Causes, Fixes & How to Lower It" |
 | 82 | Stage 5 | problems | articles | Hydroponic pH Too Low: Causes and Fixes | hydroponic ph too low | Informational | Editorial gap |  |  | `hydroponic-ph-too-low` | Published 2026-11-30 as "Hydroponic pH Too Low: Causes, Fixes & How to Raise It" |
 | 83 | Stage 5 | problems | articles | Why Hydroponic pH Keeps Drifting | hydroponic ph keeps changing | Informational | Editorial gap |  |  | `hydroponic-ph-keeps-changing` | Published 2026-11-30 as "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It" |
-| 84 | Stage 5 | problems | articles | Hydroponic EC Too High: What to Do | hydroponic ec too high | Informational | Editorial gap |  |  | `hydroponic-ec-too-high` |  |
+| 84 | Stage 5 | problems | articles | Hydroponic EC Too High: What to Do | hydroponic ec too high | Informational | Editorial gap |  |  | `hydroponic-ec-too-high` | Published 2026-12-01 as "Hydroponic EC Too High: Signs, Causes & How to Lower It" |
 | 85 | Stage 5 | problems | articles | Hydroponic EC Too Low: What to Do | hydroponic ec too low | Informational | Editorial gap |  |  | `hydroponic-ec-too-low` |  |
 | 86 | Stage 5 | problems | articles | Hydroponic Root Rot: Symptoms, Causes and Prevention | hydroponic root rot | Informational | Editorial gap |  |  | `hydroponic-root-rot` |  |
 | 87 | Stage 5 | problems | articles | How to Stop Algae in a Hydroponic System | algae in hydroponic system | Informational | Editorial gap |  |  | `algae-in-hydroponic-system` |  |
