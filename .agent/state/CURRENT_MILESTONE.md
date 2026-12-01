@@ -155,7 +155,35 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 82 `/problems/hydroponic-ph-too-low/`~~ (published 2026-11-30, "Hydroponic pH Too Low: Causes, Fixes & How to Raise It").
         ~~ID 83 `/problems/hydroponic-ph-keeps-changing/`~~ (published 2026-11-30, "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It"; afternoon run).
         ~~ID 84 `/problems/hydroponic-ec-too-high/`~~ (published 2026-12-01, "Hydroponic EC Too High: Signs, Causes & How to Lower It").
-        Next: ID 85 `/problems/hydroponic-ec-too-low/`.
+        Next (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
+        "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
+        measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
+        (ID 88) 10 / 13 and "hydroponic nutrient deficiency chart" (ID 90) 0 / 4 on the same date, so ID 85
+        follows ID 86 only to keep the EC pair together. After ID 86, take items 27 and 28 (ranking work),
+        then return here for ID 85 and IDs 87–98 in plan order. The daily Ubersuggest quota (3 reports on
+        the free tier) ran out before IDs 87, 89 and 91–98 were measured; the next review should check them.
+
+Added 2026-12-01 by the monthly SEO review. Ubersuggest (US, 2026-12-01) shows Google ranking these
+pages for low-difficulty, higher-volume terms on pages 3–6; a strengthening pass (clearer direct
+answer for the ranked query, more internal links, no invented figures) is the cheapest way to move them.
+
+27. [ ] `/systems/deep-water-culture-hydroponics/` — strengthening pass (rebuilt 2026-11-07). Ranked for
+        "deep water culture hydroponic systems" (4,400 / 21) at 52, "deep water culture hydroponics system"
+        (3,600 / 17) at 58, "hydroponic dwc" (1,900 / 29) at 64 and "hydroponics system dwc" (4,400 / 22) at 69
+        (Ubersuggest, US, 2026-12-01). Keep the route and title intent.
+28. [ ] `/best/hydroponic-ph-meter/` — strengthening pass (published 2026-11-14). Ranked for "hydroponics ph
+        meter" (480 / 14) at 28, "hydroponic ph meter" at 57 and "hydroponic ph meters" at 71 (Ubersuggest, US,
+        2026-12-01): the closest page to page 1 among measured terms. No named products until an affiliate
+        programme is approved.
+29. [ ] `/crops/hydroponic-strawberries/` — strengthening pass, after two more Stage 5 guides ship. Ranked for
+        "strawberry plants for hydroponics" (6,600 / 26) at 55 and "hydros strawberry" (1,000 / 24) at 30
+        (Ubersuggest, US, 2026-12-01). Answer "which strawberry plants to grow hydroponically" near the top.
+
+### New articles
+Monthly SEO review, 2026-12-01: no topics added. The only fresh keyword figure for an unplanned or
+unscheduled topic this month was "hydroponic root rot" (210 / 12, Ubersuggest US 2026-12-01), which is
+already plan ID 86 and now leads item 26. Ubersuggest's free daily quota ran out and OpenRush has no
+credits, so no other candidates could be measured; none are added without data.
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the

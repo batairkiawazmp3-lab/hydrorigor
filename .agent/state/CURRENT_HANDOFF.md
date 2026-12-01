@@ -14,6 +14,15 @@ Updated: 2026-12-01
 
 ## Open items for the owner
 
+- **Monthly SEO review (2026-12-01):** queue reordered: ID 86 (root rot, 210 / 12) now comes next,
+  then strengthening passes for DWC (item 27), the pH meter guide (item 28) and, later, strawberries
+  (item 29), all from Ubersuggest US rankings dated 2026-12-01. Internal links added to the three
+  under-linked guides (best plants for beginners, kale, cilantro); titles and descriptions were all
+  within limits. Limits of this run: Ubersuggest's free tier allows 3 keyword reports a day, so most
+  Stage 5 topics are unmeasured; OpenRush returned "insufficient credits"; and the live-page check
+  reached only `/systems/` (healthy) because web fetches needed a permission nobody was present to
+  grant. Owner options: allow web fetches of hydrorigor.com for scheduled runs, add OpenRush credits or
+  a paid Ubersuggest plan if you want fuller keyword data each month.
 - **Content queue (2026-11-29):** ID 55 finished queue item 25 (Stage 3). The afternoon run found the queue empty and added item 26, Stage 5 troubleshooting guides (IDs 81–98) in plan order, taking ID 81 (high pH) as the first; ID 82 (low pH) and ID 83 (pH keeps changing) shipped 2026-11-30 and ID 84 (EC too high) on 2026-12-01; next is ID 85 (EC too low). Buyer guides (IDs 56–58, 60–65, 67) still wait for an affiliate programme. The monthly SEO review on 2026-12-01 may reorder item 26 or replace it; tell a run if you'd rather it paused new guides instead.
 - **Dependency audit exception (approved by the owner 2026-11-18, expires 2026-12-18):** CI's
   production audit (`npm run audit:prod`, now `scripts/audit-prod.mjs`) still fails on any high or
