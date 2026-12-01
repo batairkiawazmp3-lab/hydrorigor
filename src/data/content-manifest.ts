@@ -473,6 +473,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['osu-ph-ec-guide', 'vt-nft-systems', 'uky-hydroponic-lettuce', 'purdue-lettuce-ec-ho309', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'ifas-lettuce-salinity-ae610', 'li-stanghellini-challa-tomato-ec-2001', 'wu-kubota-tomato-high-ec-lycopene-2008', 'currey-herbs-ec-dli-2019', 'kasampalis-mint-salinity-2021', 'umass-soluble-salts-ec', 'umd-high-soluble-salts-indoor', 'mu-nutrient-solutions', 'purdue-nemali-recycled-solution-2017', 'sare-fne24-085-nutrient-replacement', 'ifas-water-nutrient-management-hs1274', 'langenfeld-bugbee-zero-discharge-2024', 'ohio-state-root-zone-leafy-greens-2019', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 86,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Root Rot: Symptoms, Causes & How to Fix It',
+    route: 'hydroponic-root-rot',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic root rot',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['csu-planttalk-root-disease-hydroponics', 'egro-root-disease-hydroponics-2022', 'umass-root-diseases-greenhouse', 'uconn-root-rot-greenhouse', 'sutton-pythium-hydroponic-review-2006', 'cornell-cea-spinach-2005', 'shelford-pythium-spinach-risk-2010', 'lau-mattson-h2o2-organic-lettuce-2021', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'gillespie-basil-low-ph-2020', 'hortsci-spinach-acidic-solution-2021', 'vt-system-crop-comparisons', 'uky-hydroponic-lettuce', 'sdsu-small-scale-hydroponics-p00337', 'uga-dissolved-oxygen-kale-arugula-2025', 'ifas-do-fish-production-fa27', 'ohio-state-root-zone-leafy-greens-2019', 'osu-ph-ec-guide', 'ifas-lettuce-small-systems', 'isu-clean-disinfect-containers'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
