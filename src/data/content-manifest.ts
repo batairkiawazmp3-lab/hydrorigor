@@ -461,6 +461,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['egro-iron-deficiency-leafy-greens-2016', 'hansen-greenhouse-grower-ph-2012', 'mu-nutrient-solutions', 'langenfeld-bugbee-ammonium-ph-2025', 'langenfeld-bugbee-zero-discharge-2024', 'yafuso-boldt-strawberry-dwc-protocol-2024', 'bugbee-salisbury-mes-1985', 'msu-phix-substrate-ph', 'purdue-alkalinity-ho242', 'vt-nft-systems', 'osu-hydro-hints-buckets', 'ifas-common-hydroponic-media-ep623', 'okstate-soilless-growing-mediums', 'okstate-algae-control-greenhouse', 'osu-ph-ec-guide', 'umass-ph-ec-pens', 'purdue-inhouse-ph-ec', 'aces-greenhouse-lettuce-anr2903', 'uky-hydroponic-lettuce'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 84,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic EC Too High: Signs, Causes & How to Lower It',
+    route: 'hydroponic-ec-too-high',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic ec too high',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['osu-ph-ec-guide', 'vt-nft-systems', 'uky-hydroponic-lettuce', 'purdue-lettuce-ec-ho309', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'ifas-lettuce-salinity-ae610', 'li-stanghellini-challa-tomato-ec-2001', 'wu-kubota-tomato-high-ec-lycopene-2008', 'currey-herbs-ec-dli-2019', 'kasampalis-mint-salinity-2021', 'umass-soluble-salts-ec', 'umd-high-soluble-salts-indoor', 'mu-nutrient-solutions', 'purdue-nemali-recycled-solution-2017', 'sare-fne24-085-nutrient-replacement', 'ifas-water-nutrient-management-hs1274', 'langenfeld-bugbee-zero-discharge-2024', 'ohio-state-root-zone-leafy-greens-2019', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

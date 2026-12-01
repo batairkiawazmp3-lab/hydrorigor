@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" width="640" height="700" role="img" aria-labelledby="t d">
+  <title id="t">How much of the tank to swap for plain water</title>
+  <desc id="d">Share of the reservoir to replace with RO or distilled water to lower EC. EC 2.0 to 1.6: 20 percent. 2.4 to 1.8: 25 percent. 2.4 to 1.6: 33 percent. 3.0 to 1.8: 40 percent. 3.0 to 1.6: 47 percent. 2.4 to 1.2: 50 percent.</desc>
+  <rect width="640" height="700" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Lower EC with plain water</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Share of the tank to replace</text>
+    <text x="20" y="140" font-size="20" font-weight="700" fill="#0E1A14">EC from → to</text>
+    <g>
+      <text x="20" y="196" font-size="22" font-weight="700" fill="#0E1A14">2.0 → 1.6</text>
+      <rect x="160" y="172" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="172" width="80" height="36" rx="8" fill="#15803D"/>
+      <text x="252" y="198" font-size="22" font-weight="800" fill="#0E1A14">20%</text>
+    </g>
+    <g>
+      <text x="20" y="276" font-size="22" font-weight="700" fill="#0E1A14">2.4 → 1.8</text>
+      <rect x="160" y="252" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="252" width="100" height="36" rx="8" fill="#15803D"/>
+      <text x="272" y="278" font-size="22" font-weight="800" fill="#0E1A14">25%</text>
+    </g>
+    <g>
+      <text x="20" y="356" font-size="22" font-weight="700" fill="#0E1A14">2.4 → 1.6</text>
+      <rect x="160" y="332" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="332" width="133" height="36" rx="8" fill="#15803D"/>
+      <text x="305" y="358" font-size="22" font-weight="800" fill="#0E1A14">33%</text>
+    </g>
+    <g>
+      <text x="20" y="436" font-size="22" font-weight="700" fill="#0E1A14">3.0 → 1.8</text>
+      <rect x="160" y="412" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="412" width="160" height="36" rx="8" fill="#15803D"/>
+      <text x="332" y="438" font-size="22" font-weight="800" fill="#0E1A14">40%</text>
+    </g>
+    <g>
+      <text x="20" y="516" font-size="22" font-weight="700" fill="#0E1A14">3.0 → 1.6</text>
+      <rect x="160" y="492" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="492" width="187" height="36" rx="8" fill="#15803D"/>
+      <text x="359" y="518" font-size="22" font-weight="800" fill="#0E1A14">47%</text>
+    </g>
+    <g>
+      <text x="20" y="596" font-size="22" font-weight="700" fill="#0E1A14">2.4 → 1.2</text>
+      <rect x="160" y="572" width="400" height="36" rx="8" fill="#E2E8E0"/>
+      <rect x="160" y="572" width="200" height="36" rx="8" fill="#15803D"/>
+      <text x="372" y="598" font-size="22" font-weight="800" fill="#0E1A14">50%</text>
+    </g>
+    <text x="20" y="660" font-size="20" fill="#3F5248">Share = 1 − target ÷ current</text>
+  </g>
+</svg>

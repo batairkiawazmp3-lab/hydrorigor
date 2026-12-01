@@ -154,7 +154,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         Done: ~~ID 81 `/problems/hydroponic-ph-too-high/`~~ (published 2026-11-29, "Hydroponic pH Too High: Causes, Fixes & How to Lower It"; first troubleshooting guide, `/problems/` removed from `EMPTY_SECTION_PATHS`).
         ~~ID 82 `/problems/hydroponic-ph-too-low/`~~ (published 2026-11-30, "Hydroponic pH Too Low: Causes, Fixes & How to Raise It").
         ~~ID 83 `/problems/hydroponic-ph-keeps-changing/`~~ (published 2026-11-30, "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It"; afternoon run).
-        Next: ID 84 `/problems/hydroponic-ec-too-high/`.
+        ~~ID 84 `/problems/hydroponic-ec-too-high/`~~ (published 2026-12-01, "Hydroponic EC Too High: Signs, Causes & How to Lower It").
+        Next: ID 85 `/problems/hydroponic-ec-too-low/`.
 
 Any page that the daily Search Console check finds at positions 8–20 with 30+ impressions
 goes to the top of this queue (ranking work); pages already in the top 10 with CTR below the
