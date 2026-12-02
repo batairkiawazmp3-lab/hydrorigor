@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1260" width="640" height="1260" role="img" aria-labelledby="t d">
+  <title id="t">DWC, Kratky and NFT compared: where the roots get oxygen</title>
+  <desc id="d">Three water-culture systems side by side. Deep water culture: roots hang in a tank of solution and an air pump with an air stone runs all the time, aiming for 7 to 10 ppm dissolved oxygen with 4 ppm as the minimum; if the pump stops, roots are still in water. Kratky: all solution goes in before planting, no pump; the level falls as the plant drinks and roots in the moist air gap take in oxygen. NFT: a pump runs a thin film of solution along a sloped channel; if the pump stops, roots soon dry out.</desc>
+  <rect width="640" height="1260" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">DWC, Kratky or NFT?</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">Where the roots get their oxygen</text>
+    <text x="20" y="114" font-size="20" fill="#3F5248">Virginia Tech, Missouri, Kratky (Hawaii)</text>
+
+    <!-- DWC panel -->
+    <rect x="20" y="140" width="600" height="350" rx="18" fill="#FFFFFF" stroke="#C9D3CC" stroke-width="2"/>
+    <text x="44" y="182" font-size="26" font-weight="800" fill="#0E1A14">1. Deep water culture</text>
+    <rect x="60" y="250" width="250" height="20" fill="#E8EDE9" stroke="#5B6F64" stroke-width="2"/>
+    <path d="M120 250 C110 220 100 210 95 205 M120 250 C130 220 145 210 150 205" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M240 250 C230 220 220 210 215 205 M240 250 C250 220 265 210 270 205" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="50" y="240" width="270" height="200" rx="6" fill="none" stroke="#0E1A14" stroke-width="4"/>
+    <rect x="54" y="270" width="262" height="166" fill="#BFE3EA"/>
+    <path d="M120 270 L115 330 M120 270 L128 340 M120 270 L120 350 M240 270 L235 330 M240 270 L248 340 M240 270 L240 350" stroke="#D8C9A3" stroke-width="4" fill="none"/>
+    <rect x="140" y="414" width="80" height="14" rx="7" fill="#5B6F64"/>
+    <circle cx="160" cy="395" r="5" fill="#FFFFFF"/>
+    <circle cx="180" cy="375" r="6" fill="#FFFFFF"/>
+    <circle cx="200" cy="390" r="5" fill="#FFFFFF"/>
+    <circle cx="172" cy="345" r="6" fill="#FFFFFF"/>
+    <text x="344" y="250" font-size="20" font-weight="800" fill="#0E1A14">Roots in water</text>
+    <text x="344" y="278" font-size="20" fill="#3F5248">Air pump on 24 h</text>
+    <text x="344" y="318" font-size="22" font-weight="800" fill="#1F6B3A">7–10 ppm O₂</text>
+    <text x="344" y="346" font-size="20" fill="#3F5248">4 ppm minimum</text>
+    <text x="344" y="392" font-size="20" fill="#3F5248">Pump stops: roots</text>
+    <text x="344" y="418" font-size="20" fill="#3F5248">still in water</text>
+
+    <!-- Kratky panel -->
+    <rect x="20" y="510" width="600" height="350" rx="18" fill="#FFFFFF" stroke="#C9D3CC" stroke-width="2"/>
+    <text x="44" y="552" font-size="26" font-weight="800" fill="#0E1A14">2. Kratky (no pump)</text>
+    <rect x="130" y="620" width="110" height="20" fill="#E8EDE9" stroke="#5B6F64" stroke-width="2"/>
+    <path d="M185 620 C175 590 165 580 160 575 M185 620 C195 590 210 580 215 575" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <rect x="110" y="610" width="150" height="200" rx="6" fill="none" stroke="#0E1A14" stroke-width="4"/>
+    <rect x="114" y="710" width="142" height="96" fill="#BFE3EA"/>
+    <path d="M185 640 L170 700 L165 760 M185 640 L200 700 L205 770 M185 640 L185 790" stroke="#D8C9A3" stroke-width="4" fill="none"/>
+    <path d="M270 650 L270 700" stroke="#0E1A14" stroke-width="3"/>
+    <path d="M262 690 L270 706 L278 690" fill="#0E1A14"/>
+    <text x="300" y="640" font-size="20" font-weight="800" fill="#0E1A14">Fill once, no power</text>
+    <text x="300" y="680" font-size="20" fill="#3F5248">Level falls as the</text>
+    <text x="300" y="706" font-size="20" fill="#3F5248">plant drinks</text>
+    <text x="300" y="752" font-size="20" fill="#3F5248">Air gap feeds the</text>
+    <text x="300" y="778" font-size="20" fill="#3F5248">upper roots oxygen</text>
+
+    <!-- NFT panel -->
+    <rect x="20" y="880" width="600" height="350" rx="18" fill="#FFFFFF" stroke="#C9D3CC" stroke-width="2"/>
+    <text x="44" y="922" font-size="26" font-weight="800" fill="#0E1A14">3. NFT (thin film)</text>
+    <path d="M50 1000 L590 1050" stroke="#0E1A14" stroke-width="4"/>
+    <path d="M50 1030 L590 1080" stroke="#0E1A14" stroke-width="4"/>
+    <path d="M52 1024 L588 1074" stroke="#5FB3C6" stroke-width="6"/>
+    <path d="M150 1000 C140 970 130 960 125 955 M150 1000 C160 970 175 960 180 955" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M330 1017 C320 987 310 977 305 972 M330 1017 C340 987 355 977 360 972" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M500 1033 C490 1003 480 993 475 988 M500 1033 C510 1003 525 993 530 988" stroke="#3E8E41" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <text x="44" y="1130" font-size="20" font-weight="800" fill="#0E1A14">Pump runs a thin stream down a slope</text>
+    <text x="44" y="1166" font-size="20" fill="#3F5248">Pump stops: roots soon dry out</text>
+    <text x="44" y="1202" font-size="20" fill="#3F5248">Roots sit in a shallow film</text>
+  </g>
+</svg>

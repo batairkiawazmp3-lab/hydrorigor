@@ -1,10 +1,10 @@
 ---
 title: "Deep Water Culture Hydroponics: DWC Setup, Oxygen & pH"
-description: "DWC grows plants with roots in aerated solution: aim for 7–10 ppm oxygen, 65–80 °F water, pH 5.5–6.2 and EC 1.2–1.8 for lettuce. Setup, crops and fixes."
+description: "A DWC system grows roots in aerated solution: 7–10 ppm oxygen, 65–80 °F (18–27 °C) water, pH 5.5–6.2, EC 1.2–1.8 for lettuce. Build, crops, fixes."
 route: "deep-water-culture-hydroponics"
 publishDate: 2026-09-12
-updatedDate: 2026-11-07
-author: "Najeeb"
+updatedDate: 2026-12-02
+author: "HydroRigor Editorial"
 category: "systems"
 tags: ["dwc", "systems", "root-zone"]
 sources:
@@ -58,6 +58,21 @@ sources:
     url: "https://extension.missouri.edu/publications/g6986"
     publisher: "University of Missouri Extension"
     accessedDate: 2026-09-12
+  - id: "vt-dwc-systems-spes464"
+    title: "Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464NP)"
+    url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html"
+    publisher: "Virginia Cooperative Extension"
+    accessedDate: 2026-12-02
+  - id: "langenfeld-bugbee-zero-discharge-2024"
+    title: "Sustainable Hydroponics Using Zero-discharge Nutrient Management and Automated pH Control"
+    url: "https://doi.org/10.21273/HORTSCI17975-24"
+    publisher: "HortScience 59(8):1202–1206 (Langenfeld and Bugbee, Utah State University), 2024"
+    accessedDate: 2026-11-30
+  - id: "uga-dissolved-oxygen-kale-arugula-2025"
+    title: "Boosting Hydroponic Production of Kale and Arugula by Managing Dissolved Oxygen"
+    url: "https://journals.ashs.org/view/journals/hortsci/60/10/article-p1744.xml"
+    publisher: "HortScience 60(10):1744–1751 (K. Qin and R. S. Ferrarezi, University of Georgia), 2025"
+    accessedDate: 2026-11-21
 affiliateDisclosure: false
 commercialDestinationIds: []
 draft: false
@@ -65,9 +80,9 @@ draft: false
 
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-**Deep water culture (DWC)** grows plants with their roots hanging in a tank of nutrient solution, held up by a floating raft or a lid with net cups, while an air pump and air stone keep the water full of oxygen. To run it well, keep **dissolved oxygen at 7–10 ppm, never below 4 ppm** (Virginia Tech), the **solution at 65–80 °F** (UF/IFAS), **pH between 5.5 and 6.2** (University of Kentucky; University of Illinois) and, for lettuce, **EC at 1.2–1.8 mS/cm** (UF/IFAS). A raft tank should hold **at least 12 inches of solution** and carries about **3–4 lettuce plants per square foot** (University of Kentucky).
+**A deep water culture (DWC) hydroponic system grows plants with their roots hanging in a tank of nutrient solution**, held up by a floating raft or a lid with net cups, while an air pump and air stone keep the water full of oxygen. It is one of the simplest hydroponic systems to build: Virginia Tech calls DWC "generally less complex" than other systems and easy to scale. To run one well, keep **dissolved oxygen at 7–10 ppm, never below 4 ppm** (Virginia Tech), the **solution at 65–80 °F (18–27 °C)** (UF/IFAS), **pH between 5.5 and 6.2** (Virginia Tech; University of Kentucky; University of Illinois) and, for lettuce, **EC at 1.2–1.8 mS/cm** (UF/IFAS). A raft tank holds **8–12 inches (20–30 cm) of solution** and carries lettuce **6–8 inches (15–20 cm) apart**; the sources differ on both, as the tables below show.
 
-DWC suits lettuce, spinach, kale and herbs (Oregon State). In a Virginia Tech side-by-side trial, greens and herbs gave their best yields in DWC and NFT, while tomatoes and peppers did best in growing media. This guide covers how DWC works, which crops fit, the build, the weekly routine and how to fix the problems that come up. Every number is tied to a university or extension source listed at the end.
+DWC suits lettuce, spinach, kale and herbs (Oregon State). In a Virginia Tech side-by-side trial, greens and herbs gave their best yields in DWC and NFT, while tomatoes and peppers did best in growing media. Every number here is tied to a university, extension or peer-reviewed source listed at the end.
 
 <KeyTargets
   title="Deep water culture: the targets"
@@ -75,7 +90,7 @@ DWC suits lettuce, spinach, kale and herbs (Oregon State). In a Virginia Tech si
   items={[
     { label: 'Dissolved oxygen', value: '7–10 ppm', note: '4 ppm is the minimum' },
     { label: 'Solution temperature', value: '65–80 °F', note: '18–27 °C' },
-    { label: 'Solution pH', value: '5.5–6.2', note: 'check it weekly' },
+    { label: 'Solution pH', value: '5.5–6.2', note: 'check 2–3 times a week' },
     { label: 'Lettuce EC', value: '1.2–1.8', note: 'mS/cm' },
   ]}
 />
@@ -86,175 +101,204 @@ DWC suits lettuce, spinach, kale and herbs (Oregon State). In a Virginia Tech si
 | --- | --- | --- |
 | Dissolved oxygen | 7–10 ppm; 4 ppm is the minimum. Kentucky gives 6–8 ppm for lettuce and UF/IFAS 5 mg/L (ppm and mg/L are the same unit) | Virginia Tech SPES-466; University of Kentucky CCD-CP-63; UF/IFAS HS1422 |
 | Solution temperature | 65–80 °F (18–27 °C) | UF/IFAS HS1422 |
-| Solution pH | 5.5–6.0 (Kentucky) or about 5.8–6.2 (Illinois); keep it within 5.5–6.2 | University of Kentucky; University of Illinois Extension |
-| EC for lettuce | 1.2–1.8 mS/cm (UF/IFAS); about 1.5 for growing plants and 1.0 for seedlings (Kentucky) | UF/IFAS HS1422; University of Kentucky |
-| Solution depth (raft) | At least 12 inches | University of Kentucky |
-| Lettuce spacing (raft) | 3–4 plants per square foot | University of Kentucky |
+| Solution pH | 5.5–6.2 (Virginia Tech); 5.5–6.0 (Kentucky); about 5.8–6.2 (Illinois) | Virginia Tech SPES-464; University of Kentucky; University of Illinois Extension |
+| EC | Lettuce 1.2–1.8 mS/cm (UF/IFAS); about 1.5, or 1.0 for seedlings (Kentucky); leafy greens 1.2–2.0 (Virginia Tech) | UF/IFAS HS1422; University of Kentucky; Virginia Tech SPES-464 |
+| How often to test | EC and pH two to three times a week | Virginia Tech SPES-464 |
+| Solution depth | 4–12 in (10–30 cm) in a raft pond; at least 12 in (30 cm) for raft lettuce; at least 20 cm (8 in) in a research system | Virginia Tech SPES-464; University of Kentucky; Utah State (Langenfeld and Bugbee 2024) |
+| Solution per plant | More than 1 gal (4 L) per plant | University of Kentucky, Table 2 |
+| Lettuce spacing | Plant spaces 8 in (20 cm) apart (Virginia Tech); 3–4 plants per sq ft (Kentucky) | Virginia Tech SPES-464; University of Kentucky |
+| Air supply | About 100 mL of air per minute per liter of solution in a research system | Utah State (Langenfeld and Bugbee 2024) |
 | Lettuce timing | Transplant 14–21 days after seeding; harvest 21–35 days after transplanting | University of Kentucky |
 | Light for lettuce | Daily light integral (DLI) 12–17 mol/m²/day | University of Kentucky |
-| Air temperature for lettuce | Days up to 75 °F (24 °C), nights up to 65 °F (18 °C) | University of Kentucky |
 | Solution care | Top up every few days; replace fully or partly every 3–4 weeks | University of Kentucky |
 | Best DWC crops | Lettuce, spinach, kale and herbs | Oregon State EM 9455 |
 
-Why three oxygen figures? The sources were written for different systems and crops. Virginia Tech's 7–10 ppm is the highest and comes with a hard floor of 4 ppm, so it is the safest target. Few home growers own a dissolved oxygen meter, so in practice that means: keep the air pump running all the time, check the stone bubbles evenly, and keep the water inside the 65–80 °F range, because warm water holds less oxygen.
+Why three oxygen figures? The sources were written for different systems and crops. Virginia Tech's 7–10 ppm is the highest and comes with a hard floor of 4 ppm, so it is the safest target. Few home growers own a dissolved oxygen meter, so in practice that means: keep the air pump running all the time, check that the stone bubbles evenly, and keep the water inside 65–80 °F (18–27 °C), because warm water holds less oxygen.
 
 ![Cross-section of a deep water culture raft tank. Lettuce in a floating raft at 3–4 plants per square foot, raft sized to the tank so no light gets in; opaque sides; at least 12 inches of solution at 65–80 °F, pH 5.5–6.2 and EC 1.2–1.8 for lettuce; an air stone on the bottom running all the time for 7–10 ppm oxygen, 4 ppm minimum; the air pump outside the tank with a check valve; a drain valve near the bottom; the tank on a floor level to within 1 inch.](/images/guides/dwc-system-cross-section.svg)
 
 *The parts of a DWC tank and the numbers that keep it healthy. Targets from Virginia Tech SPES-466, UF/IFAS HS1422, University of Kentucky CCD-CP-63 and Oregon State EM 9455.*
 
-## How deep water culture works
+## How a DWC system works
 
-In DWC the roots stay in the solution all the time. (New to soil-free growing? Our guide to [what hydroponics is](/systems/what-is-hydroponics/) explains the basics.) Plants sit in net cups or starter cubes pushed through a floating foam board (a raft) or a lid, and the roots grow down into an aerated tank. Roots need oxygen to respire, and standing water runs short of it, so an air pump pushes air through an air stone on the tank floor. The bubbles mix the solution and add oxygen.
+In DWC the roots stay in the solution all the time. (New to soil-free growing? Start with [what hydroponics is](/systems/what-is-hydroponics/).) Plants sit in [net cups](/equipment/hydroponic-net-pots/) or starter cubes pushed through a floating foam raft or a lid, and the roots grow down into the tank. Roots need oxygen to respire and still water runs short of it, so an air pump pushes air through an air stone on the tank floor. The bubbles mix the solution and add oxygen.
 
-This is different from the two systems it is most often compared with:
+DWC is most often compared with two other water-culture systems:
 
-- **NFT** (nutrient film technique) runs a thin stream of solution along sloped channels. If the pump stops, the roots soon dry out.
-- **Kratky** is a passive method developed by B.A. Kratky at the University of Hawaii. All the solution goes in before planting, and nothing is added. As the plant drinks, the level drops and roots in the moist air gap take in oxygen, so no pump is needed.
+- **NFT** (nutrient film technique) runs a thin stream of solution along sloped channels. If the pump stops, the roots soon dry out. See the [NFT system guide](/systems/nft-hydroponic-system/).
+- **Kratky** is a passive method developed by B.A. Kratky at the University of Hawaii. All the solution goes in before planting and nothing is added. As the plant drinks, the level drops and roots in the moist air gap take in oxygen, so no pump is needed.
 
-DWC sits between them. It needs an air pump, but University of Missouri Extension points out a real advantage: if a pump stops, the roots are still in water, so plants do not lose contact with the solution straight away. Oregon State adds that the large volume of water buffers temperature, so the root zone warms and cools slowly.
+DWC sits between them. It needs an air pump, but University of Missouri Extension points out a real advantage: if the pump stops, the roots are still in water, so plants do not lose contact with the solution straight away. Oregon State adds that the large volume of water buffers temperature, so the root zone warms and cools slowly.
 
-### Raft tank or bucket?
+![Three water-culture systems compared. Deep water culture: roots in water, air pump on 24 hours a day, 7–10 ppm dissolved oxygen with 4 ppm as the minimum, roots still in water if the pump stops. Kratky: filled once with no power, the level falls as the plant drinks and the air gap feeds the upper roots oxygen. NFT: a pump runs a thin stream down a slope and roots soon dry out if it stops.](/images/guides/dwc-vs-kratky-vs-nft.svg)
 
-There are two common home formats:
+*Where the roots get their oxygen in each system. DWC oxygen figures from Virginia Tech SPES-466; pump-failure behavior from University of Missouri Extension; Kratky method from B.A. Kratky, University of Hawaii.*
 
-- **A raft tank or tote.** A wide, shallow-looking container with a foam board floating on the solution. It holds many small plants and is the format the University of Kentucky and Oregon State describe for lettuce and greens.
-- **A single bucket.** UF/IFAS Volusia County Extension publishes a one-plant 5-gallon DWC bucket: a 6-inch pot in a 6-inch hole in the lid, four ¼-inch holes for a tomato cage, and a 1-inch side hole for the air tube and topping up. An aquarium pump runs one or two air stones. It is built for long-term crops such as tomatoes, peppers and cucumbers.
+| | DWC | Kratky | NFT |
+| --- | --- | --- | --- |
+| Power | Air pump, all the time | None | Water pump |
+| If power fails | Roots stay in water | Not affected | Roots soon dry out |
+| Topping up | Every few days | None in the classic method | Reservoir top-ups |
+| Best for | Greens and herbs, many plants | A first crop, one container | Greens in channels |
+
+For every system type side by side, see [types of hydroponic systems](/systems/types-of-hydroponic-systems/).
+
+### Types of DWC system: bucket, tote or raft pond
+
+All DWC systems work the same way; they differ in size:
+
+- **A single bucket.** UF/IFAS Volusia County Extension publishes a one-plant 5-gallon (19 L) DWC bucket: a 6-inch (15 cm) pot in a 6-inch hole in the lid, four ¼-inch (6 mm) holes for a tomato cage and a 1-inch (2.5 cm) side hole for the air tube and topping up. An aquarium pump runs one or two air stones. It is built for long-term crops such as tomatoes, peppers and cucumbers.
+- **A tote or tank with a raft.** A wide container with a foam board floating on the solution, holding many small plants. It is the format the University of Kentucky and Oregon State describe for lettuce and greens.
+- **A raft pond.** The commercial version: a lined frame holding 4–12 inches (10–30 cm) of solution, with polystyrene rafts usually 2 by 4 feet (about 60 × 120 cm) that float and slide along the pond. Virginia Tech says small ponds can use an air pump and diffuser, while larger ones may inject air with a venturi on a continuous-duty pump.
 
 ## Which crops grow well in DWC?
 
-**Leafy greens and herbs are the best fit.** Oregon State lists lettuce, spinach, kale and herbs for DWC, and UF/IFAS calls a floating raft ideal for short-term crops such as lettuce. In Virginia Tech's trial, greens and herbs gave their highest yields in NFT and DWC.
+**Leafy greens and herbs are the best fit.** Oregon State lists lettuce, spinach, kale and herbs, Virginia Tech says DWC is most often used for "low growing, leafy greens and culinary herbs," and UF/IFAS calls a floating raft ideal for short-term crops such as lettuce.
 
 | Crop | DWC fit | What the sources say |
 | --- | --- | --- |
-| Lettuce | Excellent | Floating raft ideal for short-term crops (UF/IFAS); 3–4 plants per sq ft and 21–35 days from transplant to harvest (Kentucky) |
-| Spinach | Good, watch for root rot | Among the best yields in DWC and NFT, but Virginia Tech's spinach developed Pythium root rot in both |
-| Kale | Good | Listed for DWC by Oregon State |
-| Herbs (basil, parsley and others) | Good | Parsley yielded more in DWC than NFT in the Virginia Tech trial (4.63 oz against 3.78 oz) |
-| Tomatoes, peppers, cucumbers | Possible, not the first choice | The UF/IFAS Volusia bucket grows one plant; Virginia Tech got its best tomato and pepper yields from media systems, and Oregon State recommends buckets of media for long-lived and vining crops |
+| Lettuce | Excellent | Floating raft ideal for short-term crops (UF/IFAS); 21–35 days from transplant to harvest (Kentucky). See [hydroponic lettuce](/crops/hydroponic-lettuce/) |
+| Spinach | Good, watch for root rot | Among the best yields in DWC and NFT, but Virginia Tech's spinach developed Pythium root rot in both. See [hydroponic spinach](/crops/hydroponic-spinach/) |
+| Kale | Good | Listed for DWC by Oregon State. See [hydroponic kale](/crops/hydroponic-kale/) |
+| Herbs | Good | Parsley yielded more in DWC than NFT in the Virginia Tech trial: 4.63 oz (131 g) against 3.78 oz (107 g). See [hydroponic basil](/crops/hydroponic-basil/) |
+| Tomatoes, peppers, cucumbers | Possible, not the first choice | Grown only occasionally in DWC (Virginia Tech SPES-464); best yields came from media systems in the Virginia Tech trial |
 
-**Recommendation:** use DWC for greens and herbs. For fruiting crops, a Dutch bucket of perlite on drip is the stronger choice, as covered in [the best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/). If you want one tomato plant and already run DWC, the Volusia bucket design shows it can be done.
+**Recommendation:** use DWC for greens and herbs. For fruiting crops, a [Dutch bucket](/systems/dutch-bucket-hydroponics/) of perlite on drip is the stronger choice, as covered in [the best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/). If you want one tomato plant and already run DWC, the Volusia bucket shows it can be done.
+
+## Depth, spacing and air: where the sources differ
+
+These three numbers decide how you build the tank, and the sources do not agree on them. Here is each figure with its context.
+
+| Setting | Figure | Source and context |
+| --- | --- | --- |
+| Depth | 4–12 in (10–30 cm) | Virginia Tech SPES-464, commercial raft ponds, "based on the desired volume" |
+| Depth | At least 20 cm (8 in) | Utah State research tanks; ample volume steadies nutrient levels |
+| Depth | At least 12 in (30 cm) | University of Kentucky, raft lettuce |
+| Lettuce spacing | 8 in (20 cm) between plant spaces | Virginia Tech SPES-464, typical lettuce rafts |
+| Lettuce spacing | 3–4 plants per sq ft | University of Kentucky |
+| Air | About 100 mL/min per liter | Utah State research tanks, oxygen near saturation at 7–8 mg/L |
+
+**Depth: aim for 8–12 inches (20–30 cm).** More water means steadier temperature and nutrient levels, so go deeper if the tank allows. Kentucky's 12 inches is the safest choice for raft lettuce, and Kentucky also gives more than 1 gallon (4 L) per plant for DWC. Our [reservoir size guide](/equipment/hydroponic-reservoir-size/) covers volume per plant across systems.
+
+**Spacing: 6–8 inches (15–20 cm) for lettuce.** On a square grid, Virginia Tech's 8 inches works out to about 2.25 plants per square foot, and Kentucky's 3–4 plants per square foot to about 6–7 inches apart (our arithmetic). Use the wider spacing for full-size heads and the closer one for smaller heads.
+
+**Air: about 0.4 L/min per gallon.** Utah State's 100 mL/min per liter is the only peer-reviewed aeration rate we found. By our arithmetic it comes to about 1.9 L/min for a 5-gallon (19 L) bucket and about 11 L/min for a 30-gallon (114 L) tote. It comes from a lab system, not a home test, so treat it as a sizing guide. More oxygen is not always better: a University of Georgia review notes that air stones hold water near 9 mg/L at 20 °C (68 °F), and that lettuce kept at 16.8 mg/L grew no better than at 8.4 mg/L, so an ordinary air pump is enough. Pump choice, stones and outages are covered in our [DWC air pump guide](/equipment/air-pump-for-dwc-hydroponics/).
 
 ## What you need
 
 From University of Illinois Extension and Oregon State EM 9455:
 
 - **A container** such as a tote, aquarium or food-grade bucket. If it is clear, cover the sides so light cannot reach the solution and grow algae.
-- **A raft** of foam board cut to fit loosely so it floats, or a lid with holes for net cups. Oregon State says to match the raft to the tank so no gaps let light in.
-- **An air pump, airline tubing, an air stone and a check valve.** The check valve stops water flowing back down the line to the pump. Our [DWC air pump guide](/equipment/air-pump-for-dwc-hydroponics/) covers stones, sizing and outages.
+- **A raft** of foam board cut to fit so it floats, or a lid with holes for net cups. Oregon State says to match the raft to the tank so no gaps let light in. Virginia Tech warns that cut insulation board sheds small flakes from its edges.
+- **An air pump, airline tubing, an air stone and a check valve.** The check valve stops water flowing back down the line to the pump.
 - **Starter cubes** of rockwool or coconut coir, or net cups.
-- **A pre-formulated hydroponic nutrient.** Illinois advises against fertilizers made for soil.
-- **A pH test kit or meter**, and ideally an EC meter.
+- **A pre-formulated hydroponic nutrient.** Illinois advises against fertilizers made for soil. Our [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/) explains what goes in one.
+- **A pH test kit or meter**, and ideally an EC meter. See [choosing a hydroponic pH meter](/best/hydroponic-ph-meter/).
 - **Light**: a sunny spot or a grow light. Illinois gives 6–8 hours of light a day for a home tank; for lettuce, Kentucky's target is a DLI of 12–17 mol/m²/day.
-- **Optional but useful:** a bulkhead fitting and valve near the bottom so you can drain the tank (Oregon State).
+- **Optional:** a bulkhead fitting and valve near the bottom so you can drain the tank (Oregon State).
 
 ## Step-by-step DWC setup
 
 1. **Start seedlings first.** Sow into rockwool or coir cubes. Kentucky reports lettuce germinating in about 3 days near 68 °F (20 °C), fed with a weak solution of about EC 1.0.
-2. **Pick the spot before you fill.** Oregon State says a DWC tank must sit on the ground, with its bottom level to within one inch. Water is heavy, and you will not move it once full.
-3. **Block the light.** Cover clear sides. Light reaching the solution feeds algae.
+2. **Pick the spot before you fill.** Oregon State says a DWC tank must sit on the ground, with its bottom level to within 1 inch (2.5 cm). You will not move it once full.
+3. **Block the light.** Cover clear sides; light reaching the solution feeds algae.
 4. **Fit the air system.** Air stone on the tank floor, tubing over the rim, check valve in the line, pump outside the tank. Keep plugs and power strips above and away from any spill path.
-5. **Fill and mix.** Fill to at least 12 inches for a raft tank (Kentucky). Mix the nutrient by its label, then measure. Aim for EC 1.2–1.8 for lettuce (UF/IFAS). Oklahoma State advises getting EC right first and adjusting pH only once EC is in range. The [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) and the guide to [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) help with doses.
-6. **Set the pH.** Bring it into the 5.5–6.2 range.
-7. **Start the air before planting.** Turn the pump on and check the stone bubbles across its whole surface.
-8. **Float the raft and plant.** Cut holes at about 3–4 plants per square foot for lettuce. Transplant 14–21 days after seeding, at 3–4 true leaves (Kentucky), pushing each cube in so its bottom reaches the solution (Illinois).
+5. **Fill and mix.** Fill to 8–12 inches (20–30 cm). Mix the nutrient by its label, then measure: aim for EC 1.2–1.8 for lettuce (UF/IFAS). Oklahoma State advises getting EC right first and adjusting pH only once EC is in range. The [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) and [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) help with doses.
+6. **Set the pH** within 5.5–6.2.
+7. **Start the air before planting** and check the stone bubbles across its whole surface.
+8. **Float the raft and plant.** Cut holes 6–8 inches (15–20 cm) apart for lettuce. Transplant 14–21 days after seeding, at 3–4 true leaves (Kentucky), pushing each cube in so its bottom reaches the solution (Illinois).
 9. **Leave the pump on.** DWC aeration runs 24 hours a day; it is not a timer system.
 
-For a full parts list and a step-by-step tote build, see the [DIY hydroponic system guide](/systems/diy-hydroponic-system-for-beginners/).
+For a full parts list and a tote build, see the [DIY hydroponic system guide](/systems/diy-hydroponic-system-for-beginners/).
 
 ## The weekly routine
 
-DWC is simple, but it is not set-and-forget. These checks come from the University of Kentucky, University of Illinois Extension and Oklahoma State:
+DWC is simple, but it is not set-and-forget. These checks come from Virginia Tech, the University of Kentucky, University of Illinois Extension and Oklahoma State:
 
 | How often | Check | Target or action | Source |
 | --- | --- | --- | --- |
-| Daily, at a glance | Air stone bubbling, pump running, water level | Even bubbles; level touching the cubes or roots | Virginia Tech; Illinois |
-| Daily if you can | pH and EC, at the same time each day | EC first, then pH | Oklahoma State HLA-6722 |
+| Daily, at a glance | Air stone, pump, water level | Even bubbles; level touching the cubes or roots | Virginia Tech; Illinois |
+| Two to three times a week | EC and pH | EC first, then pH 5.5–6.2 | Virginia Tech SPES-464; Oklahoma State HLA-6722 |
 | Every few days | Top up | Add water or solution as plants drink | University of Kentucky |
-| Weekly | pH | 5.5–6.2 | University of Illinois; University of Kentucky |
-| Weekly | Solution temperature | 65–80 °F | UF/IFAS HS1422 |
+| Weekly | Solution temperature | 65–80 °F (18–27 °C) | UF/IFAS HS1422 |
 | Every 3–4 weeks | Replace the solution | Fully or partly | University of Kentucky |
 | Between crops | Drain and clean the tank and raft | Use the drain valve if fitted | Oregon State EM 9455 |
 
-If EC climbs, Oklahoma State says to dilute with water; if it falls, add concentrate. For crop-by-crop pH and EC records, use the [pH and EC targets tool](/tools/ph-ec-targets/).
+Testing frequency is a minor conflict: Oklahoma State suggests daily checks at the same time of day, Virginia Tech two to three times a week for DWC, and Illinois weekly pH. Two to three times a week is a fair middle for a home tank; test daily for the first week of a new tank. If EC climbs, Oklahoma State says to dilute with water; if it falls, add concentrate. If readings keep moving, see [why hydroponic pH keeps changing](/problems/hydroponic-ph-keeps-changing/) and [EC too high](/problems/hydroponic-ec-too-high/). For crop-by-crop targets, use the [pH and EC targets tool](/tools/ph-ec-targets/).
 
 ![Timeline for a DWC lettuce crop. Seed into cubes on day 0; germination in about 3 days with a weak feed of about EC 1.0. Transplant to the raft 14–21 days after seeding at 3–4 true leaves. Harvest 21–35 days after transplanting. Top up every few days, check pH weekly at 5.5–6.2, and replace the solution every 3–4 weeks.](/images/guides/dwc-lettuce-crop-timeline.svg)
 
 *A lettuce crop in DWC, with the routine checks underneath. Timing from University of Kentucky CCD-CP-63; pH from Kentucky and University of Illinois Extension.*
 
-Cornell's commercial pond (deep-flow raft) schedule lines up with Kentucky's: transplant on day 21 and harvest on day 35 under controlled light. Home timing will usually be slower if your light falls short of the 12–17 mol/m²/day target.
+Cornell's commercial pond schedule lines up with Kentucky's: transplant on day 21 and harvest on day 35 under controlled light. Home crops usually take longer if light falls short of 12–17 mol/m²/day.
 
-## Light and room temperature
+## Light, room temperature and root rot
 
-The tank looks after the roots; the room looks after the leaves. For lettuce, the University of Kentucky recommends days no warmer than 75 °F (24 °C) and nights no warmer than 65 °F (18 °C). Heat brings bolting and tipburn. Virginia Tech found that a DLI of at least 17 mol/m²/day favored higher yields of greens and herbs, which sits at the top of Kentucky's 12–17 range for lettuce.
+The tank looks after the roots; the room looks after the leaves. For lettuce, Kentucky recommends days no warmer than 75 °F (24 °C) and nights no warmer than 65 °F (18 °C); heat brings bolting and tipburn. Virginia Tech found that a DLI of at least 17 mol/m²/day favored higher yields of greens and herbs, the top of Kentucky's range.
 
-A warm room also warms the tank. If the solution creeps above 80 °F, oxygen falls just as the roots need more of it. That is the most common route to root rot in DWC.
-
-## Root rot, oxygen and temperature
-
-Root rot is the problem DWC growers talk about most. In Virginia Tech's trial, spinach developed **Pythium root rot** in both NFT and DWC. The authors note that raising oxygen helps control it in DWC and float beds. The practical defense is the same set of numbers in the targets box: oxygen at 7–10 ppm, solution no warmer than 80 °F, a light-tight tank, and clean equipment between crops. Symptoms, causes and the clean-up routine are in our [hydroponic root rot guide](/problems/hydroponic-root-rot/).
-
-The sources do not give a home-scale treatment protocol for Pythium once it takes hold, and this guide does not invent one. If roots turn brown and slimy across the tank, the safe course is to improve aeration and cooling, discard badly affected plants, and drain and clean the system before replanting.
+A warm room also warms the tank, and once the solution passes 80 °F (27 °C) oxygen falls just as roots need more. That is the most common route to root rot. In Virginia Tech's trial, spinach developed **Pythium root rot** in both NFT and DWC, and the authors note that raising oxygen helps control it in DWC. The defense is the targets box: 7–10 ppm oxygen, solution no warmer than 80 °F, a light-tight tank and clean equipment between crops. The sources give no home-scale cure once Pythium takes hold, and neither do we; symptoms and the clean-up routine are in our [hydroponic root rot guide](/problems/hydroponic-root-rot/).
 
 ## Troubleshooting DWC
 
 | Problem | Likely cause | What to do | Source |
 | --- | --- | --- | --- |
-| Brown, slimy roots; plants wilting with wet roots | Low oxygen, warm solution, Pythium root rot | Check the pump and stone; aim for 7–10 ppm; cool the solution to 80 °F or below | Virginia Tech SPES-466; UF/IFAS HS1422 |
-| Green film or slime on the walls or raft | Light reaching the solution | Cover clear sides; size the raft to the tank so no gaps let light in | Illinois; Oregon State EM 9455 |
-| Water in the airline or a dead pump after an outage | No check valve | Fit a check valve; keep the pump outside and above the tank | University of Illinois Extension |
-| Seedlings drying out after transplant | Cube bottoms not reaching the solution | Push cubes down or raise the level so the bottom of each cube touches the solution | University of Illinois Extension |
-| pH drifting outside 5.5–6.2 | Normal drift as plants feed | Check EC first, then adjust pH; test at the same time each day | Oklahoma State HLA-6722 |
-| EC climbing between top-ups | Plants taking more water than nutrients | Top up with plain water; replace the solution every 3–4 weeks | Oklahoma State HLA-6722; University of Kentucky |
-| Lettuce bolting or tipburn | Room too warm | Keep days at or below 75 °F and nights at or below 65 °F | University of Kentucky |
-| Tank hard to clean or empty | No drain fitted | Add a bulkhead fitting and valve near the bottom | Oregon State EM 9455 |
+| Brown, slimy roots; wilting with wet roots | Low oxygen, warm solution, Pythium | Check pump and stone; aim for 7–10 ppm; cool the solution to 80 °F (27 °C) or below | Virginia Tech SPES-466; UF/IFAS HS1422 |
+| Green film on the walls or raft | Light reaching the solution | Cover clear sides; size the raft to the tank | Illinois; Oregon State EM 9455 |
+| Water in the airline after an outage | No check valve | Fit a check valve; keep the pump outside and above the tank | University of Illinois Extension |
+| Seedlings drying after transplant | Cube bottoms not reaching the solution | Push cubes down or raise the level | University of Illinois Extension |
+| pH outside 5.5–6.2 | Normal drift as plants feed | Check EC first, then adjust pH | Oklahoma State HLA-6722 |
+| EC climbing between top-ups | Plants taking more water than nutrients | Top up with plain water; replace the solution every 3–4 weeks | Oklahoma State; University of Kentucky |
+| Lettuce bolting or tipburn | Room too warm | Days at or below 75 °F (24 °C), nights at or below 65 °F (18 °C) | University of Kentucky |
+| White flakes floating in the tank | Cut insulation-board raft shedding | Use a sealed or commercial raft, or trim and rinse edges | Virginia Tech SPES-464 |
+| Tank hard to empty | No drain fitted | Add a bulkhead fitting and valve near the bottom | Oregon State EM 9455 |
 
 ## When DWC is the wrong choice
 
 Choose a different system if:
 
-- **You cannot keep a pump running.** A [Kratky bucket](/systems/diy-hydroponic-system-for-beginners/) needs no power at all.
+- **You cannot keep a pump running.** A [Kratky container](/systems/kratky-hydroponics/) needs no power at all.
 - **The tank cannot sit on a level floor.** Oregon State is clear that DWC tanks belong on the ground.
-- **You mainly want tomatoes, peppers or cucumbers.** Media systems such as Dutch buckets gave the best fruiting-crop yields in the Virginia Tech trial; see [hydroponic tomatoes](/crops/hydroponic-tomatoes/).
-- **Your room runs hot and you cannot cool the water.** The 65–80 °F solution range is hard to hold in a hot space, and warm water holds less oxygen.
+- **You mainly want tomatoes, peppers or cucumbers.** Media systems gave the best fruiting-crop yields in the Virginia Tech trial; see [hydroponic tomatoes](/crops/hydroponic-tomatoes/).
+- **Your room runs hot and you cannot cool the water.** The 65–80 °F (18–27 °C) range is hard to hold in a hot space.
 
-To compare DWC with NFT and Kratky for lettuce specifically, read [hydroponic lettuce systems compared](/crops/hydroponic-lettuce-systems/). For a wider look at home setups, see [indoor hydroponic systems for home](/systems/indoor-hydroponic-systems-for-home/).
+To compare DWC with NFT and Kratky for lettuce, read [hydroponic lettuce systems compared](/crops/hydroponic-lettuce-systems/). For wider options, see [indoor hydroponic systems for home](/systems/indoor-hydroponic-systems-for-home/).
 
 ## Frequently asked questions
 
-### What is deep water culture in hydroponics?
+### What is a deep water culture hydroponic system?
 
 A system where plant roots hang in a tank of aerated nutrient solution, supported by a floating raft or a lid with net cups. An air pump and air stone keep oxygen in the water. Oregon State recommends it for lettuce, spinach, kale and herbs.
 
 ### How much oxygen does a DWC system need?
 
-Virginia Tech keeps dissolved oxygen at 7–10 ppm, with 4 ppm as the minimum. The University of Kentucky gives 6–8 ppm for lettuce and UF/IFAS 5 mg/L. Aiming for 7–10 ppm covers all three.
+Virginia Tech keeps dissolved oxygen at 7–10 ppm, with 4 ppm as the minimum. Kentucky gives 6–8 ppm for lettuce and UF/IFAS 5 mg/L. Aiming for 7–10 ppm covers all three.
+
+### How big an air pump does DWC need?
+
+The only peer-reviewed rate we found is about 100 mL of air per minute per liter (Utah State), or roughly 1.9 L/min for a 5-gallon bucket by our arithmetic. Run it all the time.
 
 ### What water temperature is best for DWC?
 
-UF/IFAS gives 65–80 °F (18–27 °C) for the nutrient solution. Warmer water holds less oxygen, which raises the risk of root rot.
+UF/IFAS gives 65–80 °F (18–27 °C). Warmer water holds less oxygen, which raises the risk of root rot.
 
-### What pH should a DWC system run at?
+### What pH and EC should a DWC system run at?
 
-Between 5.5 and 6.2. The University of Kentucky gives 5.5–6.0 for lettuce and University of Illinois Extension about 5.8–6.2. Check it at least weekly.
+pH 5.5–6.2 (Virginia Tech; Kentucky 5.5–6.0). EC 1.2–1.8 mS/cm for lettuce (UF/IFAS), or 1.2–2.0 for leafy greens generally (Virginia Tech).
 
 ### How deep should the water be in DWC?
 
-The University of Kentucky describes raft systems with solution at least 12 inches deep. The UF/IFAS Volusia single-plant design uses a 5-gallon bucket. For gallons per plant by system, see our [reservoir size guide](/equipment/hydroponic-reservoir-size/).
-
-### Should the air pump run all the time?
-
-Yes. DWC roots sit in the solution full time, so aeration has to be continuous. Fit a check valve so water cannot flow back into the pump if it stops.
+Sources range from 4–12 inches (Virginia Tech) to at least 12 inches (30 cm) for raft lettuce (Kentucky). Aim for 8–12 inches and more than 1 gallon (4 L) per plant.
 
 ### How often should I change the water?
 
-The University of Kentucky's advice is to top up every few days and replace the solution, fully or partly, every 3–4 weeks.
+Top up every few days and replace the solution, fully or partly, every 3–4 weeks (University of Kentucky).
 
 ### Can I grow tomatoes in DWC?
 
-You can: UF/IFAS Volusia County Extension publishes a one-plant DWC bucket for tomatoes, peppers and cucumbers. But Virginia Tech's best tomato and pepper yields came from media systems, so for fruiting crops a Dutch bucket is the stronger choice.
+Yes: UF/IFAS Volusia County Extension publishes a one-plant DWC bucket for tomatoes, peppers and cucumbers. But Virginia Tech's best tomato and pepper yields came from media systems, so a Dutch bucket is the stronger choice.
 
 ### Is DWC better than Kratky?
 
-They suit different needs. Kratky needs no pump or power and suits a first crop. DWC needs an air pump but holds more plants and keeps roots in water if the pump stops. The [hydroponic lettuce guide](/crops/hydroponic-lettuce/) recommends Kratky to learn the crop, then a small DWC tub. The [Kratky hydroponics guide](/systems/kratky-hydroponics/) covers the no-pump method.
+They suit different needs. Kratky needs no power and suits a first crop. DWC needs an air pump but holds more plants and keeps roots in water if the pump stops. The [hydroponic lettuce guide](/crops/hydroponic-lettuce/) recommends Kratky to learn the crop, then a small DWC tub.
 
-*Figures in this guide come from the university and extension sources listed below. Home systems vary, so treat them as starting points and watch your own plants and roots. HydroRigor has not grown and measured a DWC crop for this guide.*
+*Figures in this guide come from the university, extension and peer-reviewed sources listed below. Home systems vary, so treat them as starting points and watch your own plants and roots. HydroRigor has not grown and measured a DWC crop for this guide.*
