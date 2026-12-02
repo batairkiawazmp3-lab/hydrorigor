@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1080" width="640" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">pH probe health check: keep, clean or replace</title>
+  <desc id="d">Flowchart. Calibrate with fresh pH 7.01 and 4.01 buffers. Then read the pH 7.01 buffer again. If it reads within 0.1 pH units, the meter is ready to use. If it is off by more than 0.1, or the reading takes much longer than about 30 seconds to settle, clean the probe, soak it in storage solution for at least an hour and calibrate again. If it still will not calibrate with fresh buffer, the electrode is worn out: replace the probe, or the meter if the probe is not replaceable. Penn State gives pH electrodes a lifespan of 1 to 2 years. From Wisconsin DNR lab guidance, Michigan State University Extension and Penn State Extension.</desc>
+  <rect width="640" height="1080" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Is the probe still good?</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">Run this check after calibrating</text>
+    <rect x="20" y="120" width="600" height="104" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="162" font-size="24" font-weight="800" fill="#0E1A14">1. Calibrate</text>
+    <text x="44" y="196" font-size="21" fill="#3F5248">Fresh pH 7.01 and 4.01 buffers</text>
+    <path d="M320 224 L320 262" stroke="#0F6B4F" stroke-width="4"/>
+    <path d="M308 254 L320 272 L332 254 Z" fill="#0F6B4F"/>
+    <rect x="20" y="276" width="600" height="104" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="318" font-size="24" font-weight="800" fill="#0E1A14">2. Read pH 7.01 again</text>
+    <text x="44" y="352" font-size="21" fill="#3F5248">Within 0.1? Settles in about 30 s?</text>
+    <path d="M170 380 L170 418" stroke="#0F6B4F" stroke-width="4"/>
+    <path d="M158 410 L170 428 L182 410 Z" fill="#0F6B4F"/>
+    <path d="M470 380 L470 418" stroke="#B5561B" stroke-width="4"/>
+    <path d="M458 410 L470 428 L482 410 Z" fill="#B5561B"/>
+    <rect x="20" y="432" width="290" height="132" rx="16" fill="#DDF1E3"/>
+    <text x="40" y="474" font-size="24" font-weight="800" fill="#0F6B4F">Yes</text>
+    <text x="40" y="508" font-size="21" fill="#0E1A14">Ready to use</text>
+    <text x="40" y="538" font-size="21" fill="#0E1A14">Measure the tank</text>
+    <rect x="330" y="432" width="290" height="132" rx="16" fill="#FBE9D7"/>
+    <text x="350" y="474" font-size="24" font-weight="800" fill="#B5561B">No</text>
+    <text x="350" y="508" font-size="21" fill="#0E1A14">Off by over 0.1,</text>
+    <text x="350" y="538" font-size="21" fill="#0E1A14">or slow to settle</text>
+    <path d="M470 564 L470 602" stroke="#B5561B" stroke-width="4"/>
+    <path d="M458 594 L470 612 L482 594 Z" fill="#B5561B"/>
+    <rect x="20" y="616" width="600" height="138" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="658" font-size="24" font-weight="800" fill="#0E1A14">3. Clean, soak, recalibrate</text>
+    <text x="44" y="692" font-size="21" fill="#3F5248">Soak in storage solution 1 hour+</text>
+    <text x="44" y="724" font-size="21" fill="#3F5248">Then calibrate with fresh buffer</text>
+    <path d="M320 754 L320 792" stroke="#B5561B" stroke-width="4"/>
+    <path d="M308 784 L320 802 L332 784 Z" fill="#B5561B"/>
+    <rect x="20" y="806" width="600" height="138" rx="16" fill="#0E1A14"/>
+    <text x="44" y="848" font-size="24" font-weight="800" fill="#FFFFFF">4. Still won't calibrate?</text>
+    <text x="44" y="882" font-size="21" fill="#DDF1E3">The electrode is worn out:</text>
+    <text x="44" y="914" font-size="21" fill="#DDF1E3">replace the probe or the meter</text>
+    <text x="20" y="996" font-size="21" font-weight="700" fill="#0E1A14">Typical probe life: 1–2 years</text>
+    <text x="20" y="1030" font-size="20" fill="#3F5248">Penn State; Wisconsin DNR; Michigan State</text>
+  </g>
+</svg>

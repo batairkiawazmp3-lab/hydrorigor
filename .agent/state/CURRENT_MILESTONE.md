@@ -173,7 +173,7 @@ answer for the ranked query, more internal links, no invented figures) is the ch
         "deep water culture hydroponic systems" (4,400 / 21) at 52, "deep water culture hydroponics system"
         (3,600 / 17) at 58, "hydroponic dwc" (1,900 / 29) at 64 and "hydroponics system dwc" (4,400 / 22) at 69
         (Ubersuggest, US, 2026-12-01). Keep the route and title intent.
-28. [ ] `/best/hydroponic-ph-meter/` — strengthening pass (published 2026-11-14). Ranked for "hydroponics ph
+28. [x] `/best/hydroponic-ph-meter/` — strengthening pass done 2026-12-02 ("Hydroponic pH Meter: How to Choose, Calibrate & Store": answer names the meter to buy in the first sentence, new meter-vs-strips section, probe lifespan 1–2 years and a keep/clean/replace probe check, storage source-conflict table, two new sources (Penn State water quality toolkit, Wisconsin DNR pH tips); taken while #154 (item 27) waits for the owner). Was: strengthening pass (published 2026-11-14). Ranked for "hydroponics ph
         meter" (480 / 14) at 28, "hydroponic ph meter" at 57 and "hydroponic ph meters" at 71 (Ubersuggest, US,
         2026-12-01): the closest page to page 1 among measured terms. No named products until an affiliate
         programme is approved.
