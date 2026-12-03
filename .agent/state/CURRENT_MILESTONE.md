@@ -156,7 +156,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 83 `/problems/hydroponic-ph-keeps-changing/`~~ (published 2026-11-30, "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It"; afternoon run).
         ~~ID 84 `/problems/hydroponic-ec-too-high/`~~ (published 2026-12-01, "Hydroponic EC Too High: Signs, Causes & How to Lower It").
         ~~ID 86 `/problems/hydroponic-root-rot/`~~ (published 2026-12-01, "Hydroponic Root Rot: Symptoms, Causes & How to Fix It"; afternoon run, taken ahead of plan order by the monthly SEO review).
-        Next: item 27 (DWC strengthening pass), then item 28, then ID 85 and IDs 87–98 in plan order.
+        Next: ID 85 and IDs 87–98 in plan order (items 27 and 28 done 2026-12-02).
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
@@ -169,7 +169,7 @@ Added 2026-12-01 by the monthly SEO review. Ubersuggest (US, 2026-12-01) shows G
 pages for low-difficulty, higher-volume terms on pages 3–6; a strengthening pass (clearer direct
 answer for the ranked query, more internal links, no invented figures) is the cheapest way to move them.
 
-27. [ ] `/systems/deep-water-culture-hydroponics/` — strengthening pass (rebuilt 2026-11-07). Ranked for
+27. [x] `/systems/deep-water-culture-hydroponics/` — strengthening pass (rebuilt 2026-11-07; strengthened 2026-12-02: direct "what is a DWC hydroponic system" answer, depth/spacing/air conflict table, DWC vs Kratky vs NFT diagram and table, Virginia Tech SPES-464 re-read, 10 more internal links). Ranked for
         "deep water culture hydroponic systems" (4,400 / 21) at 52, "deep water culture hydroponics system"
         (3,600 / 17) at 58, "hydroponic dwc" (1,900 / 29) at 64 and "hydroponics system dwc" (4,400 / 22) at 69
         (Ubersuggest, US, 2026-12-01). Keep the route and title intent.

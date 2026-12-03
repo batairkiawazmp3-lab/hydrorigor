@@ -1247,9 +1247,9 @@ export const m06EditorialSources = [
     title: 'Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464NP)',
     publisher: 'Virginia Cooperative Extension (Mullins, Vallotton, Latimer, Sperry, Scoggins), July 2023',
     url: 'https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html',
-    accessedDate: '2026-11-21',
+    accessedDate: '2026-12-02',
     sourceType: 'university-extension',
-    locator: 'SPES-464NP (read 2026-11-21). Plant Production Pond: depth of the pond can vary between 4 and 12 inches based on the desired volume; insulation under the liner is a barrier to temperature fluctuation in the nutrient solution. Introduction: early raceways relatively deep (6 to 8 inches). Aeration can aid in maintaining high dissolved oxygen levels. No gallons-per-plant or DO target',
+    locator: 'SPES-464NP (read 2026-11-21). Plant Production Pond: depth of the pond can vary between 4 and 12 inches based on the desired volume; insulation under the liner is a barrier to temperature fluctuation in the nutrient solution. Introduction: early raceways relatively deep (6 to 8 inches). Aeration can aid in maintaining high dissolved oxygen levels. No gallons-per-plant or DO target; re-read 2026-12-02 (HTML, published July 19, 2023): Plant Rafts: commercial rafts are heat-sealed polystyrene, usually 2 by 4 ft; lettuce rafts usually have plant spaces 8 inches apart; insulation-board rafts shed small flakes from cut edges. Nutrient Solution Movement: pumps rated for continuous duty; a venturi on the pump output can inject air; smaller systems can add an air pump with air line and diffuser (no rating given). Nutrient Solution Management: check EC and pH two to three times each week; many leafy greens perform well at EC 1.2 to 2.0 mS/cm; most plants perform well at pH 5.5 to 6.2; DO meter mentioned, no DO target. Crops: most often low-growing leafy greens and culinary herbs; fruiting crops (strawberries, peppers, tomatoes, cucumbers) occasionally. Set-Up and Design: DWC systems generally less complex than other hydroponic systems and scalable. No water-temperature target, raft thickness or days to harvest',
   },
   {
     id: 'umass-sizing-greenhouse-water',
