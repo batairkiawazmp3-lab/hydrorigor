@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 920" width="640" height="920" role="img" aria-labelledby="t d">
+  <title id="t">Between-crop clean-out to remove algae</title>
+  <desc id="d">Six steps. 1: drain the tank and take the plants out. 2: scrub every surface with dish soap and warm water, then rinse. 3: run a 150 to 200 ppm bleach solution through the system for up to 3 hours. 4: rinse by running plain water through it for 2 to 3 hours. 5: soak floats, net pots and lids. 6: refill, put the lid on and check EC and pH.</desc>
+  <rect width="640" height="920" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Clean-out between crops</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">No plants in the system</text>
+    <g font-size="20">
+      <rect x="20" y="112" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+      <circle cx="64" cy="168" r="26" fill="#0F766E"/><text x="64" y="176" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">1</text>
+      <text x="110" y="160" font-size="24" font-weight="800" fill="#0E1A14">Drain the tank</text>
+      <text x="110" y="194" fill="#3F5248" font-weight="700">Take the plants out</text>
+      <rect x="20" y="236" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+      <circle cx="64" cy="292" r="26" fill="#0F766E"/><text x="64" y="300" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">2</text>
+      <text x="110" y="284" font-size="24" font-weight="800" fill="#0E1A14">Scrub and rinse</text>
+      <text x="110" y="318" fill="#3F5248" font-weight="700">Dish soap, warm water</text>
+      <rect x="20" y="360" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+      <circle cx="64" cy="416" r="26" fill="#B45309"/><text x="64" y="424" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">3</text>
+      <text x="110" y="408" font-size="24" font-weight="800" fill="#0E1A14">Run 150–200 ppm bleach</text>
+      <text x="110" y="442" fill="#B45309" font-weight="700">Through pump and pipes, up to 3 h</text>
+      <rect x="20" y="484" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+      <circle cx="64" cy="540" r="26" fill="#0F766E"/><text x="64" y="548" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">4</text>
+      <text x="110" y="532" font-size="24" font-weight="800" fill="#0E1A14">Rinse run</text>
+      <text x="110" y="566" fill="#3F5248" font-weight="700">Plain water for 2–3 h</text>
+      <rect x="20" y="608" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+      <circle cx="64" cy="664" r="26" fill="#0F766E"/><text x="64" y="672" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">5</text>
+      <text x="110" y="656" font-size="24" font-weight="800" fill="#0E1A14">Soak floats and net pots</text>
+      <text x="110" y="690" fill="#3F5248" font-weight="700">Lids and rafts too</text>
+      <rect x="20" y="732" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+      <circle cx="64" cy="788" r="26" fill="#0F766E"/><text x="64" y="796" fill="#FFFFFF" font-size="24" font-weight="800" text-anchor="middle">6</text>
+      <text x="110" y="780" font-size="24" font-weight="800" fill="#0E1A14">Refill and cover</text>
+      <text x="110" y="814" fill="#3F5248" font-weight="700">Then check EC and pH</text>
+      <text x="20" y="890" fill="#3F5248">Univ. of Minnesota; Oklahoma State</text>
+    </g>
+  </g>
+</svg>

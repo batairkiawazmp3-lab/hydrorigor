@@ -497,6 +497,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['osu-ph-ec-guide', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'ifas-lettuce-salinity-ae610', 'purdue-lettuce-ec-ho309', 'miller-adhikari-nemali-recycling-2020', 'uky-hydroponic-lettuce', 'tennessee-fruiting-crops', 'ctahr-kratky-vc1', 'psu-plant-nutrition', 'arizona-ceac-plant-nutrition-ch9', 'currey-herbs-ec-dli-2019', 'currey-herb-nutrition-producegrower-2024', 'yost-leafy-greens-ec-dli-2021', 'wortman-ec-ph-ebb-flow-2015', 'mu-nutrient-solutions', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 87,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Algae in Hydroponic Systems: Causes, Prevention & Removal',
+    route: 'algae-in-hydroponic-system',
+    primaryIntent: 'informational',
+    primaryTopic: 'algae in hydroponic system',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['umn-small-scale-hydroponics', 'okstate-algae-control-greenhouse', 'uconn-managing-algae-greenhouse', 'uconn-shore-flies-greenhouse', 'umass-fungus-gnats-shore-flies', 'egro-root-disease-hydroponics-2022', 'albano-miller-fedtpa-photodegradation-2001', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'ohio-state-root-zone-leafy-greens-2019', 'csu-planttalk-root-disease-hydroponics', 'isu-clean-disinfect-containers'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

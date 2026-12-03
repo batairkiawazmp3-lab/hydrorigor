@@ -157,7 +157,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 84 `/problems/hydroponic-ec-too-high/`~~ (published 2026-12-01, "Hydroponic EC Too High: Signs, Causes & How to Lower It").
         ~~ID 86 `/problems/hydroponic-root-rot/`~~ (published 2026-12-01, "Hydroponic Root Rot: Symptoms, Causes & How to Fix It"; afternoon run, taken ahead of plan order by the monthly SEO review).
         ~~ID 85 `/problems/hydroponic-ec-too-low/`~~ (published 2026-12-03, "Hydroponic EC Too Low: Signs, Causes & How to Raise It").
-        Next: ID 87 (algae) and IDs 88–98 in plan order (items 27 and 28 done); item 29 (strawberries) after one more Stage 5 guide.
+        ~~ID 87 `/problems/algae-in-hydroponic-system/`~~ (published 2026-12-03, "Algae in Hydroponic Systems: Causes, Prevention & Removal"; afternoon run).
+        Next: item 29 (strawberries) is now due (two Stage 5 guides shipped since it was added), then ID 88 (yellow leaves) and IDs 89–98 in plan order.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
