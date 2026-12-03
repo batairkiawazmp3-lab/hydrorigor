@@ -50,10 +50,18 @@ function getOpenPort() {
   });
 }
 
-async function waitForChrome(port, child) {
-  for (let attempt = 0; attempt < 50; attempt += 1) {
-    if (child.exitCode !== null || child.signalCode !== null || spawnError) {
-      throw new Error(`Chrome exited before readiness: code=${child.exitCode}, signal=${child.signalCode}, error=${spawnError ?? 'none'}`);
+// GitHub's runners sometimes take far longer than usual to start Chrome (even
+// `google-chrome --version` has timed out), so wait up to READY_TIMEOUT_MS for the
+// debugging endpoint and relaunch Chrome on a fresh port and profile up to
+// STARTUP_ATTEMPTS times. This only affects startup; audits and budgets are unchanged.
+const STARTUP_ATTEMPTS = 3;
+const READY_TIMEOUT_MS = 45_000;
+
+async function waitForChrome(port, child, state) {
+  const deadline = Date.now() + READY_TIMEOUT_MS;
+  while (Date.now() < deadline) {
+    if (child.exitCode !== null || child.signalCode !== null || state.spawnError) {
+      throw new Error(`Chrome exited before readiness: code=${child.exitCode}, signal=${child.signalCode}, error=${state.spawnError ?? 'none'}`);
     }
     try {
       const response = await fetch(`http://127.0.0.1:${port}/json/version`, { signal: AbortSignal.timeout(1000) });
@@ -61,9 +69,9 @@ async function waitForChrome(port, child) {
     } catch {
       // Chrome has not opened its debugging endpoint yet.
     }
-    await delay(200);
+    await delay(250);
   }
-  throw new Error(`Chrome debugging endpoint did not open on port ${port}.`);
+  throw new Error(`Chrome debugging endpoint did not open on port ${port} within ${READY_TIMEOUT_MS / 1000} s.`);
 }
 
 function waitForExit(child) {
@@ -116,17 +124,6 @@ async function stopChrome(child) {
   }
 }
 
-const chromePort = await getOpenPort();
-const chromeProfile = await mkdtemp(join(tmpdir(), 'hydrorigor-lighthouse-'));
-const chromeArgs = [
-  ...Launcher.defaultFlags(),
-  '--headless=new',
-  '--disable-gpu',
-  '--no-first-run',
-  `--remote-debugging-port=${chromePort}`,
-  `--user-data-dir=${chromeProfile}`,
-  'about:blank',
-];
 const diagnosticsDirectory = join(projectRoot, '.agent/tmp/lighthouse-startup');
 await mkdir(diagnosticsDirectory, { recursive: true });
 const inspect = (command, args) => {
@@ -135,26 +132,63 @@ const inspect = (command, args) => {
 };
 const diagnostics = {
   startedAt: new Date().toISOString(), platform: process.platform, node: process.version,
-  executablePath, args: chromeArgs, port: chromePort, profile: chromeProfile,
-  image: process.env.ImageOS, imageVersion: process.env.ImageVersion,
+  executablePath, image: process.env.ImageOS, imageVersion: process.env.ImageVersion,
   version: process.platform === 'linux' ? inspect(executablePath, ['--version']) : undefined,
   processesBefore: process.platform === 'linux' ? inspect('pgrep', ['-a', 'chrome|chromium']) : undefined,
+  attempts: [],
 };
-let chromeStdout = '';
-let chromeStderr = '';
-let spawnError;
-const chrome = spawn(executablePath, chromeArgs, { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
-chrome.on('error', (error) => { spawnError = error.message; });
-chrome.stdout.on('data', (chunk) => { chromeStdout += chunk.toString(); });
-chrome.stderr.on('data', (chunk) => { chromeStderr += chunk.toString(); });
-chrome.on('exit', (code, signal) => { diagnostics.exit = { code, signal, at: new Date().toISOString() }; });
-diagnostics.pid = chrome.pid;
+
+let chrome;
+let chromePort;
+let chromeProfile;
+let state = { stdout: '', stderr: '', spawnError: undefined };
+
+async function launchChrome() {
+  chromePort = await getOpenPort();
+  chromeProfile = await mkdtemp(join(tmpdir(), 'hydrorigor-lighthouse-'));
+  const chromeArgs = [
+    ...Launcher.defaultFlags(),
+    '--headless=new',
+    '--disable-gpu',
+    '--no-first-run',
+    `--remote-debugging-port=${chromePort}`,
+    `--user-data-dir=${chromeProfile}`,
+    'about:blank',
+  ];
+  Object.assign(diagnostics, { args: chromeArgs, port: chromePort, profile: chromeProfile });
+  const current = { stdout: '', stderr: '', spawnError: undefined };
+  state = current;
+  chrome = spawn(executablePath, chromeArgs, { stdio: ['ignore', 'pipe', 'pipe'], windowsHide: true });
+  chrome.on('error', (error) => { current.spawnError = error.message; });
+  chrome.stdout.on('data', (chunk) => { current.stdout += chunk.toString(); });
+  chrome.stderr.on('data', (chunk) => { current.stderr += chunk.toString(); });
+  chrome.on('exit', (code, signal) => { diagnostics.exit = { code, signal, at: new Date().toISOString() }; });
+  diagnostics.pid = chrome.pid;
+  return waitForChrome(chromePort, chrome, current);
+}
 
 try {
-  diagnostics.endpoint = await waitForChrome(chromePort, chrome);
+  for (let attempt = 1; attempt <= STARTUP_ATTEMPTS; attempt += 1) {
+    const attemptStartedAt = new Date().toISOString();
+    try {
+      diagnostics.endpoint = await launchChrome();
+      diagnostics.attempts.push({ attempt, port: chromePort, startedAt: attemptStartedAt, ready: true });
+      break;
+    } catch (error) {
+      diagnostics.attempts.push({
+        attempt, port: chromePort, startedAt: attemptStartedAt, failure: error.message,
+        stderrTail: state.stderr.slice(-2000),
+      });
+      if (attempt === STARTUP_ATTEMPTS) throw error;
+      process.stderr.write(`Chrome startup attempt ${attempt} of ${STARTUP_ATTEMPTS} failed (${error.message}); retrying.\n`);
+      await stopChrome(chrome);
+      await rm(chromeProfile, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
+      await delay(2_000);
+    }
+  }
   diagnostics.readyAt = new Date().toISOString();
   if (process.argv.includes('--startup-only')) {
-    process.stdout.write(`Chrome startup probe passed: ${diagnostics.endpoint.Browser} on port ${chromePort}\n`);
+    process.stdout.write(`Chrome startup probe passed: ${diagnostics.endpoint.Browser} on port ${chromePort} (attempt ${diagnostics.attempts.length})\n`);
   } else {
     const { default: lighthouseConfig } = await import(pathToFileURL(configPath).href);
     const expectedReportCount =
@@ -194,15 +228,15 @@ try {
 } catch (error) {
   diagnostics.failure = error.message;
   diagnostics.portState = process.platform === 'linux' ? inspect('ss', ['-ltnp', `sport = :${chromePort}`]) : undefined;
-  process.stderr.write(`Chrome startup diagnostics: ${JSON.stringify(diagnostics)}\n${chromeStderr}\n`);
+  process.stderr.write(`Chrome startup diagnostics: ${JSON.stringify(diagnostics)}\n${state.stderr}\n`);
   process.stderr.write(`Unable to run Lighthouse CI: ${error.message}\n`);
   process.exitCode = 1;
 } finally {
-  await stopChrome(chrome);
+  if (chrome) await stopChrome(chrome);
   diagnostics.finishedAt = new Date().toISOString();
-  diagnostics.spawnError = spawnError;
+  diagnostics.spawnError = state.spawnError;
   await writeFile(join(diagnosticsDirectory, 'environment.json'), JSON.stringify(diagnostics, null, 2));
-  await writeFile(join(diagnosticsDirectory, 'chrome.stderr.log'), chromeStderr);
-  await writeFile(join(diagnosticsDirectory, 'chrome.stdout.log'), chromeStdout);
-  await rm(chromeProfile, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
+  await writeFile(join(diagnosticsDirectory, 'chrome.stderr.log'), state.stderr);
+  await writeFile(join(diagnosticsDirectory, 'chrome.stdout.log'), state.stdout);
+  if (chromeProfile) await rm(chromeProfile, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
 }
