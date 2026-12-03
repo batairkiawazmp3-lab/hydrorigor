@@ -1,0 +1,307 @@
+---
+title: "Hydroponic EC Too Low: Signs, Causes & How to Raise It"
+description: "EC below your crop's range (lettuce 1.2–1.8, tomato 2.0–4.0) means pale, slow plants. Add concentrate in small steps; here's how much and why it drops."
+route: "hydroponic-ec-too-low"
+publishDate: 2026-12-03
+updatedDate: 2026-12-03
+author: "HydroRigor Editorial"
+category: "problems"
+tags: ["ec", "troubleshooting", "nutrient-solution", "deficiency"]
+sources:
+  - id: "osu-ph-ec-guide"
+    title: "Electrical Conductivity and pH Guide for Hydroponics (HLA-6722)"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-30
+  - id: "samarakoon-lettuce-ec-ph-tipburn-2020"
+    title: "Effects of Electrical Conductivity, pH, and Foliar Application of Calcium Chloride on Yield and Tipburn of Lactuca sativa Grown Using the Nutrient–Film Technique"
+    url: "https://doi.org/10.21273/HORTSCI15070-20"
+    publisher: "HortScience 55(8) (Ohio State University and USDA-ARS), 2020"
+    accessedDate: 2026-11-28
+  - id: "ifas-lettuce-salinity-ae610"
+    title: "How Efficient Are Hydroponic Lettuce Production Systems in Nutrient Usage Under Low and High Salinity? (AE610)"
+    url: "https://ask.ifas.ufl.edu/publication/AE610"
+    publisher: "UF/IFAS Extension (Vought, Bayabil and Martin-Ryals), 2025"
+    accessedDate: 2026-12-03
+  - id: "purdue-lettuce-ec-ho309"
+    title: "Optimal Fertilizer Solution Concentration for Hydroponic Lettuce Production (HO-309-W)"
+    url: "https://www.extension.purdue.edu/extmedia/HO/HO-309-W.pdf"
+    publisher: "Purdue Extension (Miller, Langenhoven and Nemali), March 2020"
+    accessedDate: 2026-11-13
+  - id: "miller-adhikari-nemali-recycling-2020"
+    title: "Recycling Nutrient Solution Can Reduce Growth Due to Nutrient Deficiencies in Hydroponic Production"
+    url: "https://doi.org/10.3389/fpls.2020.607643"
+    publisher: "Frontiers in Plant Science 11 (Miller, Adhikari and Nemali, Purdue University), 2020"
+    accessedDate: 2026-12-03
+  - id: "uky-hydroponic-lettuce"
+    title: "Hydroponic Lettuce Production in Controlled Environments (CCD-CP-63)"
+    url: "https://ccd.uky.edu/sites/default/files/2026-02/ccd-cp-63_hydrolettuce-updated_accessible.pdf"
+    publisher: "University of Kentucky Center for Crop Diversification"
+    accessedDate: 2026-11-28
+  - id: "tennessee-fruiting-crops"
+    title: "Tomatoes, Peppers and Cucumbers in Small-Scale and Soilless Hydroponics Systems (W 844-C)"
+    url: "https://uthort.tennessee.edu/wp-content/uploads/sites/228/2023/11/W844-C.pdf"
+    publisher: "University of Tennessee Extension (Bumgarner and Hochmuth), 2019"
+    accessedDate: 2026-11-06
+  - id: "ctahr-kratky-vc1"
+    title: "A Suspended Net-Pot, Non-Circulating Hydroponic Method for Commercial Production of Leafy, Romaine, and Semi-Head Lettuce (VC-1)"
+    url: "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/vc-1.pdf"
+    publisher: "University of Hawai‘i CTAHR (B.A. Kratky), 2010"
+    accessedDate: 2026-11-07
+  - id: "psu-plant-nutrition"
+    title: "Hydroponics Systems and Principles of Plant Nutrition"
+    url: "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess"
+    publisher: "Penn State Extension (Sánchez and Di Gioia), updated 2026"
+    accessedDate: 2026-12-03
+  - id: "arizona-ceac-plant-nutrition-ch9"
+    title: "Chapter 9: Plant Nutrition and Nutritional Disorders"
+    url: "https://ceac.arizona.edu/sites/default/files/Chapter%209.pdf"
+    publisher: "University of Arizona Controlled Environment Agriculture Center"
+    accessedDate: 2026-12-03
+  - id: "currey-herbs-ec-dli-2019"
+    title: "Nutrient Solution Strength Does Not Interact with the Daily Light Integral to Affect Hydroponic Cilantro, Dill, and Parsley Growth"
+    url: "https://doi.org/10.3390/agronomy9070389"
+    publisher: "Agronomy 9(7) (Currey, Walters and Flax, Iowa State University), 2019"
+    accessedDate: 2026-11-24
+  - id: "currey-herb-nutrition-producegrower-2024"
+    title: "Nutrition solutions: EC and pH affect mineral nutrient dynamics in culinary herb production"
+    url: "https://producegrower.com/article/fresh-cut-culinary-herb-production-mineral-nutrients-hydroponic-systems-production-primer"
+    publisher: "Produce Grower (C. J. Currey, Iowa State University), September 2024"
+    accessedDate: 2026-11-24
+  - id: "yost-leafy-greens-ec-dli-2021"
+    title: "Determining Effects of Nutrient Solution Electrical Conductivity and Daily Light Integral on the Growth of Specialty Leafy Greens"
+    url: "https://dr.lib.iastate.edu/entities/publication/c6ae1580-1e2a-44b7-a8f4-8c714258a42b"
+    publisher: "Iowa State University (J. O. Yost, thesis), 2021"
+    accessedDate: 2026-11-25
+  - id: "wortman-ec-ph-ebb-flow-2015"
+    title: "Crop Physiological Response to Nutrient Solution Electrical Conductivity and pH in an Ebb-and-Flow Hydroponic System"
+    url: "https://agris.fao.org/search/en/records/65df06d07c7033e84bec8f26"
+    publisher: "Scientia Horticulturae 194 (S. E. Wortman, University of Illinois), 2015"
+    accessedDate: 2026-11-25
+  - id: "mu-nutrient-solutions"
+    title: "Hydroponic Nutrient Solutions (G6984)"
+    url: "https://extension.missouri.edu/publications/g6984"
+    publisher: "University of Missouri Extension (J. Cabrera-Garcia)"
+    accessedDate: 2026-12-01
+  - id: "msu-calibrate-ph-ec"
+    title: "Calibrate your pH and EC meter in your greenhouse"
+    url: "https://www.canr.msu.edu/news/calibrate_your_ph_and_ec_meter_in_your_greenhouse"
+    publisher: "Michigan State University Extension (H. Wollaeger), 2016"
+    accessedDate: 2026-11-14
+  - id: "purdue-inhouse-ph-ec"
+    title: "In-House pH and Electrical Conductivity Measurements in Soilless Substrates (OFA Bulletin 917)"
+    url: "https://www.canr.msu.edu/uploads/resources/pdfs/ofa_ph_and_ec.pdf"
+    publisher: "Purdue University (Camberato and Lopez), 2009"
+    accessedDate: 2026-11-07
+affiliateDisclosure: false
+commercialDestinationIds: []
+draft: false
+---
+
+import KeyTargets from '../../components/content/KeyTargets.astro';
+
+Your EC is too low when it sits below the range for your crop: about **1.2–1.8 mS/cm for lettuce**, **1.0–1.6 for basil** and **2.0–4.0 for tomatoes** (Oklahoma State Extension). Below that, there is too little fertilizer in the water to keep up with growth. Expect pale, light green plants that stay small, with older leaves yellowing first. In an Ohio State and USDA trial, butterhead lettuce weighed **75 g less at EC 1.4 than at 1.8**, and leaf nitrogen, potassium, calcium and sulfur fell below sufficiency under EC 1.6.
+
+The fix is more nutrient concentrate, added in small steps. Oklahoma State's rule is to add concentrate when EC is low, then check again. To lift a tank from EC 1.0 to 1.5, when a full dose of your fertilizer reads 1.6 above your water, add about **one third of a full dose** for the tank (our arithmetic, below). Then find out why it fell, and check the meter before you trust the number.
+
+<KeyTargets
+  title="EC too low: the numbers"
+  source="Oklahoma State Extension, Ohio State and USDA, University of Kentucky"
+  items={[
+    { label: 'Lettuce target', value: '1.2–1.8', note: 'mS/cm' },
+    { label: 'Tomato target', value: '2.0–4.0', note: 'mS/cm' },
+    { label: 'Butterhead lettuce', value: '75 g less', note: 'at EC 1.4 vs 1.8' },
+    { label: 'Lettuce seedlings', value: '1.0', note: 'low EC is normal here' },
+  ]}
+/>
+
+## Quick answer: how low is too low?
+
+| Question | Answer | Source |
+| --- | --- | --- |
+| Lettuce target | EC 1.2–1.8 | Oklahoma State HLA-6722 |
+| Basil target | EC 1.0–1.6 | Oklahoma State HLA-6722 |
+| Pepper target | EC 0.8–1.8 | Oklahoma State HLA-6722 |
+| Cucumber target | EC 1.7–2.0 | Oklahoma State HLA-6722 |
+| Strawberry target | EC 1.8–2.2 | Oklahoma State HLA-6722 |
+| Spinach target | EC 1.8–2.3 | Oklahoma State HLA-6722 |
+| Tomato target | EC 2.0–4.0 | Oklahoma State HLA-6722 |
+| Lettuce seedlings | EC 1.0, then about 1.5 | University of Kentucky |
+| Tomato seedlings | EC 0.5–1.0; 1.0–1.5 at transplant | University of Tennessee |
+| Butterhead lettuce at low EC | 75 g lighter at 1.4 than 1.8 | Samarakoon et al. 2020 |
+| Lettuce at EC 1.2 vs 1.6 | No real difference in growth | UF/IFAS AE610 |
+| Fix | Add concentrate, then remeasure | Oklahoma State HLA-6722 |
+| Check EC | Daily, at the same time | Oklahoma State HLA-6722 |
+
+Ranges for more crops are in the [pH and EC targets tool](/tools/ph-ec-targets/). The opposite problem has its own guide: [hydroponic EC too high](/problems/hydroponic-ec-too-high/).
+
+## What low EC does to plants
+
+EC (electrical conductivity) measures how much dissolved salt is in the water, and fertilizer is salt. A low reading means a weak solution. Penn State Extension puts the link plainly: "Measuring/monitoring the electrical conductivity (EC) of nutrient solutions can help prevent nitrogen deficiency. Adjust EC levels when they are low or high."
+
+Nitrogen is usually the first shortage you see. Penn State describes the first signs as "light green foliage and overall stunting of plants." The University of Arizona's Controlled Environment Agriculture Center adds the sequence: leaves "become light green, then yellow (chlorotic), then die," starting on older growth. The same chapter lists other shortages a weak solution can cause:
+
+![Five signs that hydroponic EC is too low. Pale, light green plants that stay small. Older, lower leaves turning yellow first, a nitrogen sign. Dark bluish-green leaves with purple undersides, a phosphorus sign. Yellow between the veins of lower leaves, a magnesium sign. A meter reading below the crop's range.](/images/guides/hydroponic-ec-too-low-signs.svg)
+
+*Signs of a weak solution, from Penn State Extension (light green foliage and stunting; magnesium yellowing between veins on lower to middle leaves) and the University of Arizona CEAC (nitrogen yellowing on older growth; phosphorus dark bluish-green turning purplish on the lower surfaces; magnesium interveinal chlorosis on lower leaves). These signs overlap with other problems, so confirm with a calibrated EC meter.*
+
+| Shortage | Where it shows first | What it looks like | Source |
+| --- | --- | --- | --- |
+| Nitrogen | Older leaves | Light green, then yellow; stunting | Penn State; Arizona CEAC |
+| Phosphorus | Lower surfaces | Dark bluish-green turning purplish | Arizona CEAC |
+| Potassium | Leaves | Yellow, then dead patches | Arizona CEAC |
+| Magnesium | Lower to middle leaves | Yellow between the veins | Penn State; Arizona CEAC |
+| Sulfur | Middle or younger leaves | Overall yellowing | Arizona CEAC |
+| Iron | New growth | Yellow between the veins | Penn State; Arizona CEAC |
+
+Yellow new growth usually points elsewhere: Penn State notes iron shortage shows first on new leaves and is most often caused by high pH; see [hydroponic pH too high](/problems/hydroponic-ph-too-high/).
+
+### What the trials measured
+
+The Ohio State and USDA trial (Samarakoon and colleagues 2020) grew three Salanova lettuces in NFT at EC 1.4, 1.6, 1.8 and 2.0. Green Butter and Red Butter reached maximum fresh weight at EC 1.8 or above, and Red Oakleaf at 1.6 or above. Green Butter was 75 g lighter at 1.4 than at 1.8, and leaf nitrogen, potassium, calcium and sulfur were below sufficiency under EC 1.6.
+
+University of Illinois research shows how big the loss can get. Basil and kale grown in an aquaponic-style solution with EC below 1 and pH near 7.2 had up to 37% less leaf chlorophyll and **44% and 76% less marketable yield** than in a standard solution at EC 1–3 and pH 5.5–6 (Wortman 2015). That trial changed pH and EC together, so not all of the loss comes from low EC.
+
+## Low is not always a problem
+
+"Too low" means too low for the crop and its stage. Several situations call for a low reading on purpose:
+
+- **Seedlings.** Kentucky starts lettuce seedlings at EC 1.0 and grows them on at about 1.5. Tennessee runs tomato and pepper seedlings at 0.5–1.0 and 1.0–1.5 at transplanting, before raising fruiting crops to 2.0–3.0.
+- **Herbs.** In an Iowa State trial, cilantro, dill and parsley grew the same at every EC from **0.5 to 4.0** (Currey and colleagues 2019), and Currey reports the same for basil. His caveat: at 0.5, nutrient imbalances may develop more quickly.
+- **Kale.** An Iowa State study found kale growth was unaffected by EC; it recommends 1.0–5.0 to head off sulfur shortage (Yost 2021).
+- **Tipburn-prone lettuce.** The same Ohio State trial scored tipburn at 1.2 at EC 1.4 versus 2.7 at 1.8 and suggests EC 1.4 where tipburn is a problem, accepting a little less weight.
+
+## Sources disagree on the low end for lettuce
+
+| Source | What it found or advises | Our reading |
+| --- | --- | --- |
+| Oklahoma State HLA-6722 | Target 1.2–1.8 | Below 1.2 is low |
+| Purdue HO-309-W | Recommends 1.3; growth higher at 1.3 and 2.0 than at 2.9 and 3.9 | 1.3 is enough for leaf lettuce |
+| UF/IFAS AE610 | 1.2 and 1.6 grew the same; start NFT at 1.2 | 1.2 is not too low |
+| Samarakoon et al. 2020 | Butterheads heaviest at 1.8 or above; 75 g less at 1.4 | Heads want more |
+| University of Kentucky | Seedlings 1.0, grow on at about 1.5 | Raise EC after transplant |
+
+The trials used different lettuces. **Our recommendation:** treat EC below 1.2 as low for any lettuce after transplant. Leaf lettuce does well from 1.2 to 1.5; run butterhead and other heading types at 1.6–1.8 unless tipburn appears, then drop back to 1.4. Purdue and UF/IFAS did not test anything below 1.2 or 1.3, so no source here shows how much is lost at 1.0.
+
+## Why hydroponic EC drops: six causes
+
+| What you see | Likely cause | Go to |
+| --- | --- | --- |
+| EC falls steadily between checks | Plants taking up nutrients | Cause 1 |
+| EC lower after every top-up | Topping up with plain water only | Cause 2 |
+| EC low straight after mixing | Mixed too weak | Cause 3 |
+| EC falls after rain or a spill | Extra water got in | Cause 4 |
+| EC in range but plants look hungry | Wrong salts making up the reading | Cause 5 |
+| Reading low or jumps around | Meter or probe problem | Cause 6 |
+
+### 1. Plants are using the nutrients
+
+A growing crop pulls nutrients out of the solution, so EC falls unless something is added. That is normal and is why trials top up: in the UF/IFAS lettuce study, when EC fell below the set point, nutrient solution was added to restore it. Kratky's advice for his non-circulating lettuce tanks shows how water use changes the picture: he mixes to EC 1.5, using 1.2–1.5 in hot weather when plants drink more water and 1.6–2.0 in cool weather when they drink less.
+
+### 2. Topping up with plain water only
+
+Plain-water top-ups are the right move when [EC is too high](/problems/hydroponic-ec-too-high/), but a tank that only ever gets water slowly runs short as plants use the nutrients (our reading). Oklahoma State's order works both ways: check EC first, dilute with water if high, add concentrate if low. Tennessee's guide likewise tops up with either source water or concentrate.
+
+### 3. Mixed too weak
+
+Common slips are using the seedling rate for grown plants or leaving out one part of a multi-part fertilizer. Oklahoma State bases the mix on the manufacturer's recommendation, and Missouri notes that some labels give the expected EC after mixing, so compare your reading with it. See [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) and the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/).
+
+### 4. Rain, spills or extra water
+
+Any water that gets in dilutes the tank; Kratky lists rain as a problem for outdoor tanks. In a [Kratky jar](/systems/kratky-hydroponics/), Kratky's advice if the tank is about to run dry is to add ½–1 inch (1–2.5 cm) of water or half-strength solution, not full-strength.
+
+### 5. The reading is made of the wrong salts
+
+EC counts every dissolved salt, not just fertilizer. Purdue researchers grew lettuce in recycled solution held at the target EC of 1.8 and still saw **22–36% less shoot weight** than in fresh solution (Miller, Adhikari and Nemali 2020). Leaf nitrogen fell from 37.6 to 24.3 mg/g and potassium from 42.0 to 25.4 mg/g, while sodium rose. Their tap water alone contributed about 0.7 of the 1.8. The losses did not appear when the solution was discarded after 2 weeks or made with RO water. Missouri makes the same point: EC can be "on target" while individual nutrients are out of balance. So a hungry-looking crop at a normal EC needs a fresh solution, not more concentrate.
+
+Measure your source water on its own. Missouri gives an optimum of **0.2–0.8**. Whatever your water reads is EC that is not fertilizer, so with harder water the same meter reading means less nutrient.
+
+### 6. A meter that reads low
+
+Calibrate before you add anything. Oklahoma State and Michigan State both use a **1.41 mS/cm** standard, and Michigan State warns that the meter and the standard packet may use different units (1.41 mS/cm is about 1,413 µS/cm). Purdue recommends meters with automatic temperature compensation, because EC changes with temperature. Our [pH meter guide](/best/hydroponic-ph-meter/) covers combination meters and probe care.
+
+## How to raise EC: how much concentrate to add
+
+![Chart of how much of a full nutrient dose to add, when a full dose raises EC by 1.6 above your water. From EC 1.0 to 1.2, add 13 percent. From 1.0 to 1.5, add 31 percent. From 1.2 to 1.8, add 38 percent. From 0.8 to 1.5, add 44 percent. From 0.6 to 1.6, add 63 percent.](/images/guides/hydroponic-ec-too-low-dose-chart.svg)
+
+*Share of a full label dose for the whole tank. Our arithmetic: share = (target EC − current EC) ÷ (full-strength EC − water EC). The chart assumes a full dose reads 1.6 above your water; use your own label or measurement. EC only scales roughly with concentration, so add half first and remeasure.*
+
+No source gives a top-up table, so this is arithmetic. Mix the label rate in a jug of your water and measure it, or use the expected EC on the label (Missouri), then subtract your water's EC: that gap is what one full dose adds.
+
+| Current EC | Target EC | Share of a full dose | In a 10 gal (38 L) tank |
+| --- | --- | --- | --- |
+| 1.0 | 1.2 | 13% | Label rate for 1.25 gal (4.7 L) |
+| 1.0 | 1.5 | 31% | Label rate for 3.1 gal (11.8 L) |
+| 1.2 | 1.8 | 38% | Label rate for 3.75 gal (14.2 L) |
+| 0.8 | 1.5 | 44% | Label rate for 4.4 gal (16.6 L) |
+| 0.6 | 1.6 | 63% | Label rate for 6.25 gal (23.7 L) |
+
+*Our arithmetic, for a full dose that adds 1.6. If yours adds 1.2, divide the EC gap by 1.2 instead.*
+
+With a multi-part fertilizer, add every part in the same proportion, one at a time, mixing between them; adding one part alone changes the balance.
+
+### Add concentrate, or change the whole solution?
+
+| Situation | Better choice | Why |
+| --- | --- | --- |
+| EC a little low, solution recently mixed | Add concentrate | Balance is still close to the label mix |
+| EC low and the tank is weeks old | Change it | Recycled solution can run short of nutrients at a normal EC (Purdue) |
+| EC in range but plants look hungry | Change it | EC can be on target with nutrients out of balance (Missouri) |
+| EC low after mixing | Remix at the label rate | Fix the recipe, not the tank |
+| Seedlings or herbs at the low end | Leave it | Low EC suits them (Kentucky, Iowa State) |
+
+Sources differ on how often to start fresh: Tennessee changes small recirculating tanks every one to two weeks, Oklahoma State about every two weeks, and Kentucky every 3–4 weeks for lettuce. The Purdue recycling trial is the reason to lean toward the shorter end when your tap water is hard.
+
+## Step by step: bring EC back into range
+
+1. **Calibrate the EC meter** with a 1.41 mS/cm standard (Oklahoma State, Michigan State).
+2. **Measure the solution** with the pump or air stone running, and let the reading settle (Oklahoma State).
+3. **Check your crop and stage** in the quick-answer table or the [targets tool](/tools/ph-ec-targets/). Seedlings and herbs may already be where they should be.
+4. **Measure your water** on its own and note it.
+5. **Work out the dose** with the formula or table above.
+6. **Add half of it**, every part in proportion, and mix well.
+7. **Wait and remeasure.** Add the rest in smaller steps until EC reaches target.
+8. **Then check pH.** Oklahoma State adjusts pH only after EC is in range. See why [pH keeps changing](/problems/hydroponic-ph-keeps-changing/).
+9. **Watch the new growth.** It should come in greener; leaves that have already yellowed may not green up again (our reading).
+10. **If plants still look hungry at the right EC**, change the solution (Purdue, Missouri).
+
+Check EC daily at the same time, as Oklahoma State advises, so a falling trend shows before the plants do.
+
+## Troubleshooting low EC
+
+| What you see | Likely cause | What to do | Source |
+| --- | --- | --- | --- |
+| Pale, stunted plants; EC below range | Too little nutrient | Add concentrate in steps | Penn State; Oklahoma State |
+| Older leaves yellow first | Nitrogen running short | Raise EC; change old solution | Arizona CEAC; Penn State |
+| Purplish leaf undersides | Phosphorus running short | Raise EC with a complete fertilizer | Arizona CEAC |
+| Yellow between veins on lower leaves | Magnesium running short | Raise EC with a complete fertilizer | Penn State; Arizona CEAC |
+| Yellow between veins on new leaves | Usually high pH, not low EC | Check pH first | Penn State |
+| EC falls every day | Fast nutrient uptake, small tank | Add concentrate at each check; consider a bigger tank | UF/IFAS AE610 |
+| EC fine, plants hungry | Old solution, unbalanced salts | Change the solution | Miller et al. 2020; Missouri |
+| Reading low or unstable | Meter needs calibrating | Recalibrate with 1.41 standard | Michigan State; Purdue |
+
+The [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/) covers ppm, EC and change intervals in more depth, and the [lettuce pH and EC guide](/nutrients-water/hydroponic-lettuce-ph-ec/) goes further for lettuce.
+
+## EC and ppm: reading the right scale
+
+Some meters show ppm (TDS), multiplying EC by 500 or 700. Lettuce's 1.2–1.8 is about 600–900 ppm on a 500 scale or 840–1,260 on a 700 scale (our conversion), so 600 can look low on the wrong chart.
+
+## Frequently asked questions
+
+### What EC is too low for hydroponics?
+
+It depends on the crop. Below about 1.2 is low for lettuce after transplant and below 2.0 for tomatoes (Oklahoma State). Seedlings and herbs grow well lower: Kentucky runs lettuce seedlings at 1.0, and Iowa State found cilantro, dill and parsley grew the same from 0.5 to 4.0.
+
+### How do I raise EC quickly?
+
+Add nutrient concentrate in proportion, mix, wait and remeasure. If a full dose of your fertilizer adds 1.6, going from 1.0 to 1.5 needs about a third of a full dose for the tank (our arithmetic). Add half of that first.
+
+### Why does my EC keep dropping?
+
+Usually because plants are taking up nutrients faster than you replace them, especially in a small tank with big plants. Topping up with plain water only, or rain getting in, makes it worse.
+
+### Can low EC cause yellow leaves?
+
+Yes. A weak solution often shows first as light green plants with older leaves turning yellow, a nitrogen sign (Penn State; University of Arizona CEAC). Yellowing between the veins of new leaves is more often high pH.
+
+*Figures in this guide come from the university and peer-reviewed sources listed below. The Illinois paper was read as an abstract. The Purdue recycling paper's first half was read in full; its later results were not used. The Produce Grower article was written by an Iowa State researcher for growers. The top-up formula and table, the plain-water top-up note, the ppm conversions and the lettuce recommendation are our reading and arithmetic, not published values. HydroRigor has not run these tests itself.*

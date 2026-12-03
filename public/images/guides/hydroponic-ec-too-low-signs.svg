@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Five signs that hydroponic EC is too low</title>
+  <desc id="d">Pale, light green plants that stay small. Older, lower leaves turning yellow first, a nitrogen sign. Dark bluish-green leaves with purple undersides, a phosphorus sign. Yellow between the veins of lower leaves, a magnesium sign. A meter reading below the crop's range confirms it.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Signs EC is too low</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Hungry plants, not burnt ones</text>
+    <rect x="20" y="112" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M60 220 C 40 180, 60 140, 110 128 C 140 160, 140 200, 60 220 Z" fill="#BEF264"/>
+    <path d="M60 220 L 108 134" stroke="#65A30D" stroke-width="3" fill="none"/>
+    <text x="164" y="168" font-size="24" font-weight="800" fill="#0E1A14">Pale, small plants</text>
+    <text x="164" y="206" font-size="20" fill="#0F766E" font-weight="700">Light green, stunted</text>
+    <rect x="20" y="256" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M90 370 L 90 280" stroke="#4D7C0F" stroke-width="6" fill="none"/>
+    <path d="M90 290 C 104 276, 122 276, 132 286 C 120 298, 104 298, 90 290 Z" fill="#4D7C0F"/>
+    <path d="M90 320 C 70 306, 52 308, 44 320 C 56 332, 74 332, 90 320 Z" fill="#84CC16"/>
+    <path d="M90 352 C 110 338, 130 340, 138 352 C 126 364, 106 364, 90 352 Z" fill="#FACC15"/>
+    <text x="164" y="312" font-size="24" font-weight="800" fill="#0E1A14">Old leaves yellow first</text>
+    <text x="164" y="350" font-size="20" fill="#0F766E" font-weight="700">A nitrogen sign</text>
+    <rect x="20" y="400" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M60 508 C 40 468, 60 428, 110 416 C 140 448, 140 488, 60 508 Z" fill="#166534"/>
+    <path d="M70 500 C 90 490, 112 470, 120 444 C 128 470, 110 496, 70 500 Z" fill="#7E22CE"/>
+    <text x="164" y="456" font-size="24" font-weight="800" fill="#0E1A14">Purple undersides</text>
+    <text x="164" y="494" font-size="20" fill="#0F766E" font-weight="700">A phosphorus sign</text>
+    <rect x="20" y="544" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M60 652 C 40 612, 60 572, 110 560 C 140 592, 140 632, 60 652 Z" fill="#FDE047"/>
+    <path d="M60 652 L 108 564 M72 630 L 56 604 M82 612 L 70 586 M74 628 L 112 610 M86 606 L 120 590" stroke="#15803D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="164" y="600" font-size="24" font-weight="800" fill="#0E1A14">Yellow between veins</text>
+    <text x="164" y="638" font-size="20" fill="#0F766E" font-weight="700">Lower leaves: magnesium</text>
+    <rect x="20" y="688" width="600" height="128" rx="14" fill="#FFFFFF" stroke="#3F5248" stroke-width="3"/>
+    <rect x="52" y="712" width="76" height="84" rx="10" fill="#0E1A14"/>
+    <rect x="62" y="724" width="56" height="30" rx="4" fill="#CCFBF1"/>
+    <text x="90" y="746" font-size="20" font-weight="800" fill="#0E1A14" text-anchor="middle">LOW</text>
+    <text x="164" y="744" font-size="24" font-weight="800" fill="#0E1A14">Meter below range</text>
+    <text x="164" y="782" font-size="20" fill="#3F5248" font-weight="700">The reading decides</text>
+    <text x="20" y="846" font-size="20" fill="#3F5248">Penn State and Univ. of Arizona CEAC</text>
+  </g>
+</svg>

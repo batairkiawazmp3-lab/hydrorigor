@@ -176,6 +176,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-ph-keeps-changing': 'dwc-net-pot-roots',
   // Plain water pouring into a clear glass: diluting with plain water is the fix this guide sets out; no photo of a home reservoir EC test yet.
   'hydroponic-ec-too-high': 'water-pour-glass',
+  // Clear lab beakers and a flask: measuring and adding nutrient concentrate is the fix this guide sets out; no photo of a home reservoir EC test yet.
+  'hydroponic-ec-too-low': 'lab-glassware',
   // Long white roots under a lifted net pot: the healthy roots this guide teaches readers to compare against; no photo of real root rot in the registry yet.
   'hydroponic-root-rot': 'dwc-net-pot-roots',
 };

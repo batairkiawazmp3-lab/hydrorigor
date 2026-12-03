@@ -485,6 +485,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['csu-planttalk-root-disease-hydroponics', 'egro-root-disease-hydroponics-2022', 'umass-root-diseases-greenhouse', 'uconn-root-rot-greenhouse', 'sutton-pythium-hydroponic-review-2006', 'cornell-cea-spinach-2005', 'shelford-pythium-spinach-risk-2010', 'lau-mattson-h2o2-organic-lettuce-2021', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'gillespie-basil-low-ph-2020', 'hortsci-spinach-acidic-solution-2021', 'vt-system-crop-comparisons', 'uky-hydroponic-lettuce', 'sdsu-small-scale-hydroponics-p00337', 'uga-dissolved-oxygen-kale-arugula-2025', 'ifas-do-fish-production-fa27', 'ohio-state-root-zone-leafy-greens-2019', 'osu-ph-ec-guide', 'ifas-lettuce-small-systems', 'isu-clean-disinfect-containers'],
     toolLinks: ['/tools/ph-ec-targets/'],
   },
+  {
+    id: 85,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic EC Too Low: Signs, Causes & How to Raise It',
+    route: 'hydroponic-ec-too-low',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic ec too low',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['osu-ph-ec-guide', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'ifas-lettuce-salinity-ae610', 'purdue-lettuce-ec-ho309', 'miller-adhikari-nemali-recycling-2020', 'uky-hydroponic-lettuce', 'tennessee-fruiting-crops', 'ctahr-kratky-vc1', 'psu-plant-nutrition', 'arizona-ceac-plant-nutrition-ch9', 'currey-herbs-ec-dli-2019', 'currey-herb-nutrition-producegrower-2024', 'yost-leafy-greens-ec-dli-2021', 'wortman-ec-ph-ebb-flow-2015', 'mu-nutrient-solutions', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
