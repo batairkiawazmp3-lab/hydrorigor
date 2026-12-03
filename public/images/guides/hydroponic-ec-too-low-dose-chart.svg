@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-labelledby="t d">
+  <title id="t">How much nutrient concentrate to add to raise EC</title>
+  <desc id="d">Share of a full label dose to add, when a full dose raises EC by 1.6 above your water. From EC 1.0 to 1.2, add 13 percent. From 1.0 to 1.5, add 31 percent. From 1.2 to 1.8, add 38 percent. From 0.8 to 1.5, add 44 percent. From 0.6 to 1.6, add 63 percent. Add half first, mix and measure.</desc>
+  <rect width="640" height="760" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How much to add</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Share of a full dose for the tank</text>
+    <text x="20" y="116" font-size="20" fill="#3F5248">If a full dose adds 1.6 EC</text>
+    <g>
+      <text x="20" y="176" font-size="22" font-weight="800" fill="#0E1A14">1.0 to 1.2</text>
+      <rect x="20" y="188" width="560" height="40" rx="8" fill="#E2E8E4"/>
+      <rect x="20" y="188" width="73" height="40" rx="8" fill="#0F766E"/>
+      <text x="106" y="216" font-size="22" font-weight="800" fill="#0E1A14">13%</text>
+    </g>
+    <g>
+      <text x="20" y="286" font-size="22" font-weight="800" fill="#0E1A14">1.0 to 1.5</text>
+      <rect x="20" y="298" width="560" height="40" rx="8" fill="#E2E8E4"/>
+      <rect x="20" y="298" width="174" height="40" rx="8" fill="#0F766E"/>
+      <text x="206" y="326" font-size="22" font-weight="800" fill="#0E1A14">31%</text>
+    </g>
+    <g>
+      <text x="20" y="396" font-size="22" font-weight="800" fill="#0E1A14">1.2 to 1.8</text>
+      <rect x="20" y="408" width="560" height="40" rx="8" fill="#E2E8E4"/>
+      <rect x="20" y="408" width="213" height="40" rx="8" fill="#0F766E"/>
+      <text x="245" y="436" font-size="22" font-weight="800" fill="#0E1A14">38%</text>
+    </g>
+    <g>
+      <text x="20" y="506" font-size="22" font-weight="800" fill="#0E1A14">0.8 to 1.5</text>
+      <rect x="20" y="518" width="560" height="40" rx="8" fill="#E2E8E4"/>
+      <rect x="20" y="518" width="246" height="40" rx="8" fill="#0F766E"/>
+      <text x="278" y="546" font-size="22" font-weight="800" fill="#0E1A14">44%</text>
+    </g>
+    <g>
+      <text x="20" y="616" font-size="22" font-weight="800" fill="#0E1A14">0.6 to 1.6</text>
+      <rect x="20" y="628" width="560" height="40" rx="8" fill="#E2E8E4"/>
+      <rect x="20" y="628" width="353" height="40" rx="8" fill="#0F766E"/>
+      <text x="385" y="656" font-size="22" font-weight="800" fill="#0E1A14">63%</text>
+    </g>
+    <text x="20" y="726" font-size="20" fill="#3F5248">Add half first, mix, then measure</text>
+  </g>
+</svg>

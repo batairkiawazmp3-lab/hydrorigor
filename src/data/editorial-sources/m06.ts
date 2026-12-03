@@ -10,6 +10,24 @@ export interface M06EditorialSource {
 
 export const m06EditorialSources = [
   {
+    id: 'miller-adhikari-nemali-recycling-2020',
+    title: 'Recycling Nutrient Solution Can Reduce Growth Due to Nutrient Deficiencies in Hydroponic Production',
+    publisher: 'Frontiers in Plant Science 11:607643 (A. Miller, R. Adhikari and K. Nemali, Purdue University), December 2020',
+    url: 'https://doi.org/10.3389/fpls.2020.607643',
+    accessedDate: '2026-12-03',
+    sourceType: 'university-research',
+    locator: 'PMC7783079 read 2026-12-03 through a fetch tool (first half verbatim: abstract, methods, Tables 1–3 and Experiment 2 results; Experiment 3 results and Discussion only through a summary and not used). Lettuce (Black Seeded Simpson) in a Purdue greenhouse on flood tables and passive trays. Treatments: target solution EC 1.8 dS/m (pH 6.2–7.1) in both fresh (control) and recycled solution; tap water contributed about 0.7 dS/m; RO-water treatment target 1.1 dS/m (EC from fertilizer ions only). Abstract: recycling at the target EC "significantly reduced shoot fresh (22–36%) and dry weight compared to the control"; effects not seen when the recycled solution was discarded after 2 weeks or made with RO water. Table 1: shoot fresh weight 31.0 vs 20.9 g/plant. Table 2: 35.3 vs 27.6 g/plant. Experiment 2 text: canopy about 33% smaller by day 22. Table 3 tissue (mg/g), control vs recycle: N 37.6 vs 24.3, P 5.4 vs 2.7, K 42.0 vs 25.4; Na 1.9 vs 3.2 (higher in recycled); Ca, Mg, S not significantly different',
+  },
+  {
+    id: 'arizona-ceac-plant-nutrition-ch9',
+    title: 'Chapter 9: Plant Nutrition and Nutritional Disorders',
+    publisher: 'University of Arizona Controlled Environment Agriculture Center (hydroponics course chapter; no author or date shown)',
+    url: 'https://ceac.arizona.edu/sites/default/files/Chapter%209.pdf',
+    accessedDate: '2026-12-03',
+    sourceType: 'university-extension',
+    locator: 'PDF read 2026-12-03 through a fetch tool (page labels as extracted). p. 9-2 Nitrogen: "Leaves become light green, then yellow (chlorotic), then die", older growth first. p. 9-3 Phosphorus: leaves, later stems and petioles, dark bluish-green changing to purplish on the lower surfaces; Potassium: chlorotic then necrotic areas on leaves (dicots). p. 9-4 Calcium: shoot and root tips misshapen, poor or no growth; Magnesium: interveinal chlorosis on lower leaves. p. 9-5 Sulfur: middle or younger leaves chlorotic; Iron: interveinal chlorosis first on young growth, best pH 5.6–6.6. p. 9-9 table: macronutrients about 40–350 ppm, micronutrients 0.05–2 ppm. No EC values or EC management in the chapter',
+  },
+  {
     id: 'csu-planttalk-root-disease-hydroponics',
     title: 'Root Disease Problems & Management in Hydroponic Systems (PlantTalk 2043)',
     publisher: 'Colorado State University Extension, PlantTalk Colorado (no author or date shown)',
@@ -106,7 +124,7 @@ export const m06EditorialSources = [
     url: 'https://ask.ifas.ufl.edu/publication/AE610',
     accessedDate: '2026-12-01',
     sourceType: 'university-extension',
-    locator: 'Web page read 2026-12-01 through a fetch tool (PDF not read). Introduction: NFT lettuce EC 1.2 dS/m during germination and 1.5–1.8 in production (citing Brechner and Both 2013; Henry et al. 2018). Importance of EC for Nutrient Management: "A high EC reflects a high nutrient concentration"; fertilizer added when EC falls below the set point; sensors need frequent calibration and cleaning. Study: NFT, growth chamber, 35 days, set points 1.2 and 1.6 dS/m. Effect of Salinity on Nutrient Use: growers could reduce solution EC to 1.2 without affecting lettuce growth; solution element concentrations declined as plants matured. No dilution or replacement instructions',
+    locator: 'Web page read 2026-12-01 through a fetch tool (PDF not read). Introduction: NFT lettuce EC 1.2 dS/m during germination and 1.5–1.8 in production (citing Brechner and Both 2013; Henry et al. 2018). Importance of EC for Nutrient Management: "A high EC reflects a high nutrient concentration"; fertilizer added when EC falls below the set point; sensors need frequent calibration and cleaning. Study: NFT, growth chamber, 35 days, set points 1.2 and 1.6 dS/m. Effect of Salinity on Nutrient Use: growers could reduce solution EC to 1.2 without affecting lettuce growth; solution element concentrations declined as plants matured. No dilution or replacement instructions; re-read 2026-12-03: Effect of Salinity on Lettuce Biomass: effect of salinity on fresh and dry biomass "minimal" (values only in Figure 3, not read); "Higher amounts of fertilizer applied under the high electrical conductivity (1.6 dS m-1) did not enhance lettuce growth"; when EC fell below the set point, fixed-proportion solution (Table 1) was added to restore it; Recommendations: NFT set up with an initial EC of 1.2, later additions aligned with growth stage; no treatment below 1.2 was tested',
   },
   {
     id: 'purdue-nemali-recycled-solution-2017',
@@ -525,11 +543,11 @@ export const m06EditorialSources = [
   {
     id: 'psu-plant-nutrition',
     title: 'Hydroponics Systems and Principles of Plant Nutrition',
-    publisher: 'Penn State Extension',
+    publisher: 'Penn State Extension (E. Sánchez and F. Di Gioia; updated February 2, 2026)',
     url: 'https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess',
-    accessedDate: '2026-09-12',
+    accessedDate: '2026-12-03',
     sourceType: 'university-extension',
-    locator: 'Essential nutrients, availability, monitoring, deficiency, and soluble salts: 17 essential elements, carbon, hydrogen and oxygen from air and water; antagonisms (excess of one nutrient, e.g. potassium, reduces uptake of another such as calcium or magnesium); interveinal yellowing of new leaves from iron deficiency, often caused by high pH; calcium-related tipburn and blossom-end rot; excess salts cause wilting and leaf burn',
+    locator: 'Essential nutrients, availability, monitoring, deficiency, and soluble salts: 17 essential elements, carbon, hydrogen and oxygen from air and water; antagonisms (excess of one nutrient, e.g. potassium, reduces uptake of another such as calcium or magnesium); interveinal yellowing of new leaves from iron deficiency, often caused by high pH; calcium-related tipburn and blossom-end rot; excess salts cause wilting and leaf burn; re-read 2026-12-03 through a fetch tool: Nitrogen Deficiency: "Typical first symptoms of nitrogen deficiency are light green foliage and overall stunting of plants"; Detection: "Measuring/monitoring the electrical conductivity (EC) of nutrient solutions can help prevent nitrogen deficiency. Adjust EC levels when they are low or high." Magnesium Deficiency: yellowing between leaf veins, first on lower to middle leaves. Calcium Deficiency: brown leaf margins of new growth (lettuce tipburn, blossom-end rot). Iron Deficiency: yellowing between veins, first on new growth, most often from high pH. pH section: optimal 5.0–7.0 for vegetables. No EC values given; no phosphorus, potassium or sulfur deficiency entries',
   },
   {
     id: 'osu-ph-ec-guide',

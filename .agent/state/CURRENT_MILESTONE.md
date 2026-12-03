@@ -156,7 +156,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 83 `/problems/hydroponic-ph-keeps-changing/`~~ (published 2026-11-30, "Hydroponic pH Keeps Changing: Why It Drifts & How to Fix It"; afternoon run).
         ~~ID 84 `/problems/hydroponic-ec-too-high/`~~ (published 2026-12-01, "Hydroponic EC Too High: Signs, Causes & How to Lower It").
         ~~ID 86 `/problems/hydroponic-root-rot/`~~ (published 2026-12-01, "Hydroponic Root Rot: Symptoms, Causes & How to Fix It"; afternoon run, taken ahead of plan order by the monthly SEO review).
-        Next: item 27 (DWC strengthening pass), then item 28, then ID 85 and IDs 87–98 in plan order.
+        ~~ID 85 `/problems/hydroponic-ec-too-low/`~~ (published 2026-12-03, "Hydroponic EC Too Low: Signs, Causes & How to Raise It"; taken while #154 (item 27) waits on the CI fix in #157).
+        Next: ID 87 (algae) and IDs 88–98 in plan order; item 29 (strawberries) after one more Stage 5 guide.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
