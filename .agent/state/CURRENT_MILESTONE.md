@@ -158,7 +158,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 86 `/problems/hydroponic-root-rot/`~~ (published 2026-12-01, "Hydroponic Root Rot: Symptoms, Causes & How to Fix It"; afternoon run, taken ahead of plan order by the monthly SEO review).
         ~~ID 85 `/problems/hydroponic-ec-too-low/`~~ (published 2026-12-03, "Hydroponic EC Too Low: Signs, Causes & How to Raise It").
         ~~ID 87 `/problems/algae-in-hydroponic-system/`~~ (published 2026-12-03, "Algae in Hydroponic Systems: Causes, Prevention & Removal"; afternoon run).
-        Next: item 29 (strawberries) is now due (two Stage 5 guides shipped since it was added), then ID 88 (yellow leaves) and IDs 89–98 in plan order.
+        Next: ID 88 (yellow leaves), then IDs 89–98 in plan order (item 29, strawberries, shipped 2026-12-04).
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
@@ -179,7 +179,7 @@ answer for the ranked query, more internal links, no invented figures) is the ch
         meter" (480 / 14) at 28, "hydroponic ph meter" at 57 and "hydroponic ph meters" at 71 (Ubersuggest, US,
         2026-12-01): the closest page to page 1 among measured terms. No named products until an affiliate
         programme is approved.
-29. [ ] `/crops/hydroponic-strawberries/` — strengthening pass, after two more Stage 5 guides ship. Ranked for
+29. [x] `/crops/hydroponic-strawberries/` — strengthening pass done 2026-12-04 ("Hydroponic Strawberries: Best Plants, pH, EC & Light Guide": first sentence names the plants to grow, new "Best strawberry plants for hydroponics" section with a variety trial table, plant-form table (dormant crowns, plugs, runners, seed), plant-picker diagram, KeyTargets card, spacing and first-fruit rows, FAQ, new source UMN "Strawberry varieties and purchasing plants", 15 internal links). Was: strengthening pass, after two more Stage 5 guides ship. Ranked for
         "strawberry plants for hydroponics" (6,600 / 26) at 55 and "hydros strawberry" (1,000 / 24) at 30
         (Ubersuggest, US, 2026-12-01). Answer "which strawberry plants to grow hydroponically" near the top.
 

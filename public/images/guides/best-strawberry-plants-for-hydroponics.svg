@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 940" width="640" height="940" role="img" aria-labelledby="t d">
+  <title id="t">Which strawberry plants to grow hydroponically</title>
+  <desc id="d">Step 1: choose day-neutral plants, which flower under long lamp days. Step 2: for the most fruit pick Monterey or San Andreas, with Portola and Cabrillo also strong. Step 3: for the sweetest fruit pick Albion or San Andreas; Albion yields less. Step 4: buy dormant crowns that are certified virus-free. Skip seed and June-bearing plants for a first indoor crop, because June-bearers flowered poorly under lamps.</desc>
+  <rect width="640" height="940" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Which plants to grow</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Picks from university trials</text>
+
+    <rect x="20" y="118" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <rect x="20" y="118" width="14" height="138" rx="7" fill="#2E8B63"/>
+    <text x="54" y="158" font-size="22" font-weight="800" fill="#0E1A14">1. Plant type</text>
+    <text x="54" y="198" font-size="26" font-weight="800" fill="#2E5E48">Day-neutral</text>
+    <text x="54" y="234" font-size="20" fill="#3F5248">Flowers under long lamp days</text>
+
+    <path d="M320 262 L320 276" stroke="#9DBFAE" stroke-width="4"/>
+    <rect x="20" y="282" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <rect x="20" y="282" width="14" height="138" rx="7" fill="#2E8B63"/>
+    <text x="54" y="322" font-size="22" font-weight="800" fill="#0E1A14">2. For the most fruit</text>
+    <text x="54" y="362" font-size="26" font-weight="800" fill="#2E5E48">Monterey · San Andreas</text>
+    <text x="54" y="398" font-size="20" fill="#3F5248">Portola and Cabrillo also strong</text>
+
+    <path d="M320 426 L320 440" stroke="#9DBFAE" stroke-width="4"/>
+    <rect x="20" y="446" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <rect x="20" y="446" width="14" height="138" rx="7" fill="#2E8B63"/>
+    <text x="54" y="486" font-size="22" font-weight="800" fill="#0E1A14">3. For the sweetest fruit</text>
+    <text x="54" y="526" font-size="26" font-weight="800" fill="#2E5E48">Albion · San Andreas</text>
+    <text x="54" y="562" font-size="20" fill="#3F5248">Albion gives less fruit</text>
+
+    <path d="M320 590 L320 604" stroke="#9DBFAE" stroke-width="4"/>
+    <rect x="20" y="610" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <rect x="20" y="610" width="14" height="138" rx="7" fill="#2E8B63"/>
+    <text x="54" y="650" font-size="22" font-weight="800" fill="#0E1A14">4. Buy them as</text>
+    <text x="54" y="690" font-size="26" font-weight="800" fill="#2E5E48">Dormant crowns</text>
+    <text x="54" y="726" font-size="20" fill="#3F5248">Certified virus-free</text>
+
+    <rect x="20" y="780" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D9A23A" stroke-width="3"/>
+    <rect x="20" y="780" width="14" height="138" rx="7" fill="#D9A23A"/>
+    <text x="54" y="820" font-size="22" font-weight="800" fill="#0E1A14">Skip for a first crop</text>
+    <text x="54" y="860" font-size="26" font-weight="800" fill="#8A5A12">Seed · June-bearers</text>
+    <text x="54" y="896" font-size="20" fill="#3F5248">June-bearers flowered poorly under lamps</text>
+  </g>
+</svg>
