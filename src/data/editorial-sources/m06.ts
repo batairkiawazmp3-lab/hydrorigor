@@ -10,6 +10,24 @@ export interface M06EditorialSource {
 
 export const m06EditorialSources = [
   {
+    id: 'purdue-nemali-yellowing-2017',
+    title: 'My plants are yellowing! What is wrong with them?',
+    publisher: 'Purdue University Controlled Environment Agriculture (NEMALI Lab), K. Nemali, March 18, 2017',
+    url: 'https://www.purdue.edu/hla/sites/cea/article/my-plants-are-yellowing-what-is-wrong-with-them/',
+    accessedDate: '2026-12-04',
+    sourceType: 'university-extension',
+    locator: 'Web page read in full 2026-12-04 through a fetch tool (no subheadings; the two charts are images and their contents were not read, only captions). Intro: "If supplied nutrients are not proportional to plant growth rate, then deficiency symptoms start to appear on plants." Point 1: "Presence of nutrients in the substrate does not always make them available to plants. Nutrient availability is dependent on pH, which is largely affected by alkalinity of irrigation water, type of fertilizer and substrate composition." Point 2: EC "is a measure of total fertilizer salts. It does not provide information on any individual nutrient"; old recycled solution EC heavily influenced by accumulated nutrients not taken up. Terms: chlorosis (yellowing), necrosis (browning or death), interveinal chlorosis. Method: "Start with the location (old or new leaves) of the symptoms". Fig. 1 caption: mobile nutrients normally show symptoms on lower or older leaves; phosphorus, nitrogen, magnesium and potassium deficiency commonly observed in greenhouses. Fig. 2 caption: immobile nutrients normally show symptoms on upper or new leaves; calcium, sulfur and iron deficiency commonly observed. No numbers or fixes given',
+  },
+  {
+    id: 'usda-ars-butterhead-nitrogen',
+    title: 'Butterhead Lettuce Nitrogen Deficiency',
+    publisher: 'USDA Agricultural Research Service, Application Technology Research Unit, Wooster and Toledo, OH (contact J. Frantz; no date shown)',
+    url: 'https://www.ars.usda.gov/midwest-area/wooster-oh/application-technology-research/horticulture/butterhead-lettuce-nitrogen-deficiency/',
+    accessedDate: '2026-12-04',
+    sourceType: 'government',
+    locator: 'Web page and printable PDF (ARSUserFiles/50820500/GPRG/Butterhead_Nitrogen.pdf, page 1) read 2026-12-04 through a fetch tool. Nitrogen Deficiency: "Nitrogen is a mobile element. Symptoms of nitrogen deficiency will appear first on the oldest leaves, and as the deficiency becomes more severe, will later appear on the younger leaves." Expected symptoms: leaves turn lighter green, then yellow and chlorotic; loss of mass and stunting; leaf necrosis in advanced stages. Photo captions: early chlorosis in the oldest (lowest) leaves; N-deficient mature lettuce stunted and generally chlorotic overall. PDF table, nitrogen % dry weight, control vs N-deficient: new leaves 5.76–6.46 vs 2.15–2.98; old leaves 5.88–6.45 vs 1.88–2.26; roots 4.57–4.97 vs 1.63–1.86. No solution N, EC, pH, timing or corrective advice given',
+  },
+  {
     id: 'uconn-managing-algae-greenhouse',
     title: 'Managing Algae in the Greenhouse',
     publisher: 'UConn Extension Integrated Pest Management (L. Pundt), 2006, latest revision July 2024',

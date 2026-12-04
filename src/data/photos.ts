@@ -180,6 +180,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-ec-too-low': 'lab-glassware',
   // Long white roots under a lifted net pot: the healthy roots this guide teaches readers to compare against; no photo of real root rot in the registry yet.
   'hydroponic-root-rot': 'dwc-net-pot-roots',
+  // A young lettuce plant in a growing channel, leaves in full view: the leaves this guide teaches readers to inspect; no photo of real yellowing leaves in the registry yet.
+  'yellow-leaves-hydroponics': 'lettuce-channel-net-pot',
   // Seedlings above an open, glistening water surface: lit, exposed solution is where algae start; no photo of algae in a home reservoir in the registry yet.
   'algae-in-hydroponic-system': 'seedlings-floating-raft',
 };

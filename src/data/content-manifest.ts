@@ -509,6 +509,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['umn-small-scale-hydroponics', 'okstate-algae-control-greenhouse', 'uconn-managing-algae-greenhouse', 'uconn-shore-flies-greenhouse', 'umass-fungus-gnats-shore-flies', 'egro-root-disease-hydroponics-2022', 'albano-miller-fedtpa-photodegradation-2001', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'ohio-state-root-zone-leafy-greens-2019', 'csu-planttalk-root-disease-hydroponics', 'isu-clean-disinfect-containers'],
     toolLinks: ['/tools/ph-ec-targets/'],
   },
+  {
+    id: 88,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Yellow Leaves in Hydroponics: Causes by Leaf & How to Fix',
+    route: 'yellow-leaves-hydroponics',
+    primaryIntent: 'informational',
+    primaryTopic: 'yellow leaves hydroponics',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['purdue-nemali-yellowing-2017', 'usda-ars-butterhead-nitrogen', 'psu-plant-nutrition', 'arizona-ceac-plant-nutrition-ch9', 'egro-iron-deficiency-leafy-greens-2016', 'umass-iron-deficiency-inefficient', 'msu-phix-substrate-ph', 'osu-ph-ec-guide', 'uky-hydroponic-lettuce', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'gillespie-basil-low-ph-2020', 'miller-adhikari-nemali-recycling-2020', 'mu-nutrient-solutions', 'clade-spearmint-nutrient-disorders-2025', 'ua-strawberry-tip-burn', 'csu-planttalk-root-disease-hydroponics', 'uconn-root-rot-greenhouse', 'uga-dissolved-oxygen-kale-arugula-2025', 'umd-high-soluble-salts-indoor', 'msu-calibrate-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
