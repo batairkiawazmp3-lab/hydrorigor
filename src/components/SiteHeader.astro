@@ -16,6 +16,9 @@ const isCurrent = (href: string) => currentPath === href || (href !== '/' && cur
           <svg aria-hidden="true" class="hidden h-4 w-4 text-hydro-teal transition group-open:rotate-180 sm:block" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4" /></svg>
         </summary>
         <div class="absolute inset-x-0 top-full mt-2 grid max-h-[calc(100vh-5rem)] gap-1 overflow-y-auto rounded-2xl border border-line bg-white p-3 shadow-[var(--hr-shadow-soft)] sm:inset-x-auto sm:right-0 sm:w-[40rem] sm:grid-cols-2">
+          <a class="hr-focus flex items-center gap-2 rounded-xl p-3 font-heading text-[0.95rem] font-bold text-hydro-deep no-underline hover:bg-water-mist min-[390px]:hidden" href={searchLink.href}>
+            <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>Search guides
+          </a>
           {sectionNavigation.map((item) => (
             <a
               class="hr-focus rounded-xl p-3 no-underline hover:bg-water-mist"
@@ -26,18 +29,15 @@ const isCurrent = (href: string) => currentPath === href || (href !== '/' && cur
               <span class="mt-1 block text-xs leading-5 text-slate">{item.description}</span>
             </a>
           ))}
-          <a class="hr-focus flex items-center gap-2 rounded-xl p-3 font-heading text-[0.95rem] font-bold text-hydro-deep no-underline hover:bg-water-mist sm:hidden" href={searchLink.href}>
-            <svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>Search guides
-          </a>
         </div>
       </details>
       <a
-        class="hr-focus hidden min-h-11 items-center gap-2 rounded-full px-4 text-sm font-semibold text-hydro-deep no-underline hover:bg-water-mist sm:inline-flex"
+        class="hr-focus hidden min-h-11 min-w-11 items-center justify-center gap-2 rounded-full px-3 text-sm font-semibold text-hydro-deep no-underline hover:bg-water-mist min-[390px]:inline-flex sm:px-4"
         href={searchLink.href}
         aria-current={isCurrent(searchLink.href) ? 'page' : undefined}
-      ><svg aria-hidden="true" class="h-4 w-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg>{searchLink.label}</a>
+      ><svg aria-hidden="true" class="h-5 w-5 sm:h-4 sm:w-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="7" r="4.5" /><path d="M10.5 10.5L14 14" /></svg><span class="sr-only sm:not-sr-only">{searchLink.label}</span></a>
       <a
-        class="hr-focus inline-flex min-h-11 items-center rounded-full bg-hydro-teal px-4 text-sm font-semibold whitespace-nowrap text-white no-underline transition hover:bg-hydro-emerald-dark sm:px-5"
+        class="hr-focus inline-flex min-h-11 items-center rounded-full bg-hydro-teal px-3.5 text-sm font-semibold whitespace-nowrap text-white no-underline transition hover:bg-hydro-emerald-dark sm:px-5"
         href={startLink.href}
         aria-current={isCurrent(startLink.href) ? 'page' : undefined}
       >{startLink.label}</a>
