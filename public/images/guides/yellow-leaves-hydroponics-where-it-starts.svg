@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1060" width="640" height="1060" role="img" aria-labelledby="t d">
+  <title id="t">Where the yellow starts tells you the cause</title>
+  <desc id="d">Old, lower leaves yellow first: nitrogen if the whole leaf goes pale then yellow; magnesium if the yellow is between the veins; potassium if the edges yellow then brown. New, top leaves: iron if yellow between the veins, usually from high pH; sulfur if the newest leaves are pale yellow-green all over; calcium if leaf edges and tips turn brown. Whole plant yellow and wilting: check the roots for rot.</desc>
+  <rect width="640" height="1060" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Where does the yellow start?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Look at leaf age first, then the pattern</text>
+
+    <rect x="20" y="110" width="600" height="44" rx="10" fill="#0F766E"/>
+    <text x="40" y="140" font-size="22" font-weight="800" fill="#FFFFFF">Old, lower leaves first</text>
+
+    <rect x="20" y="166" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M56 262 C 36 222, 56 182, 106 170 C 136 202, 136 242, 56 262 Z" fill="#FDE047"/>
+    <path d="M56 262 L 104 176" stroke="#CA8A04" stroke-width="3" fill="none"/>
+    <text x="160" y="208" font-size="24" font-weight="800" fill="#0E1A14">Whole leaf pale, then yellow</text>
+    <text x="160" y="246" font-size="20" fill="#0F766E" font-weight="700">Nitrogen: plant also small</text>
+
+    <rect x="20" y="290" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M56 386 C 36 346, 56 306, 106 294 C 136 326, 136 366, 56 386 Z" fill="#FDE047"/>
+    <path d="M56 386 L 104 300 M68 364 L 52 338 M78 346 L 66 320 M70 362 L 108 344 M82 340 L 116 324" stroke="#15803D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="160" y="332" font-size="24" font-weight="800" fill="#0E1A14">Yellow between veins</text>
+    <text x="160" y="370" font-size="20" fill="#0F766E" font-weight="700">Magnesium</text>
+
+    <rect x="20" y="414" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <path d="M56 510 C 36 470, 56 430, 106 418 C 136 450, 136 490, 56 510 Z" fill="#FDE047"/>
+    <path d="M62 500 C 70 470, 84 446, 102 428 C 112 452, 106 482, 62 500 Z" fill="#4D7C0F"/>
+    <circle cx="48" cy="482" r="6" fill="#92400E"/>
+    <circle cx="66" cy="448" r="6" fill="#92400E"/>
+    <text x="160" y="456" font-size="24" font-weight="800" fill="#0E1A14">Edges yellow, then brown</text>
+    <text x="160" y="494" font-size="20" fill="#0F766E" font-weight="700">Potassium</text>
+
+    <rect x="20" y="550" width="600" height="44" rx="10" fill="#7C2D12"/>
+    <text x="40" y="580" font-size="22" font-weight="800" fill="#FFFFFF">New, top leaves first</text>
+
+    <rect x="20" y="606" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#7C2D12" stroke-width="3"/>
+    <path d="M56 702 C 36 662, 56 622, 106 610 C 136 642, 136 682, 56 702 Z" fill="#FEF08A"/>
+    <path d="M56 702 L 104 616 M68 680 L 52 654 M78 662 L 66 636 M70 678 L 108 660 M82 656 L 116 640" stroke="#15803D" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="160" y="648" font-size="24" font-weight="800" fill="#0E1A14">Yellow between veins</text>
+    <text x="160" y="686" font-size="20" fill="#7C2D12" font-weight="700">Iron: check pH first</text>
+
+    <rect x="20" y="730" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#7C2D12" stroke-width="3"/>
+    <path d="M56 826 C 36 786, 56 746, 106 734 C 136 766, 136 806, 56 826 Z" fill="#D9F99D"/>
+    <path d="M56 826 L 104 740" stroke="#84CC16" stroke-width="3" fill="none"/>
+    <text x="160" y="772" font-size="24" font-weight="800" fill="#0E1A14">Pale yellow-green all over</text>
+    <text x="160" y="810" font-size="20" fill="#7C2D12" font-weight="700">Sulfur</text>
+
+    <rect x="20" y="854" width="600" height="112" rx="14" fill="#FFFFFF" stroke="#7C2D12" stroke-width="3"/>
+    <path d="M56 950 C 36 910, 56 870, 106 858 C 136 890, 136 930, 56 950 Z" fill="#65A30D"/>
+    <path d="M106 858 C 136 890, 136 930, 56 950 L 66 938 C 116 920, 120 892, 100 868 Z" fill="#92400E"/>
+    <text x="160" y="896" font-size="24" font-weight="800" fill="#0E1A14">Brown tips and edges</text>
+    <text x="160" y="934" font-size="20" fill="#7C2D12" font-weight="700">Calcium (tipburn)</text>
+
+    <rect x="20" y="978" width="600" height="56" rx="12" fill="#0E1A14"/>
+    <text x="40" y="1014" font-size="22" font-weight="800" fill="#FFFFFF">Yellow and wilting? Check the roots</text>
+  </g>
+</svg>

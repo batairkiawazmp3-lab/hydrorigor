@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Six checks for yellow leaves, in order</title>
+  <desc id="d">1. Calibrate the pH and EC meters; EC standard 1.41. 2. Check pH: leafy greens and basil 5.5 to 6.0; iron gets scarce above 6.5. 3. Check EC against the crop's range. 4. Lift a plant: roots should be white and firm; water 68 to 72 °F. 5. Old solution: change it, even at a normal EC. 6. Watch the new leaves: new growth shows whether the fix worked.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Yellow leaves: check in order</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Cheapest, most common causes first</text>
+
+    <rect x="20" y="110" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <circle cx="70" cy="167" r="30" fill="#0F766E"/>
+    <text x="70" y="176" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="124" y="156" font-size="24" font-weight="800" fill="#0E1A14">Calibrate both meters</text>
+    <text x="124" y="194" font-size="20" fill="#0F766E" font-weight="700">EC standard 1.41 mS/cm</text>
+
+    <rect x="20" y="236" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <circle cx="70" cy="293" r="30" fill="#0F766E"/>
+    <text x="70" y="302" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="124" y="282" font-size="24" font-weight="800" fill="#0E1A14">pH: greens 5.5–6.0</text>
+    <text x="124" y="320" font-size="20" fill="#0F766E" font-weight="700">Iron gets scarce above 6.5</text>
+
+    <rect x="20" y="362" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <circle cx="70" cy="419" r="30" fill="#0F766E"/>
+    <text x="70" y="428" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="124" y="408" font-size="24" font-weight="800" fill="#0E1A14">EC in the crop's range</text>
+    <text x="124" y="446" font-size="20" fill="#0F766E" font-weight="700">Lettuce 1.2–1.8</text>
+
+    <rect x="20" y="488" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <circle cx="70" cy="545" r="30" fill="#0F766E"/>
+    <text x="70" y="554" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="124" y="534" font-size="24" font-weight="800" fill="#0E1A14">Roots white and firm?</text>
+    <text x="124" y="572" font-size="20" fill="#0F766E" font-weight="700">Water 68–72 °F (20–22 °C)</text>
+
+    <rect x="20" y="614" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <circle cx="70" cy="671" r="30" fill="#0F766E"/>
+    <text x="70" y="680" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="124" y="660" font-size="24" font-weight="800" fill="#0E1A14">Old solution? Change it</text>
+    <text x="124" y="698" font-size="20" fill="#0F766E" font-weight="700">Even if EC looks normal</text>
+
+    <rect x="20" y="740" width="600" height="114" rx="14" fill="#FFFFFF" stroke="#3F5248" stroke-width="3"/>
+    <circle cx="70" cy="797" r="30" fill="#3F5248"/>
+    <text x="70" y="806" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="124" y="786" font-size="24" font-weight="800" fill="#0E1A14">Watch the new leaves</text>
+    <text x="124" y="824" font-size="20" fill="#3F5248" font-weight="700">New growth shows the fix</text>
+
+    <text x="20" y="886" font-size="20" fill="#3F5248">e-GRO, Oklahoma State, Colorado State, Purdue</text>
+  </g>
+</svg>
