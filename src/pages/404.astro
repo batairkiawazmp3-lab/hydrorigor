@@ -1,16 +1,26 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { sectionNavigation, startLink } from '../lib/navigation.ts';
 ---
 <BaseLayout title="Page not found — HydroRigor" description="The requested HydroRigor page could not be found." noindex={true} omitCanonical={true}>
   <section class="py-28">
     <div class="hr-container text-center">
       <p class="font-mono text-sm font-semibold text-hydro-teal">404</p>
       <h1 class="mt-3 font-heading text-5xl font-extrabold tracking-[-0.05em] text-hydro-deep">That channel runs dry.</h1>
-      <p class="mx-auto mt-5 max-w-xl text-lg leading-8 text-slate">The page you requested does not exist. Use the beginner path or search the public site architecture.</p>
+      <p class="mx-auto mt-5 max-w-xl text-lg leading-8 text-slate">We could not find that page. It may have moved, or the link may have a typo. Search the guides, start with the beginner path, or pick a topic below.</p>
       <div class="mt-8 flex flex-wrap justify-center gap-3">
         <a class="hr-focus inline-flex rounded-[10px] bg-hydro-teal px-5 py-3 font-bold text-white no-underline" href="/">Return home</a>
         <a class="hr-focus inline-flex rounded-[10px] border border-hydro-teal/30 bg-white px-5 py-3 font-bold text-hydro-deep no-underline" href="/search/">Search HydroRigor</a>
+        <a class="hr-focus inline-flex rounded-[10px] border border-hydro-teal/30 bg-white px-5 py-3 font-bold text-hydro-deep no-underline" href={startLink.href}>{startLink.label}</a>
       </div>
+      <nav class="mx-auto mt-12 max-w-2xl" aria-labelledby="not-found-topics">
+        <h2 id="not-found-topics" class="font-heading text-lg font-bold text-hydro-deep">Browse by topic</h2>
+        <ul class="mt-4 flex list-none flex-wrap justify-center gap-2 p-0">
+          {sectionNavigation.map((section) => (
+            <li><a class="hr-focus inline-flex min-h-11 items-center rounded-full border border-line bg-white px-4 text-sm font-semibold text-hydro-deep no-underline hover:bg-water-mist" href={section.href}>{section.label}</a></li>
+          ))}
+        </ul>
+      </nav>
     </div>
   </section>
 </BaseLayout>
