@@ -146,6 +146,18 @@ impressions in 28 days).
         ~~ID 54 `/nutrients-water/hydroponic-tomato-ph-ec/`~~ (published 2026-11-28, "Hydroponic Tomato pH & EC: Targets by Stage, ppm & Fixes").
         ~~ID 55 `/crops/best-hydroponic-plants-for-beginners/`~~ (published 2026-11-29, "Best Hydroponic Plants for Beginners: 8 Easy Crops & Targets"; Stage 3, IDs 26–55, now complete).
         Next: Stage 3 is done. IDs 56–58 and 60–65 and 67 wait for an affiliate programme (plan notes); the next item needs a queue decision by the monthly SEO review (2026-12-01), e.g. Stage 5 troubleshooting guides (IDs 81+) in plan order.
+Moved to the top on 2026-12-05 by the daily Search Console check (rule: position 8–20 with 30+
+impressions in 28 days). Take this before item 26.
+
+30. [ ] `/best/hydroponic-systems-for-beginners/` — strengthening pass (rebuilt 2026-11-12, "Best Hydroponic
+        System for Beginners: What to Start With"): clearer direct answer, intent match for the beginner
+        queries in the report ("best hydroponic system for beginners" 23 impressions at 27.7, "hydroponics
+        equipment for beginners" 5 at 8.2, "best hydro system for beginners" 3 at 38.3, "hydroponics systems
+        for beginners" 3 at 48.7, "easiest hydroponic system for beginners" 2 at 26.0, "best indoor hydroponic
+        system for beginners" 1 at 7.0), more internal links. Search Console (Nov 5–Dec 2, checked
+        2026-12-05): 80 impressions, position 19.8, 0 clicks; previous check 82 impressions, position 21.4.
+        Keep the route and title intent; never invent figures.
+
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 
