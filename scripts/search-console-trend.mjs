@@ -52,7 +52,8 @@ export function parseLog(text) {
       pages: Number.parseInt(cells[6], 10),
     });
   }
-  return rows.sort((a, b) => a.date.localeCompare(b.date));
+  // Two checks can share a date when Search Console updates twice in a day; the later data wins.
+  return rows.sort((a, b) => a.date.localeCompare(b.date) || (a.end ?? '').localeCompare(b.end ?? ''));
 }
 
 const round = (n, d = 1) => Math.round(n * 10 ** d) / 10 ** d;

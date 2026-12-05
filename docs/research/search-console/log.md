@@ -5,6 +5,7 @@ Figures are copied from Search Console (web search, last 28 days unless noted); 
 
 | Checked | Clicks | Impressions | CTR | Avg position | Queries | Pages with impressions | Indexed pages | Shipped that week |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 (Nov 6–Dec 3; last update 2.5 h before check) | 4 | 979 | 0.4% | 43.1 | 194 | 47 | 49 indexed, 25 not indexed (unchanged, last update Nov 30); sitemap 80 discovered (unchanged, last read Dec 4) | Second check today (Search Console updated again); beginners strengthening pass (#169), owner byline approvals (#170); log only (this change) |
 | 2026-12-05 (Nov 5–Dec 2; last update 3 h before check) | 5 | 939 | 0.5% | 42.2 | 192 | 45 | 49 indexed, 25 not indexed (unchanged, last update Nov 30); sitemap 80 discovered (unchanged; resubmitted and last read Dec 4, was Nov 24) | Strawberry strengthening pass (#162), yellow leaves guide (#164), trust wording (#165), search and 404 copy (#166, #167); beginners strengthening pass moved to top of queue (this change) |
 | 2026-12-03 (Nov 4–Dec 1; last update 3 h before check) | 7 | 922 | 0.8% | 40.9 | 184 | 44 | 49 indexed, 25 not indexed (was 49 / 16; last update Nov 30; "Discovered - currently not indexed" 11 → 20); sitemap 80 discovered (was 69, last read Nov 24) | pH meter strengthening pass (#156), DWC strengthening pass (#154), EC too low (#158) and algae (#160) guides; log only (this change) |
 | 2026-12-02 (Nov 3–30; last update 3 h before check) | 7 | 881 | 0.8% | 41.1 | 178 | 44 | 49 indexed, 16 not indexed (unchanged, last update Nov 27); sitemap 69 discovered (unchanged, last read Nov 24) | Root rot guide (#153); DWC strengthening pass (#154) still open; log only (this change) |
@@ -34,6 +35,7 @@ Figures are copied from Search Console (web search, last 28 days unless noted); 
 
 | Shipped | Page | Change | Check after |
 | --- | --- | --- | --- |
+| 2026-12-05 | /best/hydroponic-systems-for-beginners/ | Strengthening pass (#169: title "Best Hydroponic System for Beginners: Setup & Equipment", best and easiest system named first, equipment-by-system section and diagram, source-conflict table, 24 internal links); before: 80 impressions, position 19.8 (Nov 5–Dec 2) | 2026-12-19 |
 | 2026-12-01 | /equipment/leca-hydroponics/ | 2 new internal links (net pots FAQ, rockwool vs coco coir guide; was 2 inbound from the growing media and ebb and flow guides); before: 2 impressions, position 7.0 (Nov 2–29) | 2026-12-15 |
 | 2026-11-29 | /crops/hydroponic-spinach/ | 2 new internal links (lettuce guide, lettuce systems guide; was 1 inbound from the vegetables nutrients guide); before: 1 impression, position 3.0 (Nov 1–27) | 2026-12-13 |
 | 2026-11-26 | /nutrients-water/hydroponic-nutrients-for-tomatoes/ | Strengthening pass (#135: title "Hydroponic Nutrients for Tomatoes: Best Fertilizer, EC & pH", best-fertilizer answer first, label-check diagram, links to 15 guides and tools); before: 44 impressions, position 20.0 (Nov 1–24) | 2026-12-10, 2026-12-24 |
