@@ -149,7 +149,7 @@ impressions in 28 days).
 Moved to the top on 2026-12-05 by the daily Search Console check (rule: position 8–20 with 30+
 impressions in 28 days). Take this before item 26.
 
-30. [ ] `/best/hydroponic-systems-for-beginners/` — strengthening pass (rebuilt 2026-11-12, "Best Hydroponic
+30. [x] `/best/hydroponic-systems-for-beginners/` — strengthening pass done 2026-12-05 ("Best Hydroponic System for Beginners: Setup & Equipment": first sentence names the best and easiest system, new "Hydroponics equipment for beginners" section with an essential-versus-optional list and an equipment-by-system diagram, "Best indoor hydroponic system for beginners" subsection, source-conflict table (pH, dissolved oxygen, solution changes, volume per lettuce), equipment FAQ, South Dakota State P-00337 re-read and added as a source, 24 internal links plus inbound links from the types-of-systems and air pump guides, about 2,480 words). Was: strengthening pass (rebuilt 2026-11-12, "Best Hydroponic
         System for Beginners: What to Start With"): clearer direct answer, intent match for the beginner
         queries in the report ("best hydroponic system for beginners" 23 impressions at 27.7, "hydroponics
         equipment for beginners" 5 at 8.2, "best hydro system for beginners" 3 at 38.3, "hydroponics systems

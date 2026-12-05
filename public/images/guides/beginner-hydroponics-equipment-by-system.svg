@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1300" width="640" height="1300" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponics equipment for beginners, by system</title>
+  <desc id="d">What to have for each of three beginner systems. Kratky bucket: a food-grade, opaque 5-gallon bucket and lid, three 2-inch net cups, rockwool or coir plugs, a hydroponic nutrient, and a pH meter and EC meter; no pump. Deep water culture tub: an opaque tub with a floating board, an air pump with an air stone and check valve, plugs, nutrient, and pH and EC meters. Countertop kit: a built-in light on a timer (most run 16 hours a day), a reservoir with a water-level window, and a light giving lettuce at least 150 to 200 micromoles. Optional for any system: a light meter, a dissolved oxygen meter, and a solution thermometer to hold 65 to 75 °F.</desc>
+  <rect width="640" height="1300" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Beginner gear by system</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">What each first system needs</text>
+    <text x="20" y="114" font-size="20" fill="#3F5248">(UF/IFAS, Illinois, SDSU, SFA)</text>
+
+    <rect x="20" y="150" width="600" height="320" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="150" width="14" height="320" rx="7" fill="#2E8B57"/>
+    <text x="56" y="194" font-size="26" font-weight="800" fill="#0E1A14">Kratky bucket</text>
+    <rect x="470" y="168" width="134" height="36" rx="18" fill="#2E8B57"/>
+    <text x="537" y="193" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">No pump</text>
+    <text x="56" y="240" font-size="21" fill="#3F5248">• 5-gal opaque bucket + lid</text>
+    <text x="56" y="276" font-size="21" fill="#3F5248">• Three 2-in net cups</text>
+    <text x="56" y="312" font-size="21" fill="#3F5248">• Rockwool or coir plugs</text>
+    <text x="56" y="348" font-size="21" fill="#3F5248">• Hydroponic nutrient</text>
+    <text x="56" y="384" font-size="21" fill="#3F5248">• pH meter + EC meter</text>
+    <text x="56" y="434" font-size="21" font-weight="800" fill="#0F6B4F">Never top up over air roots</text>
+
+    <rect x="20" y="490" width="600" height="320" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="490" width="14" height="320" rx="7" fill="#7FB069"/>
+    <text x="56" y="534" font-size="26" font-weight="800" fill="#0E1A14">DWC tub</text>
+    <rect x="430" y="508" width="174" height="36" rx="18" fill="#7FB069"/>
+    <text x="517" y="533" font-size="20" font-weight="800" fill="#0E1A14" text-anchor="middle">Air runs 24/7</text>
+    <text x="56" y="580" font-size="21" fill="#3F5248">• Opaque tub, floating board</text>
+    <text x="56" y="616" font-size="21" fill="#3F5248">• Air pump + air stone</text>
+    <text x="56" y="652" font-size="21" fill="#3F5248">• Check valve on the air line</text>
+    <text x="56" y="688" font-size="21" fill="#3F5248">• Plugs + hydroponic nutrient</text>
+    <text x="56" y="724" font-size="21" fill="#3F5248">• pH meter + EC meter</text>
+    <text x="56" y="774" font-size="21" font-weight="800" fill="#0F6B4F">Cover clear sides (algae)</text>
+
+    <rect x="20" y="830" width="600" height="250" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="830" width="14" height="250" rx="7" fill="#C9A227"/>
+    <text x="56" y="874" font-size="26" font-weight="800" fill="#0E1A14">Countertop kit</text>
+    <text x="56" y="920" font-size="21" fill="#3F5248">• Built-in light on a timer</text>
+    <text x="56" y="956" font-size="21" fill="#3F5248">• Reservoir with level window</text>
+    <text x="56" y="992" font-size="21" fill="#3F5248">• Adjustable light height</text>
+    <text x="56" y="1042" font-size="21" font-weight="800" fill="#0F6B4F">Lettuce: 150–200 µmol or more</text>
+
+    <rect x="20" y="1100" width="600" height="176" rx="18" fill="#E8F1EA" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="1142" font-size="24" font-weight="800" fill="#0E1A14">Optional for any system</text>
+    <text x="44" y="1182" font-size="21" fill="#3F5248">• Light meter (PAR)</text>
+    <text x="44" y="1216" font-size="21" fill="#3F5248">• Dissolved oxygen meter</text>
+    <text x="44" y="1250" font-size="21" fill="#3F5248">• Solution thermometer: 65–75 °F</text>
+  </g>
+</svg>
