@@ -184,6 +184,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'yellow-leaves-hydroponics': 'lettuce-channel-net-pot',
   // Seedlings above an open, glistening water surface: lit, exposed solution is where algae start; no photo of algae in a home reservoir in the registry yet.
   'algae-in-hydroponic-system': 'seedlings-floating-raft',
+  // Hands cupping dense butterhead heads: the enclosed heart where tipburn hides; no photo of real tipburn in the registry yet.
+  'hydroponic-tip-burn': 'butterhead-lettuce-hands',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

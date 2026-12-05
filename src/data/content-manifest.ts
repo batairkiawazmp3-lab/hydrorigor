@@ -521,6 +521,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['purdue-nemali-yellowing-2017', 'usda-ars-butterhead-nitrogen', 'psu-plant-nutrition', 'arizona-ceac-plant-nutrition-ch9', 'egro-iron-deficiency-leafy-greens-2016', 'umass-iron-deficiency-inefficient', 'msu-phix-substrate-ph', 'osu-ph-ec-guide', 'uky-hydroponic-lettuce', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'gillespie-basil-low-ph-2020', 'miller-adhikari-nemali-recycling-2020', 'mu-nutrient-solutions', 'clade-spearmint-nutrient-disorders-2025', 'ua-strawberry-tip-burn', 'csu-planttalk-root-disease-hydroponics', 'uconn-root-rot-greenhouse', 'uga-dissolved-oxygen-kale-arugula-2025', 'umd-high-soluble-salts-indoor', 'msu-calibrate-ph-ec'],
     toolLinks: ['/tools/ph-ec-targets/'],
   },
+  {
+    id: 89,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Tip Burn: Causes, Airflow & How to Stop It',
+    route: 'hydroponic-tip-burn',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic tip burn',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['ucipm-lettuce-tipburn', 'pnw-lettuce-tipburn', 'umass-hydroponic-lettuce-tipburn', 'osu-night-blue-airflow-tipburn-2025', 'moosavi-meng-biostimulant-vaf-2025', 'uga-downward-airflow-tipburn-2025', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'egro-lettuce-tipburn-2023', 'ua-strawberry-tip-burn', 'psu-plant-nutrition', 'uky-hydroponic-lettuce', 'osu-ph-ec-guide', 'csu-planttalk-root-disease-hydroponics', 'umd-high-soluble-salts-indoor'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
