@@ -172,7 +172,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 87 `/problems/algae-in-hydroponic-system/`~~ (published 2026-12-03, "Algae in Hydroponic Systems: Causes, Prevention & Removal"; afternoon run).
         ~~ID 88 `/problems/yellow-leaves-hydroponics/`~~ (published 2026-12-04, "Yellow Leaves in Hydroponics: Causes by Leaf & How to Fix"; afternoon run).
         ~~ID 89 `/problems/hydroponic-tip-burn/`~~ (published 2026-12-05, "Hydroponic Tip Burn: Causes, Airflow & How to Stop It"; afternoon run).
-        Next: ID 90 (nutrient deficiency chart), then IDs 91–98 in plan order.
+        Next: items 30 and 31 below first (owner request, 2026-12-06), then ID 90 (nutrient deficiency chart) and IDs 91–98 in plan order.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
@@ -196,6 +196,28 @@ answer for the ranked query, more internal links, no invented figures) is the ch
 29. [x] `/crops/hydroponic-strawberries/` — strengthening pass done 2026-12-04 ("Hydroponic Strawberries: Best Plants, pH, EC & Light Guide": first sentence names the plants to grow, new "Best strawberry plants for hydroponics" section with a variety trial table, plant-form table (dormant crowns, plugs, runners, seed), plant-picker diagram, KeyTargets card, spacing and first-fruit rows, FAQ, new source UMN "Strawberry varieties and purchasing plants", 15 internal links). Was: strengthening pass, after two more Stage 5 guides ship. Ranked for
         "strawberry plants for hydroponics" (6,600 / 26) at 55 and "hydros strawberry" (1,000 / 24) at 30
         (Ubersuggest, US, 2026-12-01). Answer "which strawberry plants to grow hydroponically" near the top.
+
+Added 2026-12-06 at the owner's request, from the NoSoilSolutions analysis in
+`docs/research/COMPETITORS_2026-11.md` (figures: Ubersuggest, US, 2026-12-06, volume / SEO difficulty).
+NoSoilSolutions ranks for these with thin, unsourced pages; take items 30 and 31 before returning to item 26.
+
+30. [ ] `/crops/hydroponic-lettuce/` — strengthening pass (last updated 2026-11-12, before the KeyTargets card
+        existed). Targets "lettuce hydroponics" (6,600 / 28), where NoSoilSolutions sits at 39 with a page that
+        gives no DLI and cites nothing. Add the KeyTargets card, answer "how to grow lettuce hydroponically" in
+        the first sentence with pH, EC, DLI, spacing and days to harvest, and add any missing internal links
+        (lettuce seeds, lettuce pH/EC, lettuce systems, tip burn, DWC). Keep the route and title intent.
+31. [ ] New guide: wick hydroponics, proposed route `/systems/wick-hydroponics/`. "wick hydroponics" (1,000 / 36)
+        and "wick system" (720 / 32); NoSoilSolutions ranks 7–11 with an unsourced explainer, and HydroRigor has
+        no wick page. Cover wick count and diameter, media, reservoir depth, which crops suit it, and why it
+        fails for heavy feeders, from extension sources. Not in the 100-article plan: add it as plan ID 101 in
+        `docs/research/PHASE2_CONTENT_PLAN.md` and raise the manifest test's upper bound to 101 in the same PR.
+32. [ ] Re-measure, at the monthly SEO review on 2027-01-01 (a month after their last passes), before any more
+        work on them: `/crops/hydroponic-strawberries/` ("hydroponic strawberries" 6,600 / 31; NoSoilSolutions
+        at 20–33) and `/systems/deep-water-culture-hydroponics/` ("deep water culture hydroponic system"
+        3,600 / 33; NoSoilSolutions at 7–18). If still past page 2, add the gaps NoSoilSolutions covers:
+        strawberry flowering by plant type (day-neutral, everbearing, June-bearing) and crown rot, and a
+        5-gallon DWC bucket build (NoSoilSolutions ranks 2 for "diy deep water culture bucket"). Also measure
+        `/equipment/hydroponic-growing-media/` for "growing media hydroponics" (3,600 / 22; NoSoilSolutions at 9).
 
 ### New articles
 Monthly SEO review, 2026-12-01: no topics added. The only fresh keyword figure for an unplanned or

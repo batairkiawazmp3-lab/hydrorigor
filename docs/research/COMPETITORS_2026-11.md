@@ -124,3 +124,34 @@ the text.
 - https://help.mygardyn.com/en/articles/1771713
 - https://linkclicky.com/affiliate-program/gardyn/
 - https://www.flexoffers.com/affiliate-programs/gardyn-affiliate-program/
+
+## NoSoilSolutions (added 2026-12-06)
+
+Owner asked for this analysis. Figures are Ubersuggest estimates (US, 2026-12-06); page facts are
+from reading the homepage, the systems guide and the arugula guide on 2026-12-06.
+
+- **Size:** about 3,700 monthly search visits (Nov 2026), 2,027 ranking keywords, domain authority 27,
+  1,080 referring domains, no .gov/.edu links. Traffic is falling: about 5,800 visits in Dec 2025.
+- **Concentration:** one page, `/6-different-types-hydroponic-systems/` (published 2014), brings about
+  1,500 of those visits (101 referring domains, 346 Pinterest shares). It ranks 2–4 for "types of
+  hydroponic systems" (390) and 4 for "what hydroponics" (5,400).
+- **Money:** Amazon affiliate links and storefront, a Gumroad ebook ("Dirtless Garden Toolkit"), 1:1
+  coaching and an email newsletter. "My Top Pick" boxes with ratings.
+- **Strengths:** site age and links; first-person experience (VIVOSUN review, photos with camera file
+  names); FAQ and a seven-system comparison table on the systems guide; friendly beginner tone; many
+  internal links.
+- **Weaknesses:** no university, extension or journal citations (outbound links go to Amazon, its own
+  pages, a Facebook group and Gumroad); author "Michael" with no credentials; few numbers (the systems
+  guide has no pH, EC, flow rates or spacing; the arugula guide is about 1,000 words with light as hours
+  only, no DLI); editing slips (a "7 basics" title on a "6 basics" URL).
+- **Where HydroRigor can pass it:** lettuce hydroponics (6,600 / 28, it ranks 39), hydroponic strawberries
+  (6,600 / 31, ranks 20–33), deep water culture hydroponic system (3,600 / 33, ranks 7–18), growing media
+  hydroponics (3,600 / 22, ranks 9), wick hydroponics (1,000 / 36, ranks 11; HydroRigor has no page), pH
+  meter terms (480 / 14, ranks 4–14; HydroRigor ranks 28). Queue items 30–32 in `CURRENT_MILESTONE.md`.
+- **Lesson:** its edge is experience and links, not evidence. Owner grow photos and credentials close
+  the experience gap; free tools, sourced charts and diagrams are the assets most likely to earn links.
+
+Sources: Ubersuggest domain overview, top pages and keywords for nosoilsolutions.com and hydrorigor.com
+(US, 2026-12-06); https://nosoilsolutions.com/ ;
+https://nosoilsolutions.com/6-different-types-hydroponic-systems/ ;
+https://nosoilsolutions.com/how-to-grow-hydroponic-arugula/
