@@ -28,6 +28,7 @@ const approvedRoutes = [
   '/affiliate-disclosure/',
   '/privacy/',
   '/contact/',
+  '/about/najeeb/',
   '/search/',
 ];
 
