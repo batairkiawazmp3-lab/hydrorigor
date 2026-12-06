@@ -186,6 +186,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'algae-in-hydroponic-system': 'seedlings-floating-raft',
   // Hands cupping dense butterhead heads: the enclosed heart where tipburn hides; no photo of real tipburn in the registry yet.
   'hydroponic-tip-burn': 'butterhead-lettuce-hands',
+  // Seedlings held up with their growing plugs and roots exposed: in a wick system the roots live in moist media like these plugs; no photo of a wick container in the registry yet.
+  'wick-hydroponics': 'seedlings-roots-hand',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

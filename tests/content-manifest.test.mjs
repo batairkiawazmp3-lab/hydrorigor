@@ -14,9 +14,9 @@ test('the combined manifest keeps the 25 launch guides first and unchanged', () 
   assert.deepEqual(contentItems.slice(0, 25).map(getContentPath), m06ContentItems.map(getM06Path));
 });
 
-test('Phase 2+ entries use plan IDs 26–100 and unique routes, paths and titles', () => {
+test('Phase 2+ entries use plan IDs 26–101 and unique routes, paths and titles', () => {
   for (const item of phase2ContentItems) {
-    assert.ok(Number.isInteger(item.id) && item.id >= 26 && item.id <= 100, `${item.route}: plan ID ${item.id}`);
+    assert.ok(Number.isInteger(item.id) && item.id >= 26 && item.id <= 101, `${item.route}: plan ID ${item.id}`);
     assert.match(item.route, /^[a-z0-9]+(?:-[a-z0-9]+)*$/u, `${item.route}: route must be kebab-case`);
     assert.ok(item.title.length <= 60, `${item.route}: title over 60 characters`);
     assert.ok(item.sourceIds.length > 0, `${item.route}: needs registered sources`);
@@ -52,10 +52,10 @@ test('Phase 2+ guides cite registered sources and never sit in a hidden section'
   }
 });
 
-test('the Phase 2+ plan lists plan IDs 26–100 with unique routes per collection', async () => {
+test('the Phase 2+ plan lists plan IDs 26–101 with unique routes per collection', async () => {
   const plan = await read('docs/research/PHASE2_CONTENT_PLAN.md');
   const rows = [...plan.matchAll(/^\| (\d+) \| [^|]+ \| ([a-z]+) \| ([a-z]+) \|.*?`([a-z0-9-]+)`/gmu)];
-  assert.deepEqual(rows.map((row) => Number(row[1])), Array.from({ length: 75 }, (_, index) => index + 26));
+  assert.deepEqual(rows.map((row) => Number(row[1])), Array.from({ length: 76 }, (_, index) => index + 26));
   const keys = rows.map((row) => `${row[3]}/${row[4]}`);
   assert.equal(new Set(keys).size, keys.length, 'proposed routes must not repeat within a collection');
   const existing = new Set(m06ContentItems.map(({ collection, route }) => `${collection}/${route}`));

@@ -172,7 +172,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 87 `/problems/algae-in-hydroponic-system/`~~ (published 2026-12-03, "Algae in Hydroponic Systems: Causes, Prevention & Removal"; afternoon run).
         ~~ID 88 `/problems/yellow-leaves-hydroponics/`~~ (published 2026-12-04, "Yellow Leaves in Hydroponics: Causes by Leaf & How to Fix"; afternoon run).
         ~~ID 89 `/problems/hydroponic-tip-burn/`~~ (published 2026-12-05, "Hydroponic Tip Burn: Causes, Airflow & How to Stop It"; afternoon run).
-        Next: item 31 below first (owner request, 2026-12-06; item 30 shipped 2026-12-06), then ID 90 (nutrient deficiency chart) and IDs 91–98 in plan order.
+        Next: ID 90 (nutrient deficiency chart), then IDs 91–98 in plan order (items 30 and 31 shipped 2026-12-06).
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
@@ -206,7 +206,7 @@ NoSoilSolutions ranks for these with thin, unsourced pages; take items 30 and 31
         gives no DLI and cites nothing. Add the KeyTargets card, answer "how to grow lettuce hydroponically" in
         the first sentence with pH, EC, DLI, spacing and days to harvest, and add any missing internal links
         (lettuce seeds, lettuce pH/EC, lettuce systems, tip burn, DWC). Keep the route and title intent.
-31. [ ] New guide: wick hydroponics, proposed route `/systems/wick-hydroponics/`. "wick hydroponics" (1,000 / 36)
+31. [x] New guide: wick hydroponics, published 2026-12-06 at `/systems/wick-hydroponics/` ("Wick Hydroponics: Wick Size, Media, Crops & Setup"; plan ID 101, manifest and content-validator bounds raised to 101; afternoon run). Was: proposed route `/systems/wick-hydroponics/`. "wick hydroponics" (1,000 / 36)
         and "wick system" (720 / 32); NoSoilSolutions ranks 7–11 with an unsourced explainer, and HydroRigor has
         no wick page. Cover wick count and diameter, media, reservoir depth, which crops suit it, and why it
         fails for heavy feeders, from extension sources. Not in the 100-article plan: add it as plan ID 101 in

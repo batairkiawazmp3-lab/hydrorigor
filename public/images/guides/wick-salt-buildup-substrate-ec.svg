@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-labelledby="t d">
+  <title id="t">Salt build-up in wick-fed media: substrate EC by medium</title>
+  <desc id="d">Range chart of electrical conductivity measured in the substrate of wick-fed lettuce troughs (Ferrarezi and Testezlaf, 2016). Pine bark ranged from 0.95 to 7.57 dS/m. Coconut coir ranged from 0.68 to 3.67 dS/m. For comparison, the University of Kentucky's lettuce solution target is about 1.5. Salt concentrates in the media because water leaves through the leaves and the surface while the salts stay behind.</desc>
+  <rect width="640" height="760" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Salt builds up in the media</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">EC measured in wick-fed lettuce media (dS/m)</text>
+    <rect x="20" y="112" width="600" height="470" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <path d="M60 470 L580 470" stroke="#0E1A14" stroke-width="2"/>
+    <text x="54" y="506" font-size="20" fill="#3F5248">0</text>
+    <text x="178" y="506" font-size="20" fill="#3F5248">2</text>
+    <text x="306" y="506" font-size="20" fill="#3F5248">4</text>
+    <text x="434" y="506" font-size="20" fill="#3F5248">6</text>
+    <text x="562" y="506" font-size="20" fill="#3F5248">8</text>
+    <path d="M60 470 L60 478 M188 470 L188 478 M316 470 L316 478 M444 470 L444 478 M572 470 L572 478" stroke="#0E1A14" stroke-width="2"/>
+    <rect x="152" y="140" width="6" height="330" fill="#0F6B4F"/>
+    <text x="164" y="160" font-size="20" font-weight="700" fill="#0F6B4F">Lettuce solution ≈1.5</text>
+        <rect x="121" y="226" width="424" height="40" rx="8" fill="#C2410C"/>
+    <text x="170" y="253" font-size="21" font-weight="700" fill="#FFFFFF">Pine bark</text>
+    <text x="70" y="253" font-size="20" fill="#0E1A14">0.95</text>
+    <text x="552" y="253" font-size="20" fill="#0E1A14">7.57</text>
+        <rect x="104" y="336" width="191" height="40" rx="8" fill="#E9C46A"/>
+    <text x="166" y="363" font-size="20" font-weight="700" fill="#0E1A14">Coconut coir</text>
+    <text x="54" y="363" font-size="20" fill="#0E1A14">0.68</text>
+    <text x="302" y="363" font-size="20" fill="#0E1A14">3.67</text>
+    <text x="60" y="550" font-size="20" fill="#3F5248">Pine bark ran about twice coir’s EC.</text>
+    <rect x="20" y="604" width="600" height="132" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="646" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#0F6B4F">Why it happens</text>
+    <text x="44" y="682" font-size="21" fill="#0E1A14">Water leaves through leaves and</text>
+    <text x="44" y="712" font-size="21" fill="#0E1A14">the surface; the salts stay behind.</text>
+  </g>
+</svg>
