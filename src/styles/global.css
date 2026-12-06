@@ -205,6 +205,13 @@ body {
   border-radius: var(--hr-radius-card);
 }
 
+.hr-prose .hr-author-photo {
+  width: 9rem;
+  height: 9rem;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
 /* Diagrams (see src/lib/rehype-guide-media.ts): a card that links to the full-size SVG. */
 .hr-prose .hr-figure {
   margin-top: 2rem;

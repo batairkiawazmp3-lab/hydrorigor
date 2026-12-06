@@ -44,6 +44,7 @@ export interface AuthorJsonLd {
   hasCredential?: { '@type': 'EducationalOccupationalCredential'; credentialCategory: 'degree'; name: string };
   worksFor?: { '@type': 'Organization'; name: string; url: string };
   sameAs?: string[];
+  image?: string;
 }
 
 export interface PublisherJsonLd {
@@ -107,6 +108,7 @@ function authorJsonLd(name: string): AuthorJsonLd {
     worksFor: { '@type': 'Organization', name: SITE_NAME, url: absoluteUrl('/') },
   };
   if (profile.sameAs && profile.sameAs.length > 0) person.sameAs = [...profile.sameAs];
+  if (profile.photo) person.image = absoluteUrl(profile.photo.src);
   return person;
 }
 
