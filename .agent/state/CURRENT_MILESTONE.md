@@ -172,7 +172,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 87 `/problems/algae-in-hydroponic-system/`~~ (published 2026-12-03, "Algae in Hydroponic Systems: Causes, Prevention & Removal"; afternoon run).
         ~~ID 88 `/problems/yellow-leaves-hydroponics/`~~ (published 2026-12-04, "Yellow Leaves in Hydroponics: Causes by Leaf & How to Fix"; afternoon run).
         ~~ID 89 `/problems/hydroponic-tip-burn/`~~ (published 2026-12-05, "Hydroponic Tip Burn: Causes, Airflow & How to Stop It"; afternoon run).
-        Next: items 30 and 31 below first (owner request, 2026-12-06), then ID 90 (nutrient deficiency chart) and IDs 91–98 in plan order.
+        Next: item 31 below first (owner request, 2026-12-06; item 30 shipped 2026-12-06), then ID 90 (nutrient deficiency chart) and IDs 91–98 in plan order.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
@@ -201,7 +201,7 @@ Added 2026-12-06 at the owner's request, from the NoSoilSolutions analysis in
 `docs/research/COMPETITORS_2026-11.md` (figures: Ubersuggest, US, 2026-12-06, volume / SEO difficulty).
 NoSoilSolutions ranks for these with thin, unsourced pages; take items 30 and 31 before returning to item 26.
 
-30. [ ] `/crops/hydroponic-lettuce/` — strengthening pass (last updated 2026-11-12, before the KeyTargets card
+30. [x] `/crops/hydroponic-lettuce/` — strengthening pass done 2026-12-06 (first sentence answers how to grow lettuce hydroponically with pH, EC, DLI, spacing and days to harvest; KeyTargets card; spacing and days-to-harvest source table (Kentucky, Cornell, Alabama, Virginia Tech) with a seed-to-harvest diagram; DLI conflict (Kentucky 12–17, Cornell 17, Purdue 15–20); Cornell handbook re-read; links added to Kratky, root rot, yellow leaves, EC too low and algae). Was: strengthening pass (last updated 2026-11-12, before the KeyTargets card
         existed). Targets "lettuce hydroponics" (6,600 / 28), where NoSoilSolutions sits at 39 with a page that
         gives no DLI and cites nothing. Add the KeyTargets card, answer "how to grow lettuce hydroponically" in
         the first sentence with pH, EC, DLI, spacing and days to harvest, and add any missing internal links

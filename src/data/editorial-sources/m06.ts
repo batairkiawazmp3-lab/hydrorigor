@@ -473,9 +473,9 @@ export const m06EditorialSources = [
     title: 'Cornell Controlled Environment Agriculture Hydroponic Lettuce Handbook',
     publisher: 'Cornell University CEA Program (M. Brechner, A.J. Both)',
     url: 'https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/8/8824/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf',
-    accessedDate: '2026-11-05',
+    accessedDate: '2026-12-06',
     sourceType: 'university-extension',
-    locator: 'Section 1.1 (humidity covers needed for bare, not pelleted, seed; one seed per 1-inch rockwool plug); Chapter 4 Day 0-3 (20 °C germination, 50 then 250 µmol/m²/s, germination percentage check on Day 3, transplant Day 21, harvest Day 35); pond (deep-flow raft) production system',
+    locator: 'Section 1.1 (humidity covers needed for bare, not pelleted, seed; one seed per 1-inch rockwool plug); Chapter 4 Day 0-3 (20 °C germination, 50 then 250 µmol/m²/s, germination percentage check on Day 3, transplant Day 21, harvest Day 35); pond (deep-flow raft) production system. Re-read 2026-12-06 (first part of the text verbatim; no printed page numbers, TOC pages given): Sec. 1.2 Lighting Configuration (p. 14) "For the lettuce production the recommended level is 17 mol/m2/d"; Sec. 1.2 Paddle Fan (p. 14): without air movement, "at 12 mol/m2/d instead of 17 mol/m2/d"; Sec. 1.2 Pond Size (p. 12): density "from 97 plants m-2 to 38 plants/sq m"; Ch. 4 (pp. 20-21): "Day 0 - Sowing", "On Day 11, the seedlings are transported to the greenhouse and transplanted into the pond", re-spacing ("Day 21 – Transplant") on Day 21, "Day 35 – Harvest"; Ch. 4 intro: daily production of 5 ounce (150 grams) heads; Sec. 3.3 Set-points (p. 19): pH 5.6-6, EC 1150-1250 µS/cm above source water, air 24 °C day / 19 °C night, DO 7 mg/L (Ch. 3 gives 8, range 7-10)',
   },
   {
     id: 'egro-lettuce-tipburn-2023',
