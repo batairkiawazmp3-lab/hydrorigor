@@ -1,10 +1,10 @@
 ---
 title: "Hydroponic Lettuce: pH, EC, Light & Best Varieties"
-description: "Hydroponic lettuce at home: pH 5.5–6.0, EC about 1.5, 12–17 mol/m²/day of light, the best varieties, Kratky vs DWC vs NFT and tipburn fixes."
+description: "Grow hydroponic lettuce at pH 5.5–6.0, EC about 1.5, DLI 12–17 and 3–4 plants per sq ft; harvest 21–35 days after transplant. Varieties, systems, fixes."
 route: "hydroponic-lettuce"
 publishDate: 2026-09-12
-updatedDate: 2026-11-12
-author: "Najeeb"
+updatedDate: 2026-12-06
+author: "HydroRigor Editorial"
 category: "crops"
 tags: ["lettuce", "home-growing", "crop-guide"]
 sources:
@@ -33,14 +33,47 @@ sources:
     url: "https://extension.missouri.edu/publications/g6986"
     publisher: "University of Missouri Extension"
     accessedDate: 2026-09-12
+  - id: "cornell-cea-lettuce-handbook"
+    title: "Cornell Controlled Environment Agriculture Hydroponic Lettuce Handbook"
+    url: "https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/8/8824/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf"
+    publisher: "Cornell University CEA Program"
+    accessedDate: 2026-12-06
+  - id: "aces-greenhouse-lettuce-anr2903"
+    title: "Greenhouse Lettuce Production (ANR-2903)"
+    url: "https://www.aces.edu/wp-content/uploads/2022/08/ANR-2903_GreenhouseLettuceProduction_072822L-G.pdf"
+    publisher: "Alabama Cooperative Extension System"
+    accessedDate: 2026-11-19
+  - id: "vt-dwc-systems-spes464"
+    title: "Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464NP)"
+    url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html"
+    publisher: "Virginia Cooperative Extension"
+    accessedDate: 2026-12-02
+  - id: "purdue-supplemental-light-lettuce"
+    title: "Determining the Economic Value of Providing Supplemental Light to Lettuce During Winter Production (HO-283-W)"
+    url: "https://ag.purdue.edu/department/hla/extension/extension-publications-library/_docs/ho-283-w.pdf"
+    publisher: "Purdue University Extension"
+    accessedDate: 2026-11-08
 affiliateDisclosure: false
 commercialDestinationIds: []
 draft: false
 ---
 
-Lettuce is the best first crop for indoor hydroponics. It grows fast, stays small, needs far less light than fruiting plants, and can go from seed to salad in about five to eight weeks. Most failures come from three things: a solution that is too strong or drifts off pH, too little light, and a room that runs too warm.
+import KeyTargets from '../../components/content/KeyTargets.astro';
 
-This guide gives you the targets first, then shows how to choose a variety and system, start seeds, feed, light and harvest. Every number comes from university extension or research work, named next to the figure.
+To grow lettuce hydroponically, hold the nutrient solution at **pH 5.5–6.0** and **EC about 1.5 mS/cm**, give **12–17 mol/m²/day of light** (about 250 µmol/m²/s for 14–16 hours), space plants **3–4 per square foot**, and harvest **21–35 days after transplanting**, about five to eight weeks from seed (University of Kentucky). Start with a butterhead or looseleaf variety in a Kratky jar or a small deep water culture tub, and keep the room at or below 75 °F (24 °C) by day.
+
+<KeyTargets
+  title="Hydroponic lettuce: the targets"
+  source="University of Kentucky CCD-CP-63"
+  items={[
+    { label: 'Solution pH', value: '5.5–6.0' },
+    { label: 'EC', value: '~1.5', note: 'mS/cm; 1.0 for seedlings' },
+    { label: 'Daily light (DLI)', value: '12–17', note: 'mol/m²/day' },
+    { label: 'Harvest', value: '21–35 days', note: 'after transplant' },
+  ]}
+/>
+
+Lettuce is the best first crop for indoor hydroponics: it grows fast, stays small and needs far less light than fruiting plants. Most failures come from three things: a solution that is too strong or drifts off pH, too little light, and a room that runs too warm. Every number below comes from university extension or research work, named next to the figure.
 
 ![Quick reference card for hydroponic lettuce: pH 5.5–6.0, EC about 1.5, daily light 12–17 mol per square meter, days up to 24 °C (75 °F) and nights up to 18 °C (65 °F), harvest 3–5 weeks after transplanting.](/images/guides/lettuce-quick-reference.svg)
 
@@ -56,10 +89,11 @@ This guide gives you the targets first, then shows how to choose a variety and s
 | Daily light integral (DLI) | 12–17 mol/m²/day is optimal; growth slows below about 6.5–9.7 | University of Kentucky |
 | Light intensity | About 50 µmol/m²/s to germinate, rising to 200–300 µmol/m²/s | University of Kentucky |
 | Dissolved oxygen (DWC) | 6–8 ppm | University of Kentucky |
+| Spacing (DWC raft) | 3–4 plants per sq ft | University of Kentucky |
 | Transplant | 14–21 days after seeding, at 3–4 true leaves | University of Kentucky |
 | Harvest | 21–35 days after transplanting | University of Kentucky |
 
-Two points cause most problems. First, **lettuce wants a moderate, steady solution**: Kentucky's example recipe sits near 1.5 mS/cm, and source water above pH 7 usually needs to be brought down. Second, **heat is the enemy**: warm rooms bring bolting and tipburn, so keep days at or below 75 °F where you can.
+Two points cause most problems: a solution that drifts (source water above pH 7 usually needs bringing down) and heat, which brings bolting and tipburn.
 
 You can compare lettuce with other crops in the [pH and EC target table](/tools/ph-ec-targets/).
 
@@ -87,7 +121,7 @@ Lettuce grows in almost every system. The real question is how much attention an
 | NFT channels | A thin film of solution flows along sloped channels | About 2 plants per sq ft | Efficient water use; needs reliable pumps |
 | Drip or ebb-and-flow | Solution is delivered to media on a timer | 1–2 plants per sq ft | Mixed crops in one system |
 
-**Recommendation:** start with Kratky to learn the crop, then move to a small deep water culture tub. The [deep water culture guide](/systems/deep-water-culture-hydroponics/) covers the build, and [hydroponic lettuce systems compared](/crops/hydroponic-lettuce-systems/) goes deeper on DWC, NFT and Kratky. To make your own, follow the [DIY hydroponic system build](/systems/diy-hydroponic-system-for-beginners/); to match a system to other crops too, see [the best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/).
+**Recommendation:** start with [Kratky](/systems/kratky-hydroponics/) to learn the crop, then move to a small deep water culture tub. The [deep water culture guide](/systems/deep-water-culture-hydroponics/) covers the build, and [hydroponic lettuce systems compared](/crops/hydroponic-lettuce-systems/) goes deeper on DWC, NFT and Kratky. To make your own, follow the [DIY hydroponic system build](/systems/diy-hydroponic-system-for-beginners/); to match a system to other crops too, see [the best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/).
 
 ### How the Kratky method works
 
@@ -103,6 +137,25 @@ The one rule: **never top the container back up over the air-exposed roots**. Kr
 4. Feed seedlings a weak solution of about EC 1.0.
 5. Transplant 14–21 days after seeding, when plants have 3–4 true leaves and roots show through the plug.
 
+For seed choice and germination problems, see [hydroponic lettuce seeds](/crops/hydroponic-lettuce-seeds/).
+
+## Spacing and days to harvest: where the sources differ
+
+The sources agree more than their units suggest. Converted to the same unit, the main recommendations land close together; the differences are mostly about whether plants are moved once on the way.
+
+| Source | Spacing | Timeline |
+| --- | --- | --- |
+| University of Kentucky | DWC 3–4 plants per sq ft; NFT about 2 | Transplant at 14–21 days; harvest 21–35 days later |
+| Cornell CEA handbook | 97 plants per m² from day 11, respaced to 38 per m² on day 21 (about 9 and 3.5 per sq ft, our conversion) | Pond on day 11; harvest on day 35 after sowing, heads about 150 g (5 oz) |
+| Alabama Extension ANR-2903 | 8 in centers, 2.25 plants per sq ft | Seedlings ready at about 2 weeks; about 30 days from transplant |
+| Virginia Tech SPES-464 | Raft plant spaces usually 8 in apart | Not given |
+
+![Timeline for hydroponic lettuce: sow on day 0 at about 20 °C (68 °F) with EC 1.0; transplant at 14 to 21 days with 3 to 4 true leaves; grow at EC about 1.5, DLI 12 to 17 and 3 to 4 plants per square foot; harvest 21 to 35 days after transplant. Cornell's pond schedule: day 11 at 97 plants per square meter, respaced on day 21 to 38, harvested on day 35.](/images/guides/hydroponic-lettuce-seed-to-harvest.svg)
+
+*Seed to harvest in four stages. Black text is the University of Kentucky timeline; green text is Cornell's commercial pond schedule, which reaches harvest in 35 days by moving plants twice.*
+
+**Recommendation:** at home, set plants at 8 in (20 cm) centers from transplant to harvest, which matches Alabama and Virginia Tech and sits inside Kentucky's range. Respacing as Cornell does only pays when you run trays back to back. Expect your first harvest about a month after transplanting; slower growth usually points to light (below).
+
 ## Feed and water: steady EC and pH
 
 - **Strength:** run growing plants at about **EC 1.5 mS/cm** (University of Kentucky). UF/IFAS gives a working range of 1.2–1.8 mS/cm. Follow your nutrient manufacturer's directions for the base dose and use the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) to scale it to your reservoir.
@@ -114,7 +167,7 @@ For the basics of mixing a complete solution, see [how to mix hydroponic nutrien
 
 ## Light: enough, but not too much
 
-The University of Kentucky gives an **optimal daily light integral of 12–17 mol/m²/day**, with growth slowing below about 6.5–9.7. Use this table to set your lights (DLI = intensity × hours × 0.0036):
+The University of Kentucky gives an **optimal daily light integral of 12–17 mol/m²/day**, with growth slowing below about 6.5–9.7. Cornell's handbook recommends 17, and its fan section notes the crop would be held at 12 instead of 17 without that air movement, because more light raises tipburn risk. Purdue Extension puts leafy greens higher, at 15–20, and its trial of 15 varieties averaged about three times the fresh weight at DLI 19.8 as at 10.8. Our reading: aim for 14–17 and add light only if your plants stay healthy. Use this table to set your lights (DLI = intensity × hours × 0.0036):
 
 | Intensity at plant tops (µmol/m²/s) | 12 h | 14 h | 16 h |
 | --- | --- | --- | --- |
@@ -130,27 +183,13 @@ The University of Kentucky recommends days no warmer than **75 °F (24 °C)** an
 
 ## What to buy for a lettuce setup
 
-You don't need a kit. These are the parts, by what to look for, with the figure each one has to meet.
-
-| Item | Look for | Why |
-| --- | --- | --- |
-| Container | Kratky: about 4 L (1 gal) per plant. DWC: a tub that holds at least 12 in of solution | Kratky's trials; DWC table above |
-| Plugs and net cups | Rockwool cubes or similar plugs, and net cups that fit your lid | Seeds start in plugs and move at 14–21 days |
-| Complete hydroponic nutrient | Labeled for hydroponics, with calcium, magnesium and micronutrients | Reach EC 1.5 mS/cm (University of Kentucky) |
-| EC meter | Reads in mS/cm | Hold 1.2–1.8 mS/cm (UF/IFAS) |
-| pH meter and pH down | A meter you can calibrate, plus acid to lower pH | Hold pH 5.5–6.0; tap water is often above 7.0 |
-| Air pump and air stones (DWC only) | Sized for your tub; runs all the time | Dissolved oxygen 6–8 ppm (UF/IFAS) |
-| Grow light | Reaches about 250 µmol/m²/s at the leaves | 14–16 h gives a DLI of 12–17 (University of Kentucky) |
-| Thermometer | For the solution | Keep it at 65–80 °F (UF/IFAS) |
-
-If you'd rather buy a complete system, use the [9 checks before you buy a hydroponic system](/best/hydroponic-systems-for-sale/) to judge it against these numbers.
+You don't need a kit: a container (about 4 L or 1 gal per plant for Kratky, or a tub that holds at least 12 in of solution for DWC), plugs and net cups, a complete hydroponic nutrient with calcium and magnesium, an EC meter, a pH meter with pH down, a grow light that reaches about 250 µmol/m²/s, and, for DWC only, an air pump with stones. The [beginner systems guide](/best/hydroponic-systems-for-beginners/) lists what is essential and what is optional; if you'd rather buy a complete system, use the [9 checks before you buy](/best/hydroponic-systems-for-sale/) to judge it against these numbers.
 
 ## Harvest
 
 - Expect to harvest **21–35 days after transplanting**. The University of Kentucky suggests harvesting earlier in summer to reduce tipburn and later in winter when growth is slower.
 - Its trials report heads of about 100–210 g (3.5–7.5 oz).
 - Harvest whole heads at the base, or pick the outer leaves of looseleaf types and let the center keep growing.
-- Rinse and chill lettuce straight after harvest for the best shelf life.
 
 ## Troubleshooting common problems
 
@@ -159,15 +198,20 @@ If you'd rather buy a complete system, use the [9 checks before you buy a hydrop
 | Brown, dry edges on young inner leaves | Tipburn: calcium can't reach fast-growing tissue, often from high light, heat or fast growth | Lower light or temperature, add airflow, harvest a little earlier, choose tipburn-resistant varieties |
 | Tall central stalk, bitter taste | Bolting from prolonged heat or big temperature swings | Use heat-tolerant varieties, cool and ventilate the room |
 | Slow, pale, stretched plants | Too little light | Raise intensity or hours towards 12–17 mol/m²/day |
-| Wilting or brown roots in DWC | Low dissolved oxygen, often from warm solution | Check the air pump and stones; cool the solution below 80 °F |
+| Wilting or brown roots in DWC | Low dissolved oxygen, often from warm solution | Check the air pump and stones; cool the solution below 80 °F; see [hydroponic root rot](/problems/hydroponic-root-rot/) |
 | Leaf burn in Kratky containers | Salts concentrating from hard water | Start with clean or rain water; don't add fertilizer mid-crop |
-| Yellowing lower leaves | Solution too weak or pH off | Check EC (about 1.5) and pH (5.5–6.0) |
+| Yellowing lower leaves | Solution too weak or pH off | Check EC (about 1.5) and pH (5.5–6.0); see [yellow leaves](/problems/yellow-leaves-hydroponics/) and [EC too low](/problems/hydroponic-ec-too-low/) |
+| Green film on tank walls or roots | Light reaching the solution | Cover the tank and holes; see [algae in hydroponic systems](/problems/algae-in-hydroponic-system/) |
 
 ## Frequently asked questions
 
 ### How long does hydroponic lettuce take to grow?
 
-About 2–3 weeks from seed to transplant plus 3–5 weeks to harvest, so roughly 5–8 weeks in total. Kratky's bottle method took about 6–7 weeks from seeding.
+About 2–3 weeks from seed to transplant plus 3–5 weeks to harvest, so roughly 5–8 weeks in total (University of Kentucky). Cornell's commercial schedule harvests on day 35 after sowing, and Kratky's bottle method took about 6–7 weeks.
+
+### How far apart should hydroponic lettuce be?
+
+About 3–4 plants per square foot in a raft (University of Kentucky), or 8 in (20 cm) centers (Alabama Extension; Virginia Tech).
 
 ### What pH does hydroponic lettuce need?
 
@@ -183,11 +227,9 @@ Butterhead and looseleaf types. Romaine is harder in controlled environments, an
 
 ## Weekly checklist
 
-- Check pH and EC two or three times a week, and daily in small reservoirs.
-- Look for tipburn on the youngest leaves and stretched growth.
-- Confirm air pumps and stones are working in DWC.
+- Check pH and EC two or three times a week (Virginia Tech), daily in small reservoirs.
+- Look for tipburn on the youngest leaves; confirm air pumps run in DWC.
 - Top up recirculating systems; leave Kratky containers alone.
-- Note air temperature highs and lows.
 - Sow a new tray every 1–2 weeks for a continuous supply.
 
 ## Next steps

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1010" width="640" height="1010" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponic lettuce from seed to harvest</title>
+  <desc id="d">A four-stage timeline. Sow on day 0 into plugs at about 20 °C (68 °F); seeds germinate in about 3 days; seedlings get EC 1.0 and about 50 µmol of light. Transplant 14 to 21 days after seeding at 3 to 4 true leaves (University of Kentucky); Cornell moves seedlings into the pond on day 11 at 97 plants per square meter. Grow at EC about 1.5 and 200 to 300 µmol for a daily light integral of 12 to 17, at 3 to 4 plants per square foot (Kentucky); Cornell respaces on day 21 to 38 plants per square meter. Harvest 21 to 35 days after transplanting (Kentucky); Cornell harvests on day 35 after sowing, heads of about 150 g (5 oz).</desc>
+  <rect width="640" height="1010" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Lettuce: seed to harvest</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Kentucky timeline, with Cornell's</text>
+    <text x="20" y="114" font-size="20" fill="#3F5248">pond schedule in green</text>
+    <line x1="52" y1="160" x2="52" y2="960" stroke="#5FA672" stroke-width="6"/>
+
+    <circle cx="52" cy="178" r="22" fill="#0E3B2E"/>
+    <text x="52" y="186" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <rect x="92" y="146" width="528" height="186" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="112" y="184" font-size="24" font-weight="800" fill="#0E1A14">Sow: day 0</text>
+    <text x="112" y="218" font-size="20" fill="#3F5248">Plugs at about 20 °C (68 °F)</text>
+    <text x="112" y="248" font-size="20" fill="#3F5248">Germination in about 3 days</text>
+    <text x="112" y="278" font-size="20" fill="#3F5248">EC 1.0, light about 50 µmol</text>
+    <text x="112" y="310" font-size="20" font-weight="700" fill="#2F7D4A">Cornell: day 0 sowing</text>
+
+    <circle cx="52" cy="380" r="22" fill="#0E3B2E"/>
+    <text x="52" y="388" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <rect x="92" y="348" width="528" height="186" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="112" y="386" font-size="24" font-weight="800" fill="#0E1A14">Transplant: day 14–21</text>
+    <text x="112" y="420" font-size="20" fill="#3F5248">At 3–4 true leaves, roots</text>
+    <text x="112" y="450" font-size="20" fill="#3F5248">showing through the plug</text>
+    <text x="112" y="482" font-size="20" font-weight="700" fill="#2F7D4A">Cornell: pond on day 11,</text>
+    <text x="112" y="510" font-size="20" font-weight="700" fill="#2F7D4A">97 plants per m²</text>
+
+    <circle cx="52" cy="582" r="22" fill="#0E3B2E"/>
+    <text x="52" y="590" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <rect x="92" y="550" width="528" height="206" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="112" y="588" font-size="24" font-weight="800" fill="#0E1A14">Grow</text>
+    <text x="112" y="622" font-size="20" fill="#3F5248">EC about 1.5, pH 5.5–6.0</text>
+    <text x="112" y="652" font-size="20" fill="#3F5248">200–300 µmol, DLI 12–17</text>
+    <text x="112" y="682" font-size="20" fill="#3F5248">3–4 plants per sq ft</text>
+    <text x="112" y="714" font-size="20" font-weight="700" fill="#2F7D4A">Cornell: respace on day 21</text>
+    <text x="112" y="742" font-size="20" font-weight="700" fill="#2F7D4A">to 38 plants per m²</text>
+
+    <circle cx="52" cy="804" r="22" fill="#0E3B2E"/>
+    <text x="52" y="812" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <rect x="92" y="772" width="528" height="188" rx="16" fill="#E7F3EA" stroke="#5FA672" stroke-width="2"/>
+    <text x="112" y="810" font-size="24" font-weight="800" fill="#0E1A14">Harvest</text>
+    <text x="112" y="844" font-size="20" fill="#3F5248">21–35 days after transplant</text>
+    <text x="112" y="874" font-size="20" fill="#3F5248">About 5–8 weeks from seed</text>
+    <text x="112" y="906" font-size="20" font-weight="700" fill="#2F7D4A">Cornell: day 35 after sowing,</text>
+    <text x="112" y="934" font-size="20" font-weight="700" fill="#2F7D4A">heads about 150 g (5 oz)</text>
+    <text x="20" y="994" font-size="20" fill="#3F5248">Sources: Univ. of Kentucky; Cornell CEA</text>
+  </g>
+</svg>
