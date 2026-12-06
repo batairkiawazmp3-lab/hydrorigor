@@ -10,7 +10,11 @@ const isEditorial = !author && Astro.props.name === 'HydroRigor Editorial';
 ---
 {author && (
   <aside class="mt-14 flex flex-col gap-5 rounded-[1.5rem] bg-water-mist p-6 sm:flex-row sm:p-7" aria-labelledby="author-bio-heading">
-    <span aria-hidden="true" class="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-hydro-teal font-heading text-2xl font-extrabold text-white">{author.name.charAt(0)}</span>
+    {author.photo ? (
+      <img class="h-20 w-20 shrink-0 rounded-full object-cover" src={author.photo.thumb} alt={author.photo.alt} width="192" height="192" loading="lazy" decoding="async" />
+    ) : (
+      <span aria-hidden="true" class="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-hydro-teal font-heading text-2xl font-extrabold text-white">{author.name.charAt(0)}</span>
+    )}
     <div>
       <p class="font-mono text-xs font-bold tracking-[0.12em] text-hydro-emerald-dark uppercase">About the author</p>
       <h2 id="author-bio-heading" class="mt-1 font-heading text-xl font-bold text-hydro-deep">{author.name} <span class="font-body text-base font-normal text-slate">· {author.role}</span></h2>

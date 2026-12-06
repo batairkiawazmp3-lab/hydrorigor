@@ -22,6 +22,7 @@ const founder = findAuthor('Najeeb');
   <p>The site begins with decisions: choosing a system or crop, understanding nutrients and water, planning equipment, or troubleshooting a problem. Future data, calculators, reviews, and buyer guides must connect back to a source, method, or explicitly identified editorial interpretation.</p>
 
   <h2 id="najeeb">Who runs HydroRigor</h2>
+  {founder?.photo && <img class="hr-author-photo" src={founder.photo.src} alt={founder.photo.alt} width="600" height="600" loading="lazy" decoding="async" />}
   <p>HydroRigor is founded and edited by Najeeb, a conservation scientist ({founder?.credential}) with hands-on field survey experience. His training is in collecting, checking and interpreting field data, not in selling equipment. That is the standard HydroRigor applies to home hydroponics: every target, range and recommendation should trace back to a named university, extension or manufacturer source that you can open yourself.</p>
   <p>Guides credited to Najeeb are written or edited and then checked by him against the sources listed at the end of each page. Guides credited to HydroRigor Editorial are prepared from the sources listed on each page, with AI assistance as the editorial policy describes, and have not yet been reviewed by Najeeb; his name replaces the Editorial credit once he has checked a guide.</p>
 
