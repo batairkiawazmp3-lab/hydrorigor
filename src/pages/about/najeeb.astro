@@ -1,0 +1,142 @@
+---
+/**
+ * Author page for Najeeb (owner-approved design B2, 2026-12-06). Lists every published guide
+ * credited to him, so the count and list stay true as bylines change.
+ */
+import { getCollection } from 'astro:content';
+import { contentItems, getContentPath } from '../../data/content-manifest.ts';
+import { findAuthor } from '../../data/authors.ts';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pageTitle } from '../../lib/seo.ts';
+import { getSectionDefinition, sectionDefinitions } from '../../lib/sections.ts';
+import { SITE_NAME, absoluteUrl } from '../../lib/site.ts';
+
+const author = findAuthor('Najeeb');
+if (!author) throw new Error('Najeeb author profile missing');
+
+const pathname = '/about/najeeb/';
+const title = 'Najeeb: Founder and Editor of HydroRigor';
+const description = `Najeeb (${author.credential}) is a conservation scientist who founded HydroRigor and reviews its hydroponics guides against their sources.`;
+
+const entries = [
+  ...(await getCollection('articles', ({ data }) => !data.draft)),
+  ...(await getCollection('reviews', ({ data }) => !data.draft)),
+  ...(await getCollection('comparisons', ({ data }) => !data.draft)),
+];
+const entryByRoute = new Map(entries.map((entry) => [entry.data.route, entry]));
+
+const sectionOf = (item: (typeof contentItems)[number]) =>
+  getSectionDefinition(item.collection === 'reviews' ? 'reviews' : item.collection === 'comparisons' ? 'compare' : item.category);
+
+const reviewed = contentItems
+  .filter((item) => entryByRoute.get(item.route)?.data.author === author.name)
+  .map((item) => ({ title: item.title, href: getContentPath(item), section: sectionOf(item) }));
+
+const groups = sectionDefinitions
+  .map((section) => ({
+    label: section.navLabel,
+    guides: reviewed.filter((guide) => guide.section.id === section.id).sort((a, b) => a.title.localeCompare(b.title)),
+  }))
+  .filter((group) => group.guides.length > 0);
+
+const person = {
+  '@type': 'Person',
+  name: author.name,
+  url: absoluteUrl(pathname),
+  jobTitle: author.role,
+  description: author.bio,
+  hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: author.credential },
+  worksFor: { '@type': 'Organization', name: SITE_NAME, url: absoluteUrl('/') },
+  ...(author.photo ? { image: absoluteUrl(author.photo.src) } : {}),
+  ...(author.sameAs && author.sameAs.length > 0 ? { sameAs: [...author.sameAs] } : {}),
+};
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: absoluteUrl(pathname),
+  name: title,
+  mainEntity: person,
+};
+const breadcrumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+    { '@type': 'ListItem', position: 2, name: 'About', item: absoluteUrl('/about/') },
+    { '@type': 'ListItem', position: 3, name: author.name, item: absoluteUrl(pathname) },
+  ],
+};
+---
+<BaseLayout title={pageTitle(title)} description={description} jsonLd={[jsonLd, breadcrumbs]}>
+  <article>
+    <section class="bg-hydro-deep py-12 text-white sm:py-16">
+      <div class="hr-container">
+        <nav class="mb-6 text-sm text-white/[0.8]" aria-label="Breadcrumb">
+          <ol class="flex flex-wrap items-center gap-2">
+            <li><a class="hr-focus rounded-sm text-leaf-bright underline underline-offset-4" href="/">Home</a></li>
+            <li><span aria-hidden="true">/</span> <a class="hr-focus rounded-sm text-leaf-bright underline underline-offset-4" href="/about/">About</a></li>
+            <li><span aria-hidden="true">/</span> <span aria-current="page" class="font-semibold text-white">{author.name}</span></li>
+          </ol>
+        </nav>
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
+          {author.photo && (
+            <img class="h-28 w-28 shrink-0 rounded-full border-2 border-leaf-bright object-cover sm:h-36 sm:w-36" src={author.photo.src} alt={author.photo.alt} width="600" height="600" fetchpriority="high" decoding="async" />
+          )}
+          <div class="max-w-2xl">
+            <h1 class="font-heading text-4xl font-extrabold tracking-[-0.045em] sm:text-5xl">{author.name}</h1>
+            <p class="mt-2 text-lg font-semibold text-leaf-bright">{author.role}, {SITE_NAME}</p>
+            <p class="mt-4 text-lg leading-8 text-white/[0.88]">{author.bio}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="hr-container py-12 sm:py-16">
+      <div class="hr-reading">
+        <ul class="grid list-none grid-cols-3 gap-2 p-0 sm:gap-3" aria-label="At a glance">
+          <li class="rounded-2xl border border-line bg-white p-3 sm:p-5">
+            <p class="font-mono text-xl font-bold text-hydro-deep sm:text-2xl">MSc</p>
+            <p class="mt-1 text-xs leading-5 text-slate sm:text-sm">Environmental Sciences</p>
+          </li>
+          <li class="rounded-2xl border border-line bg-white p-3 sm:p-5">
+            <p class="font-mono text-xl font-bold text-hydro-deep sm:text-2xl">{reviewed.length}</p>
+            <p class="mt-1 text-xs leading-5 text-slate sm:text-sm">guides reviewed and signed</p>
+          </li>
+          <li class="rounded-2xl border border-line bg-white p-3 sm:p-5">
+            <p class="font-mono text-xl font-bold text-hydro-deep sm:text-2xl">Field</p>
+            <p class="mt-1 text-xs leading-5 text-slate sm:text-sm">survey scientist</p>
+          </li>
+        </ul>
+
+        <h2 class="mt-12 font-heading text-2xl font-bold text-hydro-deep">How Najeeb reviews a guide</h2>
+        <ol class="mt-5 grid list-none gap-4 p-0">
+          <li class="flex items-start gap-4"><span aria-hidden="true" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hydro-teal text-sm font-bold text-white">1</span><span class="text-base leading-7 text-ink">He reads the guide against the sources listed at the end of it.</span></li>
+          <li class="flex items-start gap-4"><span aria-hidden="true" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hydro-teal text-sm font-bold text-white">2</span><span class="text-base leading-7 text-ink">Any number or claim that does not match its source is corrected or removed.</span></li>
+          <li class="flex items-start gap-4"><span aria-hidden="true" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hydro-teal text-sm font-bold text-white">3</span><span class="text-base leading-7 text-ink">Only then does his name go on the guide. Guides he has not reviewed are credited to HydroRigor Editorial.</span></li>
+        </ol>
+
+        <h2 class="mt-12 font-heading text-2xl font-bold text-hydro-deep">Guides he has reviewed</h2>
+        {groups.map((group) => (
+          <section class="mt-6" aria-label={group.label}>
+            <h3 class="font-mono text-xs font-bold tracking-[0.12em] text-hydro-emerald-dark uppercase">{group.label}</h3>
+            <ul class="mt-3 grid list-none gap-2 p-0">
+              {group.guides.map((guide) => (
+                <li><a class="hr-focus flex min-h-11 items-center rounded-xl border border-line bg-white px-4 py-3 font-semibold text-hydro-deep no-underline hover:bg-water-mist" href={guide.href}>{guide.title}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        <aside class="mt-12 rounded-2xl bg-water-mist p-6" aria-labelledby="no-claims-heading">
+          <h2 id="no-claims-heading" class="font-heading text-xl font-bold text-hydro-deep">What HydroRigor does not claim</h2>
+          <p class="mt-2 text-base leading-7 text-ink">HydroRigor does not publish invented ratings, live prices, or hands-on tests it has not documented. Where a guide relies on a manufacturer's figures, it says so.</p>
+          <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <a class="hr-focus font-semibold text-hydro-teal underline underline-offset-4" href="/editorial-policy/">Editorial policy</a>
+            <a class="hr-focus font-semibold text-hydro-teal underline underline-offset-4" href="/about/">About HydroRigor</a>
+            <a class="hr-focus font-semibold text-hydro-teal underline underline-offset-4" href="/contact/">Contact</a>
+          </p>
+        </aside>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

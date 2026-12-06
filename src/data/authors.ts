@@ -18,7 +18,7 @@ export const authors: readonly AuthorProfile[] = [
     role: 'Founder and editor',
     credential: najeebDegree,
     bio: `Najeeb holds an ${najeebDegree} and works as a conservation scientist with hands-on field survey experience. He founded HydroRigor to make home hydroponics advice traceable to university and extension research, and he checks every guide that carries his name against the sources listed at the end of it.`,
-    profilePath: '/about/#najeeb',
+    profilePath: '/about/najeeb/',
     // Supplied by Najeeb on 2026-12-06 in conversation.
     photo: {
       src: '/images/authors/najeeb.jpg',

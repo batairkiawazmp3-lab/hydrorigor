@@ -83,5 +83,7 @@ export const requiredPublicRoutes = [
     href === '/tools/' ? [href, ...toolNavigation.map((tool) => tool.href)] : [href]
   )),
   ...trustNavigation.map(({ href }) => href),
+  // Author profile (owner-approved 2026-12-06); linked from About and every author box, not the nav.
+  '/about/najeeb/',
   searchLink.href,
 ] as const;
