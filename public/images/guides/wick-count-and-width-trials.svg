@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">What wick number and wick width changed in two trials</title>
+  <desc id="d">Top panel: bok choy in 20 cm (8 in) pots with flannel wicks (Gustiar and others, 2026). Fresh leaf weight was 45.79 g with two wicks, 84.75 g with three and 84.37 g with four, so going from two to three wicks nearly doubled leaf weight and a fourth added nothing. Bottom panel: lettuce with wick widths of 0.5, 1, 1.5 and 2 cm (Mellisa and others, 2023): width changed how much water the crop used but had no significant effect on growth or yield.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">More wicks or wider wicks?</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="20" y="84" width="600" height="470" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="126" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Wick number: bok choy</text>
+    <text x="44" y="158" font-size="20" fill="#3F5248">Fresh leaf weight per plant, 8 in pots</text>
+    <text x="44" y="226" font-size="22" font-weight="700" fill="#0E1A14">2 wicks</text>
+    <rect x="160" y="200" width="203" height="40" rx="8" fill="#E9C46A"/>
+    <text x="374" y="228" font-size="21" fill="#0E1A14">45.8 g</text>
+    <text x="44" y="316" font-size="22" font-weight="700" fill="#0E1A14">3 wicks</text>
+    <rect x="160" y="290" width="376" height="40" rx="8" fill="#0F6B4F"/>
+    <text x="456" y="364" font-size="21" fill="#0E1A14">84.8 g</text>
+    <text x="44" y="416" font-size="22" font-weight="700" fill="#0E1A14">4 wicks</text>
+    <rect x="160" y="390" width="374" height="40" rx="8" fill="#0F6B4F"/>
+    <text x="456" y="464" font-size="21" fill="#0E1A14">84.4 g</text>
+    <text x="44" y="516" font-size="20" fill="#3F5248">Two to three nearly doubled it; four added nothing.</text>
+    <rect x="20" y="578" width="600" height="300" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="620" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Wick width: lettuce</text>
+    <rect x="60" y="680" width="10" height="90" fill="#C2410C"/>
+    <rect x="150" y="680" width="20" height="90" fill="#C2410C"/>
+    <rect x="250" y="680" width="30" height="90" fill="#C2410C"/>
+    <rect x="360" y="680" width="40" height="90" fill="#C2410C"/>
+    <text x="44" y="664" font-size="20" fill="#0E1A14">0.5 cm</text>
+    <text x="140" y="664" font-size="20" fill="#0E1A14">1 cm</text>
+    <text x="236" y="664" font-size="20" fill="#0E1A14">1.5 cm</text>
+    <text x="350" y="664" font-size="20" fill="#0E1A14">2 cm</text>
+    <text x="44" y="816" font-size="21" fill="#0E1A14">Width changed water use, not</text>
+    <text x="44" y="846" font-size="21" fill="#0E1A14">growth or yield (no significant effect).</text>
+  </g>
+</svg>

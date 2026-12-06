@@ -1,4 +1,4 @@
-# Phase 2+ content plan (plan IDs 26–100)
+# Phase 2+ content plan (plan IDs 26–101)
 
 Extracted on 2026-11-05 from the 100 Article Plan sheet in `docs/reference/HydroRigor_Master_Strategy.xlsx`.
 Use this list for new guides: take the plan ID as the manifest `id`, the proposed route as the
@@ -10,6 +10,7 @@ Stages from the workbook's Publishing Sequence:
 - **Stage 3 (26–55):** full topical depth across methods, crops and equipment.
 - **Stage 4 (56–80):** buyer guides and reviews, after affiliate approval and with the testing policy respected.
 - **Stage 5 (81–100):** troubleshooting and utility content.
+- **101:** added 2026-12-06 at the owner's request (wick hydroponics, queue item 31); not in the workbook.
 
 | ID | Stage | Section | Collection | Working title | Primary keyword | Intent | Validation | US volume | Difficulty | Proposed route | Notes |
 | ---: | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
@@ -88,3 +89,4 @@ Stages from the workbook's Publishing Sequence:
 | 98 | Stage 5 | nutrients | articles | How Often Should You Change Hydroponic Nutrient Solution? | how often change hydroponic water | Informational | Editorial gap |  |  | `how-often-change-hydroponic-water` |  |
 | 99 | Stage 5 | tools | articles | Hydroponic Nutrient Mixing Calculator: Build the Right Strength | hydroponic nutrient calculator | Utility | Editorial gap |  |  | `hydroponic-nutrient-calculator` | Already covered by an existing tool page; improve that page instead of a new route |
 | 100 | Stage 5 | tools | articles | Hydroponic pH and EC Target Chart by Crop | hydroponic ph ec chart | Utility | Editorial gap |  |  | `hydroponic-ph-ec-chart` | Already covered by an existing tool page; improve that page instead of a new route |
+| 101 | Added 2026-12-06 | systems | articles | Wick Hydroponics: Wick Size, Media, Crops & Setup | wick hydroponics | Informational | Owner request (NoSoilSolutions gap) | 1000 | 36 | `wick-hydroponics` | Added by owner request, queue item 31; Ubersuggest US 2026-12-06; published 2026-12-06 |

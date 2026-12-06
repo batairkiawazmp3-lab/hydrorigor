@@ -533,6 +533,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucipm-lettuce-tipburn', 'pnw-lettuce-tipburn', 'umass-hydroponic-lettuce-tipburn', 'osu-night-blue-airflow-tipburn-2025', 'moosavi-meng-biostimulant-vaf-2025', 'uga-downward-airflow-tipburn-2025', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'egro-lettuce-tipburn-2023', 'ua-strawberry-tip-burn', 'psu-plant-nutrition', 'uky-hydroponic-lettuce', 'osu-ph-ec-guide', 'csu-planttalk-root-disease-hydroponics', 'umd-high-soluble-salts-indoor'],
     toolLinks: ['/tools/ph-ec-targets/'],
   },
+  {
+    id: 101,
+    collection: 'articles',
+    category: 'systems',
+    title: 'Wick Hydroponics: Wick Size, Media, Crops & Setup',
+    route: 'wick-hydroponics',
+    primaryIntent: 'informational',
+    primaryTopic: 'wick hydroponics',
+    metricStatus: 'UBERSUGGEST_2026-12-06',
+    volume: 1000,
+    seoDifficulty: 36,
+    sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

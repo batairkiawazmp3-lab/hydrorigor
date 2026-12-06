@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1040" width="640" height="1040" role="img" aria-labelledby="t d">
+  <title id="t">Parts of a wick hydroponic container</title>
+  <desc id="d">Cross-section of a self-watering wick container. Grow media such as coco coir, perlite or vermiculite fill the upper two-thirds. A media separator of screen or weed barrier sits between the media and the reservoir in the lower third. Nylon, polyester or cotton wicks run from the reservoir up into the root zone. An overflow tube just below the separator limits how high the reservoir fills, and a capped fill tube reaches from above the container down into the reservoir.</desc>
+  <rect width="640" height="1040" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Inside a wick container</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">Media on top, solution below, wicks between.</text>
+    <rect x="20" y="112" width="600" height="600" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="210" cy="190" r="34" fill="#0F6B4F"/>
+    <circle cx="182" cy="204" r="24" fill="#2E8B63"/>
+    <circle cx="238" cy="204" r="24" fill="#2E8B63"/>
+    <path d="M210 222 L210 250" stroke="#2E8B63" stroke-width="6"/>
+    <rect x="62" y="250" width="296" height="276" fill="#D8C3A5"/>
+    <circle cx="100" cy="300" r="5" fill="#B49A76"/><circle cx="160" cy="340" r="5" fill="#B49A76"/><circle cx="300" cy="300" r="5" fill="#B49A76"/><circle cx="250" cy="420" r="5" fill="#B49A76"/><circle cx="120" cy="460" r="5" fill="#B49A76"/><circle cx="320" cy="480" r="5" fill="#B49A76"/>
+    <path d="M200 252 Q185 320 170 390 M210 252 Q212 330 214 410 M220 252 Q238 320 256 380" fill="none" stroke="#8A6D3B" stroke-width="3"/>
+    <rect x="62" y="526" width="296" height="10" fill="#3F5248"/>
+    <rect x="62" y="580" width="296" height="104" fill="#BFE0EC"/>
+    <path d="M60 240 L60 686 L360 686 L360 240" fill="none" stroke="#0E1A14" stroke-width="4"/>
+    <path d="M130 430 Q126 560 120 676" fill="none" stroke="#C2410C" stroke-width="8"/>
+    <path d="M290 430 Q294 560 300 676" fill="none" stroke="#C2410C" stroke-width="8"/>
+    <rect x="320" y="200" width="22" height="476" fill="#E5E7EB" stroke="#0E1A14" stroke-width="2"/>
+    <rect x="314" y="190" width="34" height="14" rx="3" fill="#3F5248"/>
+    <path d="M342 578 L400 578" stroke="#0E1A14" stroke-width="6"/>
+    <text x="410" y="200" font-size="21" font-weight="700" fill="#0E1A14">Fill tube</text>
+    <text x="410" y="226" font-size="20" fill="#3F5248">capped</text>
+    <text x="410" y="330" font-size="21" font-weight="700" fill="#0E1A14">Grow media</text>
+    <text x="410" y="356" font-size="20" fill="#3F5248">top two-thirds</text>
+    <text x="410" y="470" font-size="21" font-weight="700" fill="#C2410C">Wicks</text>
+    <text x="410" y="496" font-size="20" fill="#3F5248">nylon, polyester</text>
+    <text x="410" y="520" font-size="20" fill="#3F5248">or cotton</text>
+    <text x="410" y="572" font-size="21" font-weight="700" fill="#0E1A14">Overflow</text>
+    <text x="410" y="598" font-size="20" fill="#3F5248">below separator</text>
+    <text x="410" y="652" font-size="21" font-weight="700" fill="#0E1A14">Reservoir</text>
+    <text x="410" y="678" font-size="20" fill="#3F5248">bottom third</text>
+    <rect x="20" y="736" width="600" height="280" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="782" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">How it works</text>
+    <text x="44" y="822" font-size="21" fill="#0E1A14">1. Wicks draw solution up</text>
+    <text x="44" y="852" font-size="21" fill="#0E1A14">    into the media.</text>
+    <text x="44" y="892" font-size="21" fill="#0E1A14">2. Roots drink from moist media,</text>
+    <text x="44" y="922" font-size="21" fill="#0E1A14">    not from open water.</text>
+    <text x="44" y="962" font-size="21" fill="#0E1A14">3. Refill through the fill tube;</text>
+    <text x="44" y="992" font-size="21" fill="#0E1A14">    no pump, no power.</text>
+  </g>
+</svg>
