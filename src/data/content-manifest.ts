@@ -534,6 +534,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 90,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Nutrient Deficiency Chart: Symptoms & Fixes',
+    route: 'hydroponic-nutrient-deficiency-chart',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic nutrient deficiency chart',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['cornell-mattson-lettuce-deficiencies-2015', 'arizona-ceac-plant-nutrition-ch9', 'purdue-nemali-yellowing-2017', 'egro-iron-deficiency-leafy-greens-2016', 'psu-plant-nutrition', 'msstate-micronutrients-p3726', 'usda-ars-butterhead-nitrogen', 'osu-ph-ec-guide', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'miller-adhikari-nemali-recycling-2020', 'mu-nutrient-solutions', 'psu-nutrient-programs', 'ifas-hydroponic-tomato-formulation', 'umass-iron-deficiency-inefficient', 'uky-hydroponic-lettuce', 'umd-high-soluble-salts-indoor', 'csu-planttalk-root-disease-hydroponics', 'msu-calibrate-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

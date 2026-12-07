@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 870" width="640" height="870" role="img" aria-labelledby="t d">
+  <title id="t">How fast deficiency symptoms appeared in hydroponic lettuce</title>
+  <desc id="d">Cornell trial, butterhead lettuce in aerated buckets with one nutrient left out. Calcium: damage to new leaves within the first week. Iron, magnesium and sulfur: symptoms at about 10 days. Nitrogen and phosphorus: slower growth within two weeks. Potassium: small spots on old leaf edges, large dead patches by week 4.</desc>
+  <rect width="640" height="870" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How fast symptoms showed</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Lettuce with one nutrient left out</text>
+    <text x="40" y="150" font-size="22" font-weight="800" fill="#0E1A14">Calcium</text>
+    <text x="240" y="150" font-size="20" fill="#3F5248">new leaves</text>
+    <rect x="40" y="162" width="130" height="26" rx="6" fill="#B45309"/>
+    <text x="180" y="182" font-size="20" font-weight="700" fill="#0E1A14">within week 1</text>
+    <text x="40" y="240" font-size="22" font-weight="800" fill="#0E1A14">Iron</text>
+    <text x="240" y="240" font-size="20" fill="#3F5248">new leaves</text>
+    <rect x="40" y="252" width="186" height="26" rx="6" fill="#B45309"/>
+    <text x="236" y="272" font-size="20" font-weight="700" fill="#0E1A14">about day 10</text>
+    <text x="40" y="330" font-size="22" font-weight="800" fill="#0E1A14">Magnesium</text>
+    <text x="240" y="330" font-size="20" fill="#3F5248">old leaves</text>
+    <rect x="40" y="342" width="186" height="26" rx="6" fill="#0F766E"/>
+    <text x="236" y="362" font-size="20" font-weight="700" fill="#0E1A14">about day 10</text>
+    <text x="40" y="420" font-size="22" font-weight="800" fill="#0E1A14">Sulfur</text>
+    <text x="240" y="420" font-size="20" fill="#3F5248">newer leaves</text>
+    <rect x="40" y="432" width="186" height="26" rx="6" fill="#B45309"/>
+    <text x="236" y="452" font-size="20" font-weight="700" fill="#0E1A14">within 10 days</text>
+    <text x="40" y="510" font-size="22" font-weight="800" fill="#0E1A14">Nitrogen</text>
+    <text x="240" y="510" font-size="20" fill="#3F5248">old leaves</text>
+    <rect x="40" y="522" width="260" height="26" rx="6" fill="#0F766E"/>
+    <text x="310" y="542" font-size="20" font-weight="700" fill="#0E1A14">within 2 weeks</text>
+    <text x="40" y="600" font-size="22" font-weight="800" fill="#0E1A14">Phosphorus</text>
+    <text x="240" y="600" font-size="20" fill="#3F5248">growth slows</text>
+    <rect x="40" y="612" width="260" height="26" rx="6" fill="#0F766E"/>
+    <text x="310" y="632" font-size="20" font-weight="700" fill="#0E1A14">within 2 weeks</text>
+    <text x="40" y="690" font-size="22" font-weight="800" fill="#0E1A14">Potassium</text>
+    <text x="240" y="690" font-size="20" fill="#3F5248">old leaf edges</text>
+    <rect x="40" y="702" width="520" height="26" rx="6" fill="#0F766E"/>
+    <text x="550" y="722" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="end">large spots by wk 4</text>
+    <line x1="40" y1="760" x2="560" y2="760" stroke="#3F5248" stroke-width="2"/>
+    <line x1="40" y1="760" x2="40" y2="770" stroke="#3F5248" stroke-width="2"/>
+    <text x="40" y="796" font-size="20" fill="#3F5248" text-anchor="middle">0</text>
+    <line x1="170" y1="760" x2="170" y2="770" stroke="#3F5248" stroke-width="2"/>
+    <text x="170" y="796" font-size="20" fill="#3F5248" text-anchor="middle">7</text>
+    <line x1="300" y1="760" x2="300" y2="770" stroke="#3F5248" stroke-width="2"/>
+    <text x="300" y="796" font-size="20" fill="#3F5248" text-anchor="middle">14</text>
+    <line x1="430" y1="760" x2="430" y2="770" stroke="#3F5248" stroke-width="2"/>
+    <text x="430" y="796" font-size="20" fill="#3F5248" text-anchor="middle">21</text>
+    <line x1="560" y1="760" x2="560" y2="770" stroke="#3F5248" stroke-width="2"/>
+    <text x="560" y="796" font-size="20" fill="#3F5248" text-anchor="middle">28</text>
+    <text x="300" y="830" font-size="20" fill="#3F5248" text-anchor="middle">Days without the nutrient</text>
+  </g>
+</svg>

@@ -188,6 +188,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-tip-burn': 'butterhead-lettuce-hands',
   // Seedlings held up with their growing plugs and roots exposed: in a wick system the roots live in moist media like these plugs; no photo of a wick container in the registry yet.
   'wick-hydroponics': 'seedlings-roots-hand',
+  // A young lettuce plant in a growing channel, leaves in full view: reading old versus new leaves is the first step of this chart; no photo of real deficiency symptoms in the registry yet.
+  'hydroponic-nutrient-deficiency-chart': 'lettuce-channel-net-pot',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
