@@ -546,6 +546,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
   {
+    id: 91,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Nutrient Burn: Signs, EC Fixes & Recovery',
+    route: 'hydroponic-nutrient-burn',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic nutrient burn',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['osu-ph-ec-guide', 'purdue-lettuce-ec-ho309', 'uky-hydroponic-lettuce', 'ucipm-salinity-salt-toxicity', 'wsu-hortsense-fertilizer-burn', 'omafra-pepper-fertilizer-burn', 'umd-high-soluble-salts-indoor', 'umd-excess-fertilizer-flowers', 'umass-soluble-salts-ec', 'ucipm-lettuce-tipburn', 'umass-hydroponic-lettuce-tipburn', 'samarakoon-lettuce-ec-ph-tipburn-2020', 'ucipm-lettuce-ammonium-toxicity', 'msu-ammonium-toxicity-2023', 'arizona-ceac-plant-nutrition-ch9', 'mu-nutrient-solutions', 'ifas-water-nutrient-management-hs1274', 'currey-herbs-ec-dli-2019', 'msu-calibrate-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

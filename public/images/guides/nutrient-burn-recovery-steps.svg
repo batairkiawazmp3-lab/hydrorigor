@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 850" width="640" height="850" role="img" aria-labelledby="t d">
+  <title id="t">Six steps to recover a plant from nutrient burn</title>
+  <desc id="d">1. Calibrate the EC meter with a 1.41 mS/cm standard. 2. Measure EC and compare it with the crop range, lettuce 1.2 to 1.8 and basil 1.0 to 1.6. 3. Swap part of the tank for plain water; from EC 2.4 to 1.6, swap one third. 4. Remeasure EC, then adjust pH only after EC is in range. 5. Top up with plain water and add concentrate only if EC drops below range. 6. Judge recovery by new leaves, because burnt edges stay brown.</desc>
+  <rect width="640" height="850" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Recovering from nutrient burn</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">In DWC, NFT or Kratky, fix the solution</text>
+        <rect x="20" y="120" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="168" r="28" fill="#0F766E"/><text x="68" y="177" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="116" y="162" font-size="24" font-weight="800" fill="#0E1A14">Calibrate the EC meter</text>
+    <text x="116" y="194" font-size="20" fill="#3F5248">1.41 mS/cm standard</text>
+    <path d="M68,216 L68,240" stroke="#0F766E" stroke-width="4"/>
+    <rect x="20" y="240" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="288" r="28" fill="#0F766E"/><text x="68" y="297" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="116" y="282" font-size="24" font-weight="800" fill="#0E1A14">Measure EC, compare range</text>
+    <text x="116" y="314" font-size="20" fill="#3F5248">Lettuce 1.2–1.8, basil 1.0–1.6</text>
+    <path d="M68,336 L68,360" stroke="#0F766E" stroke-width="4"/>
+    <rect x="20" y="360" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="408" r="28" fill="#0F766E"/><text x="68" y="417" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="116" y="402" font-size="24" font-weight="800" fill="#0E1A14">Swap part for plain water</text>
+    <text x="116" y="434" font-size="20" fill="#3F5248">2.4 to 1.6: swap one third</text>
+    <path d="M68,456 L68,480" stroke="#0F766E" stroke-width="4"/>
+    <rect x="20" y="480" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="528" r="28" fill="#0F766E"/><text x="68" y="537" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="116" y="522" font-size="24" font-weight="800" fill="#0E1A14">Remeasure EC, then pH</text>
+    <text x="116" y="554" font-size="20" fill="#3F5248">pH only after EC is in range</text>
+    <path d="M68,576 L68,600" stroke="#0F766E" stroke-width="4"/>
+    <rect x="20" y="600" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="648" r="28" fill="#0F766E"/><text x="68" y="657" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="116" y="642" font-size="24" font-weight="800" fill="#0E1A14">Top up with plain water</text>
+    <text x="116" y="674" font-size="20" fill="#3F5248">Add concentrate only if EC drops</text>
+    <path d="M68,696 L68,720" stroke="#0F766E" stroke-width="4"/>
+    <rect x="20" y="720" width="600" height="96" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="68" cy="768" r="28" fill="#0F766E"/><text x="68" y="777" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="116" y="762" font-size="24" font-weight="800" fill="#0E1A14">Judge by new leaves</text>
+    <text x="116" y="794" font-size="20" fill="#3F5248">Burnt edges stay brown</text>
+  </g>
+</svg>
