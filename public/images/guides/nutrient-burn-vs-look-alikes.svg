@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 990" width="640" height="990" role="img" aria-labelledby="t d">
+  <title id="t">Nutrient burn compared with four look-alikes</title>
+  <desc id="d">Nutrient burn: brown, crisp leaf tips and edges, on old leaves first or all over the plant. Tipburn: brown edges on young inner leaves, a calcium problem. Ammonium toxicity: dull dark leaves with yellow V-shaped patches and brown dying root hairs. Boron toxicity: leaf tips turn yellow, then die; watch source water above 0.5 ppm boron. Nitrogen deficiency: old leaves turn pale, then yellow, without brown edges.</desc>
+  <rect width="640" height="990" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Is it nutrient burn?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Where the damage starts tells them apart</text>
+    <rect x="20" y="120" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <g transform="translate(95 195)"><path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#7FB069"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#4F7A3A" stroke-width="3"/>
+    <path d="M0,-62 C40,-40 40,40 0,62" fill="none" stroke="#7C4A1E" stroke-width="10"/><path d="M0,-62 C-40,-40 -40,40 0,62" fill="none" stroke="#7C4A1E" stroke-width="10"/><circle cx="0" cy="-56" r="9" fill="#5B3413"/>
+    </g>
+    <text x="170" y="162" font-size="24" font-weight="800" fill="#0E1A14">Nutrient burn</text>
+    <text x="170" y="196" font-size="20" fill="#0E1A14">Brown, crisp tips and edges</text>
+    <text x="170" y="224" font-size="20" fill="#3F5248">Old leaves first, or all over</text>
+    <text x="170" y="252" font-size="20" font-style="italic" fill="#3F5248">UC IPM; WSU; Maryland</text>
+    <rect x="20" y="290" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <g transform="translate(95 365)"><path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#7FB069"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#4F7A3A" stroke-width="3"/>
+    <path d="M-14,-52 L0,-62 L14,-52 Z" fill="#5B3413"/><path d="M0,-62 C18,-52 22,-40 22,-34" fill="none" stroke="#7C4A1E" stroke-width="8"/><path d="M0,-62 C-18,-52 -22,-40 -22,-34" fill="none" stroke="#7C4A1E" stroke-width="8"/>
+    </g>
+    <text x="170" y="332" font-size="24" font-weight="800" fill="#0E1A14">Tipburn</text>
+    <text x="170" y="366" font-size="20" fill="#0E1A14">Brown edges on inner leaves</text>
+    <text x="170" y="394" font-size="20" fill="#3F5248">Young leaves; calcium</text>
+    <text x="170" y="422" font-size="20" font-style="italic" fill="#3F5248">UC IPM</text>
+    <rect x="20" y="460" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <g transform="translate(95 535)"><path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#7FB069"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#4F7A3A" stroke-width="3"/>
+    <path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#4E6B47"/><path d="M-26,-6 L0,30 L26,-6 Z" fill="#E3C74A"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#33492E" stroke-width="3"/>
+    </g>
+    <text x="170" y="502" font-size="24" font-weight="800" fill="#0E1A14">Ammonium toxicity</text>
+    <text x="170" y="536" font-size="20" fill="#0E1A14">Dull, dark leaves, yellow Vs</text>
+    <text x="170" y="564" font-size="20" fill="#3F5248">Brown, dying root hairs</text>
+    <text x="170" y="592" font-size="20" font-style="italic" fill="#3F5248">UC IPM; Michigan State</text>
+    <rect x="20" y="630" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <g transform="translate(95 705)"><path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#7FB069"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#4F7A3A" stroke-width="3"/>
+    <path d="M-16,-50 L0,-62 L16,-50 L10,-34 L-10,-34 Z" fill="#E3C74A"/><path d="M-9,-55 L0,-62 L9,-55 Z" fill="#5B3413"/>
+    </g>
+    <text x="170" y="672" font-size="24" font-weight="800" fill="#0E1A14">Boron toxicity</text>
+    <text x="170" y="706" font-size="20" fill="#0E1A14">Leaf tip yellow, then dead</text>
+    <text x="170" y="734" font-size="20" fill="#3F5248">Watch water above 0.5 ppm B</text>
+    <text x="170" y="762" font-size="20" font-style="italic" fill="#3F5248">Arizona CEAC; Missouri</text>
+    <rect x="20" y="800" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <g transform="translate(95 875)"><path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#7FB069"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#4F7A3A" stroke-width="3"/>
+    <path d="M0,-62 C40,-40 40,40 0,62 C-40,40 -40,-40 0,-62 Z" fill="#E3D27A"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#B59A2E" stroke-width="3"/>
+    </g>
+    <text x="170" y="842" font-size="24" font-weight="800" fill="#0E1A14">Nitrogen deficiency</text>
+    <text x="170" y="876" font-size="20" fill="#0E1A14">Old leaves pale, then yellow</text>
+    <text x="170" y="904" font-size="20" fill="#3F5248">No brown crust on edges</text>
+    <text x="170" y="932" font-size="20" font-style="italic" fill="#3F5248">Arizona CEAC</text>
+  </g>
+</svg>

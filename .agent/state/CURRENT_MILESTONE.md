@@ -173,7 +173,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 88 `/problems/yellow-leaves-hydroponics/`~~ (published 2026-12-04, "Yellow Leaves in Hydroponics: Causes by Leaf & How to Fix"; afternoon run).
         ~~ID 89 `/problems/hydroponic-tip-burn/`~~ (published 2026-12-05, "Hydroponic Tip Burn: Causes, Airflow & How to Stop It"; afternoon run).
         ~~ID 90 `/problems/hydroponic-nutrient-deficiency-chart/`~~ (published 2026-12-07, "Hydroponic Nutrient Deficiency Chart: Symptoms & Fixes").
-        Next: ID 91 (nutrient burn), then IDs 92–98 in plan order (items 30 and 31 shipped 2026-12-06).
+        ~~ID 91 `/problems/hydroponic-nutrient-burn/`~~ (published 2026-12-07, "Hydroponic Nutrient Burn: Signs, EC Fixes & Recovery"; afternoon run).
+        Next: ID 92 (seedlings dying), then IDs 93–98 in plan order (items 30 and 31 shipped 2026-12-06).
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
