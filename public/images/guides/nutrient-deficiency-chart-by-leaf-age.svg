@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1214" width="640" height="1214" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponic nutrient deficiency chart by leaf age</title>
+  <desc id="d">Old, lower leaves first, because the plant moves these nutrients to new growth: nitrogen, whole leaf pale then yellow; magnesium, yellow between green veins; potassium, brown spots on the edges; phosphorus, dark leaves and a small plant; molybdenum, pale like nitrogen. New, top leaves first: iron, yellow between green veins; calcium, brown edges and a dead tip; sulfur, pale yellow-green all over; boron, cupped and distorted leaves; zinc, small puckered leaves; manganese, like iron with veins green; copper, twisted dark blue-green leaves. Check pH and EC before adding anything.</desc>
+  <rect width="640" height="1214" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Which leaves show it first?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Start with leaf age, then the pattern</text>
+    <rect x="20" y="110" width="600" height="430" rx="16" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <text x="40" y="150" font-size="24" font-weight="800" fill="#0F766E">Old, lower leaves first</text>
+    <text x="40" y="176" font-size="20" fill="#3F5248">Mobile: the plant moves these to new growth</text>
+    <ellipse cx="84" cy="220" rx="34" ry="20" fill="#E3D96B" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="220" x2="114" y2="220" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="216" font-size="22" font-weight="800" fill="#0E1A14">Nitrogen (N)</text>
+    <text x="140" y="244" font-size="20" fill="#3F5248">Whole leaf pale, then yellow</text>
+    <ellipse cx="84" cy="292" rx="34" ry="20" fill="#E3D96B" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="292" x2="114" y2="292" stroke="#5E9E4E" stroke-width="5"/>
+    <line x1="70" y1="292" x2="80" y2="277" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="70" y1="292" x2="80" y2="307" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="84" y1="292" x2="94" y2="277" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="84" y1="292" x2="94" y2="307" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="98" y1="292" x2="108" y2="277" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="98" y1="292" x2="108" y2="307" stroke="#5E9E4E" stroke-width="4"/>
+    <text x="140" y="288" font-size="22" font-weight="800" fill="#0E1A14">Magnesium (Mg)</text>
+    <text x="140" y="316" font-size="20" fill="#3F5248">Yellow between green veins</text>
+    <ellipse cx="84" cy="364" rx="34" ry="20" fill="#6BAF5B" stroke="#3F7D35" stroke-width="3"/>
+    <circle cx="62" cy="354" r="5" fill="#7A4A1E"/>
+    <circle cx="102" cy="352" r="5" fill="#7A4A1E"/>
+    <circle cx="110" cy="370" r="5" fill="#7A4A1E"/>
+    <circle cx="64" cy="374" r="5" fill="#7A4A1E"/>
+    <circle cx="88" cy="379" r="5" fill="#7A4A1E"/>
+    <text x="140" y="360" font-size="22" font-weight="800" fill="#0E1A14">Potassium (K)</text>
+    <text x="140" y="388" font-size="20" fill="#3F5248">Brown spots on the edges</text>
+    <ellipse cx="84" cy="436" rx="34" ry="20" fill="#3E6E4A" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="436" x2="114" y2="436" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="432" font-size="22" font-weight="800" fill="#0E1A14">Phosphorus (P)</text>
+    <text x="140" y="460" font-size="20" fill="#3F5248">Dark leaves, small plant</text>
+    <ellipse cx="84" cy="508" rx="34" ry="20" fill="#C9D77A" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="508" x2="114" y2="508" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="504" font-size="22" font-weight="800" fill="#0E1A14">Molybdenum (Mo)</text>
+    <text x="140" y="532" font-size="20" fill="#3F5248">Pale, looks like nitrogen</text>
+    <rect x="20" y="560" width="600" height="574" rx="16" fill="#FFFFFF" stroke="#B45309" stroke-width="3"/>
+    <text x="40" y="600" font-size="24" font-weight="800" fill="#B45309">New, top leaves first</text>
+    <text x="40" y="626" font-size="20" fill="#3F5248">Stay put: new growth goes short</text>
+    <ellipse cx="84" cy="670" rx="34" ry="20" fill="#EFE38A" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="670" x2="114" y2="670" stroke="#4E8E3E" stroke-width="5"/>
+    <line x1="70" y1="670" x2="80" y2="655" stroke="#4E8E3E" stroke-width="4"/>
+    <line x1="70" y1="670" x2="80" y2="685" stroke="#4E8E3E" stroke-width="4"/>
+    <line x1="84" y1="670" x2="94" y2="655" stroke="#4E8E3E" stroke-width="4"/>
+    <line x1="84" y1="670" x2="94" y2="685" stroke="#4E8E3E" stroke-width="4"/>
+    <line x1="98" y1="670" x2="108" y2="655" stroke="#4E8E3E" stroke-width="4"/>
+    <line x1="98" y1="670" x2="108" y2="685" stroke="#4E8E3E" stroke-width="4"/>
+    <text x="140" y="666" font-size="22" font-weight="800" fill="#0E1A14">Iron (Fe)</text>
+    <text x="140" y="694" font-size="20" fill="#3F5248">Yellow between green veins</text>
+    <ellipse cx="84" cy="742" rx="34" ry="20" fill="#6BAF5B" stroke="#8B4513" stroke-width="8"/>
+    <line x1="54" y1="742" x2="114" y2="742" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="738" font-size="22" font-weight="800" fill="#0E1A14">Calcium (Ca)</text>
+    <text x="140" y="766" font-size="20" fill="#3F5248">Brown edges, dead tip</text>
+    <ellipse cx="84" cy="814" rx="34" ry="20" fill="#D4DE86" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="814" x2="114" y2="814" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="810" font-size="22" font-weight="800" fill="#0E1A14">Sulfur (S)</text>
+    <text x="140" y="838" font-size="20" fill="#3F5248">Pale yellow-green all over</text>
+    <path d="M50 890 Q84 852 118 890 Q84 904 50 890 Z" fill="#6BAF5B" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="882" font-size="22" font-weight="800" fill="#0E1A14">Boron (B)</text>
+    <text x="140" y="910" font-size="20" fill="#3F5248">Cupped, distorted leaves</text>
+    <ellipse cx="84" cy="958" rx="22" ry="13" fill="#8CC07A" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="66" y1="958" x2="102" y2="958" stroke="#3F7D35" stroke-width="3"/>
+    <text x="140" y="954" font-size="22" font-weight="800" fill="#0E1A14">Zinc (Zn)</text>
+    <text x="140" y="982" font-size="20" fill="#3F5248">Small, puckered leaves</text>
+    <ellipse cx="84" cy="1030" rx="34" ry="20" fill="#E3E08A" stroke="#3F7D35" stroke-width="3"/>
+    <line x1="54" y1="1030" x2="114" y2="1030" stroke="#5E9E4E" stroke-width="5"/>
+    <line x1="70" y1="1030" x2="80" y2="1015" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="70" y1="1030" x2="80" y2="1045" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="84" y1="1030" x2="94" y2="1015" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="84" y1="1030" x2="94" y2="1045" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="98" y1="1030" x2="108" y2="1015" stroke="#5E9E4E" stroke-width="4"/>
+    <line x1="98" y1="1030" x2="108" y2="1045" stroke="#5E9E4E" stroke-width="4"/>
+    <text x="140" y="1026" font-size="22" font-weight="800" fill="#0E1A14">Manganese (Mn)</text>
+    <text x="140" y="1054" font-size="20" fill="#3F5248">Like iron, veins stay green</text>
+    <path d="M50 1102 C70 1072 94 1126 118 1096 C96 1122 72 1088 50 1102 Z" fill="#3F6F6A" stroke="#244A40" stroke-width="3"/>
+    <text x="140" y="1098" font-size="22" font-weight="800" fill="#0E1A14">Copper (Cu)</text>
+    <text x="140" y="1126" font-size="20" fill="#3F5248">Twisted, dark blue-green</text>
+    <text x="20" y="1190" font-size="20" font-weight="700" fill="#0F766E">Check pH and EC before adding anything</text>
+  </g>
+</svg>
