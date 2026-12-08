@@ -207,6 +207,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-nutrient-deficiency-chart': 'lettuce-channel-net-pot',
   // A digital meter probe in a gloved hand: the first step against nutrient burn is reading EC; no photo of burnt leaf edges in the registry yet.
   'hydroponic-nutrient-burn': 'meter-probe',
+  // A hand holding young seedlings with their plugs and roots exposed: checking the stem base, plug and roots is the first step in finding why seedlings die; no photo of damping-off in the registry yet.
+  'hydroponic-seedlings-dying': 'seedlings-roots-hand',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 830" width="640" height="830" role="img" aria-labelledby="t d">
+  <title id="t">Seedling care from sowing to transplant</title>
+  <desc id="d">Five stages of hydroponic seedling care. 1. Prepare: soak rockwool in pH 5.5 to 6.0 solution; it starts at pH 7.0 to 8.0. 2. Germinate: 70 to 75 °F medium; lettuce emerges in about 3 days. 3. Light right away: 12 to 16 hours a day; propagation DLI 8 to 10. 4. Feed lightly: about EC 1.0 for lettuce seedlings; 0.5 to 1.0 for tomato seedlings. 5. Transplant: 14 to 21 days, at 3 to 4 true leaves, with the bottom half to 1 inch of the net pot in solution.</desc>
+  <rect width="640" height="830" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Seedling care, sowing to transplant</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Lettuce timing; other crops differ</text>
+    <rect x="20" y="120" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="179" r="30" fill="#0F766E"/><text x="70" y="188" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="136" y="156" font-size="24" font-weight="800" fill="#0E1A14">Prepare the plugs</text>
+    <text x="136" y="190" font-size="20" fill="#0F766E" font-weight="700">Rockwool: soak at pH 5.5–6.0</text>
+    <text x="136" y="220" font-size="20" fill="#3F5248">It starts at pH 7.0–8.0</text>
+    <rect x="20" y="260" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="319" r="30" fill="#0F766E"/><text x="70" y="328" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="136" y="296" font-size="24" font-weight="800" fill="#0E1A14">Germinate warm</text>
+    <text x="136" y="330" font-size="20" fill="#0F766E" font-weight="700">70–75 °F (21–24 °C) medium</text>
+    <text x="136" y="360" font-size="20" fill="#3F5248">Lettuce emerges in about 3 days</text>
+    <rect x="20" y="400" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="459" r="30" fill="#0F766E"/><text x="70" y="468" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="136" y="436" font-size="24" font-weight="800" fill="#0E1A14">Light as soon as they sprout</text>
+    <text x="136" y="470" font-size="20" fill="#0F766E" font-weight="700">12–16 hours a day</text>
+    <text x="136" y="500" font-size="20" fill="#3F5248">Propagation DLI 8–10</text>
+    <rect x="20" y="540" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="599" r="30" fill="#0F766E"/><text x="70" y="608" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="136" y="576" font-size="24" font-weight="800" fill="#0E1A14">Feed lightly</text>
+    <text x="136" y="610" font-size="20" fill="#0F766E" font-weight="700">Lettuce seedlings: EC 1.0</text>
+    <text x="136" y="640" font-size="20" fill="#3F5248">Tomato seedlings: EC 0.5–1.0</text>
+    <rect x="20" y="680" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="739" r="30" fill="#0F766E"/><text x="70" y="748" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="136" y="716" font-size="24" font-weight="800" fill="#0E1A14">Transplant</text>
+    <text x="136" y="750" font-size="20" fill="#0F766E" font-weight="700">14–21 days, 3–4 true leaves</text>
+    <text x="136" y="780" font-size="20" fill="#3F5248">Net pot ½–1 in in solution</text>
+  </g>
+</svg>
