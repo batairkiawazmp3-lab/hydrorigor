@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import basilKratkyJar from '../assets/photos/basil-kratky-jar.jpg';
 import beakerMeasure from '../assets/photos/beaker-measure.jpg';
 import bokChoyIndoorUnit from '../assets/photos/bok-choy-indoor-unit.jpg';
 import butterheadLettuceHands from '../assets/photos/butterhead-lettuce-hands.jpg';
@@ -28,8 +29,11 @@ import waterPourGlass from '../assets/photos/water-pour-glass.jpg';
 import youngTomatoPlant from '../assets/photos/young-tomato-plant.jpg';
 
 /**
- * Every photo here was downloaded from Unsplash under the free Unsplash License
- * (no Unsplash+ images). Credit the photographer wherever the photo appears.
+ * Every photo here is either an owner photo (taken by Najeeb of his own plants,
+ * added with `ownerPhoto`, credited "Photo: Najeeb") or was downloaded from
+ * Unsplash under the free Unsplash License (no Unsplash+ images). Credit the
+ * photographer wherever the photo appears. Owner photos must be straight from
+ * the camera: never AI-generated or AI-altered.
  * To add a photo: save a 1600x900 JPEG crop to src/assets/photos/, import it
  * above, and add an entry with honest alt text that describes what is visible.
  */
@@ -38,6 +42,8 @@ export interface SitePhoto {
   alt: string;
   photographer: string;
   username: string;
+  /** True for Najeeb's own photos; credited to his author page, not Unsplash. */
+  owner?: boolean;
 }
 
 const photo = (image: ImageMetadata, alt: string, photographer: string, username: string): SitePhoto => ({
@@ -47,7 +53,17 @@ const photo = (image: ImageMetadata, alt: string, photographer: string, username
   username,
 });
 
+const ownerPhoto = (image: ImageMetadata, alt: string): SitePhoto => ({
+  image,
+  alt,
+  photographer: 'Najeeb',
+  username: 'najeeb',
+  owner: true,
+});
+
 export const photos = {
+  // Owner photo, 2026-12-08: Najeeb's basil in a Kratky jar; he confirmed it is straight from his camera.
+  'basil-kratky-jar': ownerPhoto(basilKratkyJar, 'Basil in a glass Kratky jar on a worn wooden table by a window, white roots hanging into clear water'),
   'beaker-measure': photo(beakerMeasure, 'A gloved hand holding a measuring beaker of clear liquid', 'RephiLe water', 'revolution_in_filtration'),
   'bok-choy-indoor-unit': photo(bokChoyIndoorUnit, 'A hand reaching toward bok choy growing from a white indoor growing unit', 'Ona Creative', 'onacreative'),
   'butterhead-lettuce-hands': photo(butterheadLettuceHands, 'Hands cupping heads of butterhead lettuce in a dense planting', 'PHÚC LONG', 'phuclong'),
@@ -107,10 +123,9 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-system-for-home-growers': 'tower-lettuce-closeup',
   'smart-indoor-hydroponic-systems': 'bok-choy-indoor-unit',
   'hydroponic-tower-garden': 'tower-garden-greens',
-  // No basil photo in the registry yet; lettuce and herbs on a pipe frame until an owner or Unsplash basil photo is added.
-  'hydroponic-basil': 'diy-pvc-nft-frame',
-  // No Kratky bucket or jar photo in the registry yet; lettuce in net pots until an owner or Unsplash photo is added.
-  'kratky-hydroponics': 'lettuce-net-pots-clay',
+  // Owner photo: Najeeb's basil growing Kratky-style in a jar.
+  'hydroponic-basil': 'basil-kratky-jar',
+  'kratky-hydroponics': 'basil-kratky-jar',
   // No photo of a pH meter in the registry yet; a measuring beaker until an owner or Unsplash photo is added.
   'hydroponic-ph-meter': 'beaker-measure',
   // A seed rooting in a glass of water: plant growth without soil, the page's subject.

@@ -58,7 +58,14 @@ Updated: 2026-12-07
   Gardyn (Impact or FlexOffers; sign-up at mygardyn.com/affiliate-sign-up/), Amazon and brand
   programmes. A short video or photos of a real HydroRigor grow would add the experience signal no
   competitor page proves.
-- Owner photos: a shot list of 10 home-setup photos and an author photo were requested; when
+- Owner photos (2026-12-08): author portrait live (#176). First plant photo live: `basil-kratky-jar`
+  (Najeeb's basil in a Kratky jar, confirmed straight from his camera) as the hero of the basil and
+  Kratky guides; added with `ownerPhoto(...)` in `src/data/photos.ts`, credited "Photo: Najeeb" linking
+  to /about/najeeb/. Its top leaves are slightly cut; replace with a retake when he sends one. Two other
+  basil images he sent the same morning looked AI-generated or AI-edited (PNG, no camera data, a 6 px
+  border, impossible jar details) and were declined; owner photos must be straight from the camera.
+  Shot list and photographer brief: claude.ai docs "HydroRigor Photo Guide" and "HydroRigor Photography Brief".
+- Owner photos (earlier note): a shot list of 10 home-setup photos and an author photo were requested; when
   they arrive, crop to 1600x900, add to `src/data/photos.ts`, and prefer them over stock.
   Best route (2026-11-05 plan): one real home grow (Kratky or small DWC with lettuce or basil),
   photographed weekly, gives the site genuine first-hand photos and the only honest basis for

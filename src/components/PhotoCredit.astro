@@ -9,5 +9,9 @@ interface Props {
 const { photo, class: className } = Astro.props;
 ---
 <p class:list={['text-xs text-slate', className]} data-pagefind-ignore>
-  Photo: <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={photographerUrl(photo.username)} rel="noopener">{photo.photographer}</a> on <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={UNSPLASH_URL} rel="noopener">Unsplash</a>
+  {photo.owner ? (
+    <>Photo: <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href="/about/najeeb/">{photo.photographer}</a></>
+  ) : (
+    <>Photo: <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={photographerUrl(photo.username)} rel="noopener">{photo.photographer}</a> on <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={UNSPLASH_URL} rel="noopener">Unsplash</a></>
+  )}
 </p>

@@ -17,7 +17,7 @@ const out = (...parts) => join(root, 'public', ...parts);
 // cannot load it directly).
 const photosSource = await readFile(join(root, 'src/data/photos.ts'), 'utf8');
 const importFiles = new Map([...photosSource.matchAll(/^import (\w+) from '\.\.\/assets\/photos\/([a-z0-9-]+\.jpg)';$/gmu)].map((m) => [m[1], m[2]]));
-const keyFiles = new Map([...photosSource.matchAll(/^ {2}'([a-z0-9-]+)': photo\((\w+),/gmu)].map((m) => [m[1], importFiles.get(m[2])]));
+const keyFiles = new Map([...photosSource.matchAll(/^ {2}'([a-z0-9-]+)': (?:owner)?[pP]hoto\((\w+),/gmu)].map((m) => [m[1], importFiles.get(m[2])]));
 const mapBlock = (name) => {
   const start = photosSource.indexOf(`export const ${name}`);
   const block = photosSource.slice(start, photosSource.indexOf('};', start));
