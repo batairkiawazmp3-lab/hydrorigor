@@ -558,6 +558,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
   {
+    id: 92,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Seedlings Dying: Causes, Fixes & Prevention',
+    route: 'hydroponic-seedlings-dying',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic seedlings dying',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['umn-damping-off', 'umass-damping-off', 'ncsu-damping-off', 'umn-troubleshooting-seedlings', 'iastate-seed-starting-issues', 'usu-seedling-culture', 'wvu-seedling-problems', 'osu-soilless-growing-mediums', 'uky-hydroponic-lettuce', 'cornell-cea-lettuce-handbook', 'ctahr-kratky-vc1', 'tennessee-fruiting-crops', 'purdue-supplemental-light-lettuce', 'unl-seed-storage-germination', 'ifas-thermodormancy', 'illinois-seed-viability', 'egro-root-disease-hydroponics-2022', 'csu-planttalk-root-disease-hydroponics'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

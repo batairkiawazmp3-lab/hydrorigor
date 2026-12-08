@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 970" width="640" height="970" role="img" aria-labelledby="t d">
+  <title id="t">What a dying seedling tells you</title>
+  <desc id="d">Six seedling symptoms and their likely causes. Stem pinched and dark at the base, then the seedling falls over: damping-off; discard the tray and sanitize. Tall, pale and floppy: too little light; give 12 to 16 hours. Wilting while the plug is soaked: roots short of oxygen; let the plug drain. Limp with a dry, light plug: the plug dried out. Brown, crisp leaf edges: solution too strong; feed seedlings about EC 1.0. Nothing came up: seed age, temperature or depth; germinate at 70 to 75 °F.</desc>
+  <rect width="640" height="970" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">What a dying seedling tells you</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Match the symptom, then check the cause</text>
+    <rect x="20" y="120" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="217" width="68" height="14" rx="4" fill="#B9A27E"/>
+    <path d="M70,219 Q78.66666666666667,192 96,165" stroke="#2F7D4F" stroke-width="5" fill="none"/>
+    <rect x="65" y="205" width="10" height="12" rx="3" fill="#7A5230"/>
+    <ellipse cx="82" cy="165" rx="15" ry="8" fill="#8FAF7E" stroke="#8FAF7E" stroke-width="0" transform="rotate(-20 82 165)"/>
+    <ellipse cx="110" cy="165" rx="15" ry="8" fill="#8FAF7E" stroke="#8FAF7E" stroke-width="0" transform="rotate(20 110 165)"/>
+    <text x="136" y="156" font-size="24" font-weight="800" fill="#0E1A14">Pinched stem, falls over</text>
+    <text x="136" y="190" font-size="20" fill="#B4532A" font-weight="700">Damping-off</text>
+    <text x="136" y="220" font-size="20" fill="#3F5248">Discard the tray; sanitize</text>
+    <rect x="20" y="260" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="357" width="68" height="14" rx="4" fill="#B9A27E"/>
+    <path d="M70,359 Q74.66666666666667,317 84,275" stroke="#9DBF6E" stroke-width="3" fill="none"/>
+    <ellipse cx="70" cy="275" rx="15" ry="8" fill="#B8D48A" stroke="#B8D48A" stroke-width="0" transform="rotate(-20 70 275)"/>
+    <ellipse cx="98" cy="275" rx="15" ry="8" fill="#B8D48A" stroke="#B8D48A" stroke-width="0" transform="rotate(20 98 275)"/>
+    <text x="136" y="296" font-size="24" font-weight="800" fill="#0E1A14">Tall, pale, floppy</text>
+    <text x="136" y="330" font-size="20" fill="#B4532A" font-weight="700">Too little light</text>
+    <text x="136" y="360" font-size="20" fill="#3F5248">Give 12–16 hours of light</text>
+    <rect x="20" y="400" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="497" width="68" height="14" rx="4" fill="#7FA7C9"/>
+    <path d="M70,499 Q76.66666666666667,472 90,445" stroke="#2F7D4F" stroke-width="5" fill="none"/>
+    <ellipse cx="76" cy="445" rx="15" ry="8" fill="#3FA55C" stroke="#3FA55C" stroke-width="0" transform="rotate(-20 76 445)"/>
+    <ellipse cx="104" cy="445" rx="15" ry="8" fill="#3FA55C" stroke="#3FA55C" stroke-width="0" transform="rotate(20 104 445)"/>
+    <text x="136" y="436" font-size="24" font-weight="800" fill="#0E1A14">Wilting, plug soaked</text>
+    <text x="136" y="470" font-size="20" fill="#B4532A" font-weight="700">Roots short of oxygen</text>
+    <text x="136" y="500" font-size="20" fill="#3F5248">Let the plug drain</text>
+    <rect x="20" y="540" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="637" width="68" height="14" rx="4" fill="#D9C7A3"/>
+    <path d="M70,639 Q77.33333333333333,612 92,585" stroke="#2F7D4F" stroke-width="5" fill="none"/>
+    <ellipse cx="78" cy="585" rx="15" ry="8" fill="#9DBF6E" stroke="#9DBF6E" stroke-width="0" transform="rotate(-20 78 585)"/>
+    <ellipse cx="106" cy="585" rx="15" ry="8" fill="#9DBF6E" stroke="#9DBF6E" stroke-width="0" transform="rotate(20 106 585)"/>
+    <text x="136" y="576" font-size="24" font-weight="800" fill="#0E1A14">Limp, plug dry and light</text>
+    <text x="136" y="610" font-size="20" fill="#B4532A" font-weight="700">Plug dried out</text>
+    <text x="136" y="640" font-size="20" fill="#3F5248">Rewet from below</text>
+    <rect x="20" y="680" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="777" width="68" height="14" rx="4" fill="#B9A27E"/>
+    <path d="M70,779 Q70,752 70,725" stroke="#2F7D4F" stroke-width="5" fill="none"/>
+    <ellipse cx="56" cy="725" rx="15" ry="8" fill="#3FA55C" stroke="#A0522D" stroke-width="4" transform="rotate(-20 56 725)"/>
+    <ellipse cx="84" cy="725" rx="15" ry="8" fill="#3FA55C" stroke="#A0522D" stroke-width="4" transform="rotate(20 84 725)"/>
+    <text x="136" y="716" font-size="24" font-weight="800" fill="#0E1A14">Brown, crisp leaf edges</text>
+    <text x="136" y="750" font-size="20" fill="#B4532A" font-weight="700">Solution too strong</text>
+    <text x="136" y="780" font-size="20" fill="#3F5248">Seedlings: about EC 1.0</text>
+    <rect x="20" y="820" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <rect x="36" y="917" width="68" height="14" rx="4" fill="#B9A27E"/>
+    <circle cx="70" cy="923" r="5" fill="#6B4F2E"/>
+    <text x="70" y="877" font-size="26" font-weight="800" fill="#9AA79F" text-anchor="middle">?</text>
+    <text x="136" y="856" font-size="24" font-weight="800" fill="#0E1A14">Nothing came up</text>
+    <text x="136" y="890" font-size="20" fill="#B4532A" font-weight="700">Seed, heat or depth</text>
+    <text x="136" y="920" font-size="20" fill="#3F5248">Germinate at 70–75 °F</text>
+  </g>
+</svg>
