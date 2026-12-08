@@ -12,8 +12,12 @@ async function registry() {
   const imports = [...source.matchAll(/^import (\w+) from '\.\.\/assets\/photos\/([a-z0-9-]+\.jpg)';$/gmu)]
     .map(([, name, file]) => ({ name, file }));
   const photoBlock = source.slice(source.indexOf('export const photos = {'), source.indexOf('} satisfies Record<string, SitePhoto>'));
-  const photos = [...photoBlock.matchAll(/^ {2}'([a-z0-9-]+)': photo\((\w+), '([^']+)', '([^']+)', '([^']+)'\),$/gmu)]
-    .map(([, key, image, alt, photographer, username]) => ({ key, image, alt, photographer, username }));
+  const photos = [
+    ...[...photoBlock.matchAll(/^ {2}'([a-z0-9-]+)': photo\((\w+), '([^']+)', '([^']+)', '([^']+)'\),$/gmu)]
+      .map(([, key, image, alt, photographer, username]) => ({ key, image, alt, photographer, username, owner: false })),
+    ...[...photoBlock.matchAll(/^ {2}'([a-z0-9-]+)': ownerPhoto\((\w+), '([^']+)'\),$/gmu)]
+      .map(([, key, image, alt]) => ({ key, image, alt, photographer: 'Najeeb', username: 'najeeb', owner: true })),
+  ];
   const mapBlock = (name) => {
     const start = source.indexOf(`export const ${name}`);
     const block = source.slice(start, source.indexOf('};', start));

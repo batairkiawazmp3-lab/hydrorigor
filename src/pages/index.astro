@@ -100,7 +100,8 @@ const diagrams = diagramList.map((diagram) => {
 
 const guidePhoto = (route: string): SitePhoto => photoForGuide(route) ?? heroPhoto;
 const shownPhotos: SitePhoto[] = [heroPhoto, ...crops.map((crop) => photos[crop.photo]), ...topics.flatMap((topic) => (topic.photo ? [topic.photo] : [])), ...latest.map((candidate) => guidePhoto(candidate.route))];
-const credits = [...new Map(shownPhotos.map((shown) => [shown.username, shown])).values()];
+const showsOwnerPhoto = shownPhotos.some((shown) => shown.owner);
+const credits = [...new Map(shownPhotos.filter((shown) => !shown.owner).map((shown) => [shown.username, shown])).values()];
 ---
 <BaseLayout title="HydroRigor — Evidence-based hydroponics for home growers" description="Clear hydroponic guides for home growers: sourced pH, EC, light and temperature targets, the systems worth buying, and fixes for common problems.">
   <link slot="head" rel="preload" as="image" type="image/webp" imagesrcset={heroPreload.srcSet.attribute} imagesizes="100vw" fetchpriority="high" />
@@ -315,7 +316,7 @@ const credits = [...new Map(shownPhotos.map((shown) => [shown.username, shown]))
       <p class="text-xs leading-5 text-slate" data-pagefind-ignore>
         Photos by {credits.map((credit, index) => (
           <>{index > 0 && (index === credits.length - 1 ? ' and ' : ', ')}<a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={photographerUrl(credit.username)} rel="noopener">{credit.photographer}</a></>
-        ))} on <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={UNSPLASH_URL} rel="noopener">Unsplash</a>.
+        ))} on <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href={UNSPLASH_URL} rel="noopener">Unsplash</a>{showsOwnerPhoto && (<>; other photos by <a class="hr-focus rounded-sm text-slate underline decoration-line underline-offset-2 hover:text-hydro-teal" href="/about/najeeb/">Najeeb</a></>)}.
       </p>
     </div>
   </section>
