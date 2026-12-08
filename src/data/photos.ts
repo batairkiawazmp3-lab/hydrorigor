@@ -209,6 +209,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-nutrient-burn': 'meter-probe',
   // A hand holding young seedlings with their plugs and roots exposed: checking the stem base, plug and roots is the first step in finding why seedlings die; no photo of damping-off in the registry yet.
   'hydroponic-seedlings-dying': 'seedlings-roots-hand',
+  // Red lettuce on a tower under LED grow lights: long light periods and warm grow spaces are two of the bolting triggers this guide covers; no photo of a bolted lettuce in the registry yet.
+  'hydroponic-lettuce-bolting': 'tower-pink-led',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
