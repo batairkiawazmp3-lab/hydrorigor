@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Three stages of lettuce bolting</title>
+  <desc id="d">Three stages from a leafy lettuce plant to a bolted one. Stage 1, leafy: a low rosette of leaves; harvest window open; keep days at or below 75 °F and nights at or below 65 °F. Stage 2, starting to bolt: the center stretches upward and the leaves separate along the stem; bitterness begins; harvest now. Stage 3, bolted: a tall flower stalk with small leaves; bitter and cannot be reversed; pull the plant and resow.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How lettuce bolts</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Check the center of each plant</text>
+    <rect x="20" y="116" width="600" height="236" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <ellipse cx="120" cy="300" rx="80" ry="14" fill="#C9D3C6"/>
+    <ellipse cx="85" cy="270" rx="44" ry="26" fill="#4D9A3A"/>
+    <ellipse cx="155" cy="270" rx="44" ry="26" fill="#4D9A3A"/>
+    <ellipse cx="120" cy="255" rx="46" ry="32" fill="#67B04F"/>
+    <ellipse cx="120" cy="246" rx="26" ry="18" fill="#8CCB6E"/>
+    <text x="236" y="166" font-size="24" font-weight="800" fill="#0E1A14">1. Leafy</text>
+    <text x="236" y="204" font-size="20" fill="#0F766E" font-weight="700">Low, round rosette</text>
+    <text x="236" y="238" font-size="20" fill="#3F5248">Harvest window open</text>
+    <text x="236" y="272" font-size="20" fill="#3F5248">Days ≤ 75 °F (24 °C)</text>
+    <text x="236" y="306" font-size="20" fill="#3F5248">Nights ≤ 65 °F (18 °C)</text>
+    <rect x="20" y="372" width="600" height="236" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <ellipse cx="120" cy="572" rx="80" ry="14" fill="#C9D3C6"/>
+    <rect x="114" y="440" width="12" height="126" rx="5" fill="#7FA35F"/>
+    <ellipse cx="88" cy="548" rx="38" ry="18" fill="#4D9A3A"/>
+    <ellipse cx="152" cy="548" rx="38" ry="18" fill="#4D9A3A"/>
+    <ellipse cx="96" cy="505" rx="28" ry="13" fill="#67B04F"/>
+    <ellipse cx="144" cy="485" rx="28" ry="13" fill="#67B04F"/>
+    <ellipse cx="120" cy="444" rx="18" ry="14" fill="#8CCB6E"/>
+    <text x="236" y="422" font-size="24" font-weight="800" fill="#0E1A14">2. Starting to bolt</text>
+    <text x="236" y="460" font-size="20" fill="#B45309" font-weight="700">Center stretches up</text>
+    <text x="236" y="494" font-size="20" fill="#3F5248">Leaves spread along the stem</text>
+    <text x="236" y="528" font-size="20" fill="#3F5248">Bitterness begins</text>
+    <text x="236" y="562" font-size="20" fill="#0E1A14" font-weight="700">Harvest now</text>
+    <rect x="20" y="628" width="600" height="236" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <ellipse cx="120" cy="830" rx="80" ry="14" fill="#C9D3C6"/>
+    <rect x="115" y="670" width="10" height="154" rx="4" fill="#8A9A5B"/>
+    <ellipse cx="96" cy="790" rx="24" ry="10" fill="#6E9A4A"/>
+    <ellipse cx="144" cy="760" rx="22" ry="9" fill="#6E9A4A"/>
+    <ellipse cx="98" cy="728" rx="18" ry="8" fill="#6E9A4A"/>
+    <circle cx="120" cy="664" r="9" fill="#E8C547"/>
+    <circle cx="104" cy="680" r="7" fill="#E8C547"/>
+    <circle cx="136" cy="682" r="7" fill="#E8C547"/>
+    <text x="236" y="678" font-size="24" font-weight="800" fill="#0E1A14">3. Bolted</text>
+    <text x="236" y="716" font-size="20" fill="#B91C1C" font-weight="700">Tall flower stalk</text>
+    <text x="236" y="750" font-size="20" fill="#3F5248">Bitter leaves</text>
+    <text x="236" y="784" font-size="20" fill="#3F5248">Cannot be reversed</text>
+    <text x="236" y="818" font-size="20" fill="#0E1A14" font-weight="700">Pull it and resow</text>
+  </g>
+</svg>

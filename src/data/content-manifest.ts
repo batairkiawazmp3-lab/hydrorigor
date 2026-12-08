@@ -570,6 +570,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 93,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Lettuce Bolting: Causes, Temps & Prevention',
+    route: 'hydroponic-lettuce-bolting',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic lettuce bolting',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['uky-hydroponic-lettuce', 'aces-greenhouse-lettuce-anr2903', 'ucipm-bolting', 'purdue-ppdl-lettuce-bolting', 'ifas-nfrec-lettuce-bolting', 'auburn-xia-romaine-hydroponic-2019', 'sandoya-heat-tolerant-lettuce-2024', 'han-lettuce-photoperiod-qtl-2021', 'liu-lettuce-hsp70-bolting-2020', 'cornell-cea-lettuce-handbook', 'ifas-lettuce-cultivars', 'ifas-lettuce-small-systems', 'egro-lettuce-tipburn-2023'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',
