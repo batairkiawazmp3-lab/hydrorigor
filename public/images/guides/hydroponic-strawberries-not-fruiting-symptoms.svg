@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 930" width="640" height="930" role="img" aria-labelledby="t d">
+  <title id="t">How to tell why strawberry flowers are not fruiting</title>
+  <desc id="d">No flowers at all: too hot, too little light or a June-bearing plant. Petals fall and the green center dries: not pollinated or heat-damaged pollen. Black center: cold damage, remove the flower. Brown flower with gray fuzz: gray mold, add airflow and drier air. Small, seedy or lumpy berry: partial pollination; also check boron and dry roots.</desc>
+  <rect width="640" height="930" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Flowers but no fruit?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Look at the flower center first</text>
+    <rect x="20" y="120" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="189" r="30" fill="#B45309"/><text x="70" y="198" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="126" y="156" font-size="20" fill="#3F5248">You see</text>
+    <text x="126" y="188" font-size="24" font-weight="800" fill="#0E1A14">No flowers at all</text>
+    <text x="126" y="220" font-size="20" fill="#0F766E" font-weight="700">Too hot, low light</text>
+    <text x="126" y="246" font-size="20" fill="#3F5248">or a June-bearing plant</text>
+    <rect x="20" y="280" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="349" r="30" fill="#0F766E"/><text x="70" y="358" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="126" y="316" font-size="20" fill="#3F5248">You see</text>
+    <text x="126" y="348" font-size="24" font-weight="800" fill="#0E1A14">Center stays green, dries</text>
+    <text x="126" y="380" font-size="20" fill="#0F766E" font-weight="700">Not pollinated</text>
+    <text x="126" y="406" font-size="20" fill="#3F5248">or heat-damaged pollen</text>
+    <rect x="20" y="440" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="509" r="30" fill="#1D4ED8"/><text x="70" y="518" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="126" y="476" font-size="20" fill="#3F5248">You see</text>
+    <text x="126" y="508" font-size="24" font-weight="800" fill="#0E1A14">Black center</text>
+    <text x="126" y="540" font-size="20" fill="#0F766E" font-weight="700">Cold damage</text>
+    <text x="126" y="566" font-size="20" fill="#3F5248">Remove the flower</text>
+    <rect x="20" y="600" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="669" r="30" fill="#4B5563"/><text x="70" y="678" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="126" y="636" font-size="20" fill="#3F5248">You see</text>
+    <text x="126" y="668" font-size="24" font-weight="800" fill="#0E1A14">Brown, gray fuzz</text>
+    <text x="126" y="700" font-size="20" fill="#0F766E" font-weight="700">Gray mold</text>
+    <text x="126" y="726" font-size="20" fill="#3F5248">Airflow, drier air</text>
+    <rect x="20" y="760" width="600" height="138" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="829" r="30" fill="#B91C1C"/><text x="70" y="838" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="126" y="796" font-size="20" fill="#3F5248">You see</text>
+    <text x="126" y="828" font-size="24" font-weight="800" fill="#0E1A14">Small, seedy, lumpy berry</text>
+    <text x="126" y="860" font-size="20" fill="#0F766E" font-weight="700">Partial pollination</text>
+    <text x="126" y="886" font-size="20" fill="#3F5248">Also check boron, roots</text>
+  </g>
+</svg>

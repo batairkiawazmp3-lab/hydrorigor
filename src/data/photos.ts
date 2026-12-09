@@ -213,6 +213,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-lettuce-bolting': 'tower-pink-led',
   // A truss of greenhouse tomatoes that set fruit: the result this guide is about getting; no photo of tomato flowers or blossom drop in the registry yet.
   'hydroponic-tomato-flowers-dropping': 'tomato-truss',
+  // Ripe and unripe strawberries hanging from a raised gutter: the fruit set this guide is about getting; no photo of strawberry flowers in the registry yet.
+  'hydroponic-strawberries-not-fruiting': 'strawberries-hanging-close',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

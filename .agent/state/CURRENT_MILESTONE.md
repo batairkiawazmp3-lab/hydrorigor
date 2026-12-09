@@ -177,7 +177,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 92 `/problems/hydroponic-seedlings-dying/`~~ (published 2026-12-08, "Hydroponic Seedlings Dying: Causes, Fixes & Prevention").
         ~~ID 93 `/problems/hydroponic-lettuce-bolting/`~~ (published 2026-12-08, "Hydroponic Lettuce Bolting: Causes, Temps & Prevention"; afternoon run).
         ~~ID 94 `/problems/hydroponic-tomato-flowers-dropping/`~~ (published 2026-12-09, "Hydroponic Tomato Flowers Dropping: Temps, Humidity & Fixes").
-        Next: ID 95 (strawberries flowering but not fruiting), then IDs 96–98 in plan order (items 30 and 31 shipped 2026-12-06).
+        ~~ID 95 `/problems/hydroponic-strawberries-not-fruiting/`~~ (published 2026-12-09, "Hydroponic Strawberries Not Fruiting: Causes, Temps & Fixes"; afternoon run).
+        Next: ID 96, then IDs 97–98 in plan order (items 30 and 31 shipped 2026-12-06).
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
