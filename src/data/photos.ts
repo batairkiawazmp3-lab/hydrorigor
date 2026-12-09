@@ -211,6 +211,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-seedlings-dying': 'seedlings-roots-hand',
   // Red lettuce on a tower under LED grow lights: long light periods and warm grow spaces are two of the bolting triggers this guide covers; no photo of a bolted lettuce in the registry yet.
   'hydroponic-lettuce-bolting': 'tower-pink-led',
+  // A truss of greenhouse tomatoes that set fruit: the result this guide is about getting; no photo of tomato flowers or blossom drop in the registry yet.
+  'hydroponic-tomato-flowers-dropping': 'tomato-truss',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
