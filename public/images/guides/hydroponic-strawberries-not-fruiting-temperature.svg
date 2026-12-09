@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1030" width="640" height="1030" role="img" aria-labelledby="t d">
+  <title id="t">Temperature bands for strawberry flowering and fruit set</title>
+  <desc id="d">Night air: 50 to 59 °F is the target; flowering slows at 75 to 78 °F. Day air: 68 to 75 °F is the target; flowering slows or stops at 80 to 86 °F; pollen germination suppressed at 86 °F. Freeze injury to growing plants at 23 °F.</desc>
+  <rect width="640" height="1030" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Strawberry flower temps</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Where flowers set fruit, and where they stop</text>
+    <line x1="100" y1="1000" x2="620" y2="1000" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="1007" font-size="20" fill="#3F5248" text-anchor="end">20 °F</text>
+    <line x1="100" y1="890" x2="620" y2="890" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="897" font-size="20" fill="#3F5248" text-anchor="end">30 °F</text>
+    <line x1="100" y1="780" x2="620" y2="780" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="787" font-size="20" fill="#3F5248" text-anchor="end">40 °F</text>
+    <line x1="100" y1="670" x2="620" y2="670" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="677" font-size="20" fill="#3F5248" text-anchor="end">50 °F</text>
+    <line x1="100" y1="560" x2="620" y2="560" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="567" font-size="20" fill="#3F5248" text-anchor="end">60 °F</text>
+    <line x1="100" y1="450" x2="620" y2="450" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="457" font-size="20" fill="#3F5248" text-anchor="end">70 °F</text>
+    <line x1="100" y1="340" x2="620" y2="340" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="347" font-size="20" fill="#3F5248" text-anchor="end">80 °F</text>
+    <line x1="100" y1="230" x2="620" y2="230" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="88" y="237" font-size="20" fill="#3F5248" text-anchor="end">90 °F</text>
+    <text x="235" y="150" font-size="24" font-weight="800" fill="#0E1A14" text-anchor="middle">Night air</text>
+    <text x="490" y="150" font-size="24" font-weight="800" fill="#0E1A14" text-anchor="middle">Day air</text>
+    <rect x="130" y="571" width="210" height="99" rx="8" fill="#0F766E"/>
+    <text x="235" y="616" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">Target</text>
+    <text x="235" y="642" font-size="20" fill="#FFFFFF" text-anchor="middle">50–59 °F</text>
+    <rect x="130" y="362" width="210" height="33" rx="8" fill="#B91C1C"/>
+    <text x="235" y="386" font-size="21" font-weight="800" fill="#FFFFFF" text-anchor="middle">Slows 75–78 °F</text>
+    <rect x="385" y="395" width="210" height="77" rx="8" fill="#0F766E"/>
+    <text x="490" y="430" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">Target</text>
+    <text x="490" y="456" font-size="20" fill="#FFFFFF" text-anchor="middle">68–75 °F</text>
+    <rect x="385" y="274" width="210" height="66" rx="8" fill="#B91C1C"/>
+    <text x="490" y="303" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">Slows or stops</text>
+    <text x="490" y="329" font-size="20" fill="#FFFFFF" text-anchor="middle">80–86 °F</text>
+    <line x1="385" y1="274" x2="595" y2="274" stroke="#0E1A14" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="490" y="262" font-size="20" fill="#0E1A14" text-anchor="middle">86 °F: pollen suppressed</text>
+    <line x1="130" y1="967" x2="595" y2="967" stroke="#1D4ED8" stroke-width="4"/>
+    <text x="362" y="955" font-size="20" font-weight="700" fill="#1D4ED8" text-anchor="middle">23 °F: freeze injury</text>
+  </g>
+</svg>

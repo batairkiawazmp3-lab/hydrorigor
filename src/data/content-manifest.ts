@@ -594,6 +594,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 95,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Strawberries Not Fruiting: Causes, Temps & Fixes',
+    route: 'hydroponic-strawberries-not-fruiting',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic strawberries not fruiting',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['ncsu-strawberry-poor-pollination', 'ncsu-strawberry-pollination-basics', 'purdue-fff-strawberry-pollination-2022', 'umn-small-misshapen-strawberries', 'cornell-berrytool-nubby-strawberries', 'udel-strawberry-flowering-heat-2022', 'udel-day-neutral-production-2012', 'udel-misshapen-cold-frost-2020', 'winardiantika-everbearing-heat-pollen-2016', 'bieniasz-remontant-strawberry-heat-2022', 'yamaguchi-strawberry-pollen-collection-2024', 'ucanr-strawberry-low-temperature-injury', 'umd-cold-damage-strawberry-flowers', 'cornell-botrytis-strawberry', 'ucipm-strawberry-gray-mold', 'ua-strawberry-irrigation', 'ua-strawberry-environment', 'ua-ceac-berries-cea', 'park-albion-photoperiod-ppfd-2023', 'umn-day-neutral-strawberries', 'umn-strawberry-plant-growth', 'cornell-indoor-strawberry-basics'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',
