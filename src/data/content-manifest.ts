@@ -582,6 +582,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 94,
+    collection: 'articles',
+    category: 'problems',
+    title: 'Hydroponic Tomato Flowers Dropping: Temps, Humidity & Fixes',
+    route: 'hydroponic-tomato-flowers-dropping',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic tomato flowers dropping',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['aces-blossom-drop-anr2717', 'uaf-tomato-pollination-hga00435', 'udel-high-tunnel-tomato-pollination-2018', 'sdsu-pollinating-tomatoes-high-tunnels', 'umd-poor-fruit-set-tomatoes-2024', 'umd-helping-fruit-set-2015', 'umn-excessive-heat-vegetables', 'okstate-tomato-blossom-drop-2021', 'sato-tomato-mild-heat-fruit-set-2006', 'pressman-tomato-heat-pollen-2002', 'aces-greenhouse-tomato-anr2955', 'tennessee-fruiting-crops', 'vt-management-basics-spes462', 'purdue-supplemental-light-lettuce', 'usu-indoor-tomatoes', 'msstate-blossom-end-rot', 'ifas-tomato-cultivars'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

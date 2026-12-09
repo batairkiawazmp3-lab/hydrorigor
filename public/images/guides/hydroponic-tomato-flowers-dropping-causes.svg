@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1110" width="640" height="1110" role="img" aria-labelledby="t d">
+  <title id="t">Seven reasons hydroponic tomato flowers drop, and the fix for each</title>
+  <desc id="d">1. No pollination: vibrate clusters every other day around midday. 2. Hot days and warm nights: days at or below 85 °F, nights 60 to 70 °F. 3. Cold nights: keep nights above 55 °F, ideally 60 °F. 4. Humidity: aim for 40 to 70%, never above 80%. 5. Too much nitrogen: switch to a fruiting feed at EC 2.0 to 3.0. 6. Low light: DLI above 20 mol/m²/day. 7. Dry roots: check the pump and reservoir and look for root rot.</desc>
+  <rect width="640" height="1110" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Why flowers drop</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Seven causes and the fix for each</text>
+    <rect x="20" y="120" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="179" r="30" fill="#0F766E"/><text x="70" y="188" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="136" y="156" font-size="24" font-weight="800" fill="#0E1A14">No pollination</text>
+    <text x="136" y="190" font-size="20" fill="#0F766E" font-weight="700">Vibrate every other day</text>
+    <text x="136" y="220" font-size="20" fill="#3F5248">Midday, 10 a.m.–4 p.m.</text>
+    <rect x="20" y="260" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="319" r="30" fill="#B91C1C"/><text x="70" y="328" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="136" y="296" font-size="24" font-weight="800" fill="#0E1A14">Hot days, warm nights</text>
+    <text x="136" y="330" font-size="20" fill="#0F766E" font-weight="700">Days ≤ 85 °F</text>
+    <text x="136" y="360" font-size="20" fill="#3F5248">Nights 60–70 °F</text>
+    <rect x="20" y="400" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="459" r="30" fill="#1D4ED8"/><text x="70" y="468" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="136" y="436" font-size="24" font-weight="800" fill="#0E1A14">Cold nights</text>
+    <text x="136" y="470" font-size="20" fill="#0F766E" font-weight="700">Keep nights above 55 °F</text>
+    <text x="136" y="500" font-size="20" fill="#3F5248">Ideally 60 °F (16 °C)</text>
+    <rect x="20" y="540" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="599" r="30" fill="#B45309"/><text x="70" y="608" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="136" y="576" font-size="24" font-weight="800" fill="#0E1A14">Humidity</text>
+    <text x="136" y="610" font-size="20" fill="#0F766E" font-weight="700">Aim for 40–70%</text>
+    <text x="136" y="640" font-size="20" fill="#3F5248">Never above 80%</text>
+    <rect x="20" y="680" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="739" r="30" fill="#B45309"/><text x="70" y="748" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="136" y="716" font-size="24" font-weight="800" fill="#0E1A14">Too much nitrogen</text>
+    <text x="136" y="750" font-size="20" fill="#0F766E" font-weight="700">Switch to a fruiting feed</text>
+    <text x="136" y="780" font-size="20" fill="#3F5248">EC 2.0–3.0 mS/cm</text>
+    <rect x="20" y="820" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="879" r="30" fill="#CA8A04"/><text x="70" y="888" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="136" y="856" font-size="24" font-weight="800" fill="#0E1A14">Low light</text>
+    <text x="136" y="890" font-size="20" fill="#0F766E" font-weight="700">DLI above 20</text>
+    <text x="136" y="920" font-size="20" fill="#3F5248">mol/m²/day</text>
+    <rect x="20" y="960" width="600" height="118" rx="14" fill="#FFFFFF" stroke="#D5DDD3" stroke-width="2"/>
+    <circle cx="70" cy="1019" r="30" fill="#0F766E"/><text x="70" y="1028" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="middle">7</text>
+    <text x="136" y="996" font-size="24" font-weight="800" fill="#0E1A14">Dry roots</text>
+    <text x="136" y="1030" font-size="20" fill="#0F766E" font-weight="700">Check pump and reservoir</text>
+    <text x="136" y="1060" font-size="20" fill="#3F5248">Look for root rot</text>
+  </g>
+</svg>
