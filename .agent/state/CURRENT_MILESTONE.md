@@ -158,6 +158,18 @@ impressions in 28 days). Take this before item 26.
         2026-12-05): 80 impressions, position 19.8, 0 clicks; previous check 82 impressions, position 21.4.
         Keep the route and title intent; never invent figures.
 
+Moved to the top on 2026-12-09 by the daily Search Console check (rule: position 8–20 with 30+
+impressions in 28 days). Take this before item 26.
+
+33. [ ] `/best/hydroponic-nutrients-for-home-growers/` — strengthening pass (rebuilt 2026-11-17, "Best Hydroponic
+        Nutrients: How to Choose by Crop & Type"; never strengthened): clearer direct answer naming the nutrient
+        type to buy first, intent match for "best hydroponic nutrients" searches, more internal links. Search
+        Console (Nov 10–Dec 7, checked 2026-12-09): 39 impressions, position 19.9, 0 clicks; previous check
+        (Nov 6–Dec 3) 39 impressions at 29.4. Nutrient queries near that position in the report (page not
+        confirmed per query): "best hydroponic nutrient solution" 10 at 18.9, "best dry hydroponic nutrients"
+        3 at 17.7, "organic hydroponic fertilizers" 4 at 19.5, "best hydroponic solution" 1 at 9.0. No named
+        products until an affiliate programme is approved. Keep the route and title intent; never invent figures.
+
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 
