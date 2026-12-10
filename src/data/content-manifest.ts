@@ -606,6 +606,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 96,
+    collection: 'articles',
+    category: 'nutrients',
+    title: 'Hydroponic Reservoir Temperature: Ideal Range & Control',
+    route: 'hydroponic-reservoir-temperature',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic reservoir temperature',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['csu-planttalk-root-disease-hydroponics', 'egro-root-disease-hydroponics-2022', 'ohio-state-root-zone-leafy-greens-2019', 'sdsu-small-scale-hydroponics-p00337', 'osu-ph-ec-guide', 'ifas-lettuce-small-systems', 'purdue-heating-winter-lettuce-ho308', 'purdue-lettuce-cold-varieties-ho311', 'okstate-moccio-root-zone-lettuce-2024', 'ifas-fertilizer-greenhouse-vegetables-cv265', 'bartok-hydroponic-solution-temperature-2018', 'cornell-cea-spinach-2005', 'shelford-pythium-spinach-risk-2010', 'ifas-do-fish-production-fa27', 'uga-dissolved-oxygen-kale-arugula-2025', 'vt-system-crop-comparisons', 'osu-hydro-hints-dwc', 'sutton-pythium-hydroponic-review-2006', 'uky-hydroponic-lettuce', 'msu-calibrate-ph-ec'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',
