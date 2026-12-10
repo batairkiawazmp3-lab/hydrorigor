@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 920" width="640" height="920" role="img" aria-labelledby="t d">
+  <title id="t">Calcium and magnesium in four lettuce nutrient recipes at the same nitrogen</title>
+  <desc id="d">Bar chart of calcium and magnesium in parts per million when each recipe is mixed to 150 ppm nitrogen for lettuce. One-bag 16-4-17: calcium 38, magnesium 14. Two bags, 5-11-26 plus calcium nitrate: calcium 139, magnesium 47. Three bags, 9-7-37 plus calcium nitrate plus magnesium sulfate: calcium 133, magnesium 42. Sonneveld recipe: calcium 90, magnesium 24. The one-bag fertilizer supplies the least calcium and magnesium.</desc>
+  <rect width="640" height="920" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Same nitrogen, not</text>
+  <text x="20" y="92" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">the same calcium</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="128" font-size="20" fill="#3F5248">ppm at 150 ppm N, lettuce (Univ. of Missouri)</text>
+    <text x="30" y="170" font-size="22" font-weight="800" fill="#0E1A14">One bag: 16-4-17</text>
+    <rect x="30" y="184" width="106" height="38" rx="8" fill="#2F7D4F"/>
+    <text x="146" y="211" font-size="21" font-weight="800" fill="#0E1A14">Ca 38</text>
+    <rect x="30" y="232" width="39" height="38" rx="8" fill="#7FB069"/>
+    <text x="79" y="259" font-size="21" font-weight="800" fill="#0E1A14">Mg 14</text>
+    <text x="30" y="320" font-size="22" font-weight="800" fill="#0E1A14">Two bags: 5-11-26 + Ca nitrate</text>
+    <rect x="30" y="334" width="389" height="38" rx="8" fill="#2F7D4F"/>
+    <text x="429" y="361" font-size="21" font-weight="800" fill="#0E1A14">Ca 139</text>
+    <rect x="30" y="382" width="132" height="38" rx="8" fill="#7FB069"/>
+    <text x="172" y="409" font-size="21" font-weight="800" fill="#0E1A14">Mg 47</text>
+    <text x="30" y="470" font-size="22" font-weight="800" fill="#0E1A14">Three bags: 9-7-37 + Ca + Mg</text>
+    <rect x="30" y="484" width="372" height="38" rx="8" fill="#2F7D4F"/>
+    <text x="412" y="511" font-size="21" font-weight="800" fill="#0E1A14">Ca 133</text>
+    <rect x="30" y="532" width="118" height="38" rx="8" fill="#7FB069"/>
+    <text x="158" y="559" font-size="21" font-weight="800" fill="#0E1A14">Mg 42</text>
+    <text x="30" y="620" font-size="22" font-weight="800" fill="#0E1A14">Sonneveld recipe</text>
+    <rect x="30" y="634" width="252" height="38" rx="8" fill="#2F7D4F"/>
+    <text x="292" y="661" font-size="21" font-weight="800" fill="#0E1A14">Ca 90</text>
+    <rect x="30" y="682" width="67" height="38" rx="8" fill="#7FB069"/>
+    <text x="107" y="709" font-size="21" font-weight="800" fill="#0E1A14">Mg 24</text>
+    <rect x="30" y="770" width="26" height="26" rx="6" fill="#2F7D4F"/>
+    <text x="68" y="790" font-size="21" fill="#3F5248">Calcium (Ca), ppm</text>
+    <rect x="30" y="808" width="26" height="26" rx="6" fill="#7FB069"/>
+    <text x="68" y="828" font-size="21" fill="#3F5248">Magnesium (Mg), ppm</text>
+    <text x="20" y="890" font-size="20" fill="#5B6F64">HydroRigor · hydrorigor.com</text>
+  </g>
+</svg>

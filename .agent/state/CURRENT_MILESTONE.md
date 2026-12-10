@@ -161,7 +161,7 @@ impressions in 28 days). Take this before item 26.
 Moved to the top on 2026-12-09 by the daily Search Console check (rule: position 8–20 with 30+
 impressions in 28 days). Take this before item 26.
 
-33. [ ] `/best/hydroponic-nutrients-for-home-growers/` — strengthening pass (rebuilt 2026-11-17, "Best Hydroponic
+33. [x] `/best/hydroponic-nutrients-for-home-growers/` — strengthening pass done 2026-12-10 ("Best Hydroponic Nutrients: Solution by Crop, Dry & Organic": first sentence names the nutrient to buy first, new "best hydroponic nutrient solution: one, two or three parts?" section with the University of Missouri calcium-by-recipe table and chart, "Best dry hydroponic nutrients" section with three dry recipes, expanded "Organic hydroponic fertilizers" section, source-conflict table, two new sources (Kratky CTAHR stock solutions, UConn/UMass organic fertilizers), 11 more internal links). Was: strengthening pass (rebuilt 2026-11-17, "Best Hydroponic
         Nutrients: How to Choose by Crop & Type"; never strengthened): clearer direct answer naming the nutrient
         type to buy first, intent match for "best hydroponic nutrients" searches, more internal links. Search
         Console (Nov 10–Dec 7, checked 2026-12-09): 39 impressions, position 19.9, 0 clicks; previous check
