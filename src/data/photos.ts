@@ -215,6 +215,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-tomato-flowers-dropping': 'tomato-truss',
   // Ripe and unripe strawberries hanging from a raised gutter: the fruit set this guide is about getting; no photo of strawberry flowers in the registry yet.
   'hydroponic-strawberries-not-fruiting': 'strawberries-hanging-close',
+  // Seedlings on a raft above an open water surface: the reservoir whose temperature this guide is about; no photo of a thermometer in a home reservoir in the registry yet.
+  'hydroponic-reservoir-temperature': 'seedlings-floating-raft',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
