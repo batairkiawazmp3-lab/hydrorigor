@@ -1,6 +1,6 @@
 # Current Handoff
 
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 ## State
 
@@ -24,17 +24,16 @@ Updated: 2026-12-09
   grant. Owner options: allow web fetches of hydrorigor.com for scheduled runs, add OpenRush credits or
   a paid Ubersuggest plan if you want fuller keyword data each month.
 - **Content queue (2026-11-29):** ID 55 finished queue item 25 (Stage 3). The afternoon run found the queue empty and added item 26, Stage 5 troubleshooting guides (IDs 81–98) in plan order, taking ID 81 (high pH) as the first; ID 82 (low pH) and ID 83 (pH keeps changing) shipped 2026-11-30 and ID 84 (EC too high) and, ahead of plan order per the monthly SEO review, ID 86 (root rot) on 2026-12-01; item 28 (pH meter) shipped 2026-12-02 and ID 85 (EC too low) on 2026-12-03; item 27 (DWC, #154) and the CI Chrome-startup fix (#157) merged 2026-12-03; ID 87 (algae) shipped 2026-12-03 (afternoon run); item 29 (strawberries strengthening pass) shipped 2026-12-04 and ID 88 (yellow leaves) the same day (afternoon run); item 30 (beginner systems strengthening pass, moved up by the daily Search Console check) shipped 2026-12-05 and ID 89 (tip burn) the same day (afternoon run); item 30 (lettuce strengthening pass) and item 31 (new wick hydroponics guide, plan ID 101) shipped 2026-12-06; ID 90 (nutrient deficiency chart) and ID 91 (nutrient burn, afternoon run) shipped 2026-12-07; ID 92 (seedlings dying) and ID 93 (lettuce bolting, afternoon run) shipped 2026-12-08; ID 94 (tomato flowers dropping) and ID 95 (strawberries not fruiting, afternoon run) shipped 2026-12-09; next is ID 96. Buyer guides (IDs 56–58, 60–65, 67) still wait for an affiliate programme. The monthly SEO review on 2026-12-01 may reorder item 26 or replace it; tell a run if you'd rather it paused new guides instead.
-- **Dependency audit exception (approved by the owner 2026-11-18, expires 2026-12-18):** CI's
-  production audit (`npm run audit:prod`, now `scripts/audit-prod.mjs`) still fails on any high or
-  critical advisory except those in `audit-allowlist.json`. The one entry is GHSA-fc5q-39xc-vjpf
-  (picomatch ReDoS, `<=4.0.7`, no patched release yet); picomatch runs only at build time. Each run:
-  if `npm view picomatch version` shows a release newer than 4.0.7, refresh the lockfile in its own
-  PR and delete the entry. An expired entry fails CI on purpose; renew it only with the owner's OK.
-  On 2026-11-19 npm audit stopped reporting this advisory (picomatch is still 4.0.7; GitHub still
-  lists it as unreviewed), so the entry is currently unused; keep it until it expires in case it
-  returns. Astro upgraded 7.3.3 to 7.4.13 on 2026-11-19 (with @astrojs/markdown-satteri 0.4.10,
-  @astrojs/mdx 8.1.6, @astrojs/sitemap 3.7.6), clearing GHSA-mh32-jxcr-mh9f (low) and
-  GHSA-r3h5-4585-7x3w (moderate); `npm audit --omit=dev` reports 0 vulnerabilities.
+- **Dependency audit (2026-12-10):** the picomatch exception (GHSA-fc5q-39xc-vjpf, owner-approved
+  2026-11-18, expiring 2026-12-18) was removed from `audit-allowlist.json` on 2026-12-10: npm audit has
+  not reported it since 2026-11-19 (`audit:prod` showed "0 allowlisted"), and an expired entry would have
+  failed CI on 2026-12-18. The allowlist is now empty; any new high or critical advisory fails CI, and a
+  new exception needs the owner's OK. `npm audit --omit=dev` on 2026-12-10 reports 5 moderate advisories,
+  all css-what 7.0.0 under svgo 4.1.0 under astro 7.4.13 (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942,
+  GHSA-9j36-46c5-8qff); they do not block CI (moderate), svgo only processes the project's own SVGs at
+  build time, and there is no upstream fix yet (svgo 4.1.0 is the latest and pins css-what ^7; npm's
+  only "fix" downgrades Astro to 5.x). Each run: if `npm view svgo version` passes 4.1.0 or Astro
+  updates svgo, refresh the lockfile in its own PR.
 - Email newsletter (Kit, form 10159921, set up by the owner 2026-11-08): the sign-up card on the
   home page and at the end of every guide posts straight to Kit (no Kit script; CSP
   `form-action` allows https://app.kit.com only). Owner: (1) once live, sign up once with your
