@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 996" width="640" height="996" role="img" aria-labelledby="t d">
+  <title id="t">Top up, adjust or change hydroponic water: a routine</title>
+  <desc id="d">Every few days, check the water level and top it up if it is low. At each check, read EC and pH: if EC is high, add plain water; if EC is low, add nutrient. At any time, brown roots, a bad smell or slime mean changing the solution now and cleaning. When the change date is reached, empty and refill. Between crops, scrub, sanitize and rinse the empty tank.</desc>
+  <rect width="640" height="996" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Top up, adjust or change?</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">A routine for a home reservoir</text>
+    <text x="40" y="124" font-size="20" font-weight="700" fill="#3F5248">Every few days</text>
+    <rect x="40" y="138" width="560" height="112" rx="10" fill="#FFFFFF" stroke="#C9D3C6" stroke-width="2"/>
+    <text x="64" y="180" font-size="22" font-weight="800" fill="#0E1A14">Check the water level</text>
+    <text x="64" y="224" font-size="22" font-weight="700" fill="#0F766E">Low? Top it up</text>
+    <text x="40" y="274" font-size="20" font-weight="700" fill="#3F5248">Each check</text>
+    <rect x="40" y="288" width="560" height="112" rx="10" fill="#FFFFFF" stroke="#C9D3C6" stroke-width="2"/>
+    <text x="64" y="330" font-size="22" font-weight="800" fill="#0E1A14">Read EC and pH</text>
+    <text x="64" y="374" font-size="22" font-weight="700" fill="#0F766E">EC high: add plain water</text>
+    <rect x="40" y="420" width="560" height="56" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <text x="64" y="456" font-size="22" font-weight="700" fill="#0F766E">EC low: add nutrient</text>
+    <text x="40" y="510" font-size="20" font-weight="700" fill="#3F5248">Any time</text>
+    <rect x="40" y="524" width="560" height="112" rx="10" fill="#FFFFFF" stroke="#C9D3C6" stroke-width="2"/>
+    <text x="64" y="566" font-size="22" font-weight="800" fill="#0E1A14">Brown roots, smell, slime?</text>
+    <text x="64" y="610" font-size="22" font-weight="700" fill="#B91C1C">Change now and clean</text>
+    <text x="40" y="660" font-size="20" font-weight="700" fill="#3F5248">On schedule</text>
+    <rect x="40" y="674" width="560" height="112" rx="10" fill="#FFFFFF" stroke="#C9D3C6" stroke-width="2"/>
+    <text x="64" y="716" font-size="22" font-weight="800" fill="#0E1A14">Change date reached</text>
+    <text x="64" y="760" font-size="22" font-weight="700" fill="#B45309">Empty and refill</text>
+    <text x="40" y="810" font-size="20" font-weight="700" fill="#3F5248">Between crops</text>
+    <rect x="40" y="824" width="560" height="112" rx="10" fill="#FFFFFF" stroke="#C9D3C6" stroke-width="2"/>
+    <text x="64" y="866" font-size="22" font-weight="800" fill="#0E1A14">Tank empty</text>
+    <text x="64" y="910" font-size="22" font-weight="700" fill="#3F5248">Scrub, sanitize, rinse</text>
+  </g>
+</svg>

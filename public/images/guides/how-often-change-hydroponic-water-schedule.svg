@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 928" width="640" height="928" role="img" aria-labelledby="t d">
+  <title id="t">How often to change hydroponic nutrient solution by system</title>
+  <desc id="d">Weeks between full solution changes. Small tanks and fruiting tomatoes every week (South Dakota State). Small recirculating tanks every 1 to 2 weeks (Tennessee, South Dakota State). General guidance about every 2 weeks (Oklahoma State). Larger recirculating systems every 2 to 3 weeks (South Dakota State, Illinois). Lettuce in deep water culture every 3 to 4 weeks (Kentucky). Kratky jars are filled once and not changed.</desc>
+  <rect width="640" height="928" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Weeks between changes</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Full solution change, by system</text>
+    <text x="40" y="150" font-size="22" font-weight="800" fill="#0E1A14">Small tanks, tomatoes</text>
+    <text x="600" y="150" font-size="20" fill="#3F5248" text-anchor="end">Every week</text>
+    <rect x="40" y="164" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <rect x="40" y="164" width="140.0" height="40" rx="6" fill="#B45309"/>
+    <text x="40" y="268" font-size="22" font-weight="800" fill="#0E1A14">Small recirculating tanks</text>
+    <text x="600" y="268" font-size="20" fill="#3F5248" text-anchor="end">1–2 weeks</text>
+    <rect x="40" y="282" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <rect x="40" y="282" width="140.0" height="40" rx="6" fill="#0F766E"/>
+    <rect x="180.0" y="282" width="140.0" height="40" fill="#99C9BF"/>
+    <text x="40" y="386" font-size="22" font-weight="800" fill="#0E1A14">Oklahoma State, general</text>
+    <text x="600" y="386" font-size="20" fill="#3F5248" text-anchor="end">About 2 weeks</text>
+    <rect x="40" y="400" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <rect x="40" y="400" width="280.0" height="40" rx="6" fill="#0F766E"/>
+    <text x="40" y="504" font-size="22" font-weight="800" fill="#0E1A14">Larger recirculating</text>
+    <text x="600" y="504" font-size="20" fill="#3F5248" text-anchor="end">2–3 weeks</text>
+    <rect x="40" y="518" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <rect x="40" y="518" width="280.0" height="40" rx="6" fill="#0F766E"/>
+    <rect x="320.0" y="518" width="140.0" height="40" fill="#99C9BF"/>
+    <text x="40" y="622" font-size="22" font-weight="800" fill="#0E1A14">Lettuce in DWC</text>
+    <text x="600" y="622" font-size="20" fill="#3F5248" text-anchor="end">3–4 weeks</text>
+    <rect x="40" y="636" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <rect x="40" y="636" width="420.0" height="40" rx="6" fill="#0F766E"/>
+    <rect x="460.0" y="636" width="140.0" height="40" fill="#99C9BF"/>
+    <text x="40" y="740" font-size="22" font-weight="800" fill="#0E1A14">Kratky (still jar)</text>
+    <text x="600" y="740" font-size="20" fill="#3F5248" text-anchor="end">No change</text>
+    <rect x="40" y="754" width="560" height="40" rx="6" fill="#E3E9E1"/>
+    <text x="56" y="782" font-size="20" fill="#3F5248">Fill once; plants use it up</text>
+    <line x1="40.0" y1="164" x2="40.0" y2="818" stroke="#C9D3C6" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="40.0" y="846" font-size="20" fill="#3F5248" text-anchor="start">0 wk</text>
+    <line x1="180.0" y1="164" x2="180.0" y2="818" stroke="#C9D3C6" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="180.0" y="846" font-size="20" fill="#3F5248" text-anchor="middle">1 wk</text>
+    <line x1="320.0" y1="164" x2="320.0" y2="818" stroke="#C9D3C6" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="320.0" y="846" font-size="20" fill="#3F5248" text-anchor="middle">2 wk</text>
+    <line x1="460.0" y1="164" x2="460.0" y2="818" stroke="#C9D3C6" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="460.0" y="846" font-size="20" fill="#3F5248" text-anchor="middle">3 wk</text>
+    <line x1="600.0" y1="164" x2="600.0" y2="818" stroke="#C9D3C6" stroke-width="2" stroke-dasharray="4 6"/>
+    <text x="600.0" y="846" font-size="20" fill="#3F5248" text-anchor="end">4 wk</text>
+    <text x="20" y="898" font-size="20" fill="#3F5248">Light teal = the range sources give.</text>
+  </g>
+</svg>
