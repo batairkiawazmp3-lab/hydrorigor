@@ -630,6 +630,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 98,
+    collection: 'articles',
+    category: 'nutrients',
+    title: 'How Often to Change Hydroponic Water: Schedule by System',
+    route: 'how-often-change-hydroponic-water',
+    primaryIntent: 'informational',
+    primaryTopic: 'how often change hydroponic water',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['sdsu-small-scale-hydroponics-p00337', 'tennessee-fruiting-crops', 'osu-ph-ec-guide', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'unh-home-hydroponics', 'umn-small-scale-hydroponics', 'ohio-state-root-zone-leafy-greens-2019', 'kratky-noncirculating-lettuce', 'gomez-basil-small-scale-2020', 'sare-fne24-085-nutrient-replacement', 'miller-adhikari-nemali-recycling-2020', 'purdue-nemali-recycled-solution-2017', 'ifas-lettuce-salinity-ae610', 'gh-feedchart-usage-guide'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

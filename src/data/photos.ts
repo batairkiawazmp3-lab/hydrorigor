@@ -219,6 +219,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-reservoir-temperature': 'seedlings-floating-raft',
   // Lettuce seedlings under a bar of LED grow lights: the lights and young greens this schedule guide is about.
   'hydroponic-light-schedule': 'led-lettuce-seedlings',
+  // Water pouring into a clear glass: fresh water going in, which is what a solution change is; no photo of a home reservoir being drained in the registry yet.
+  'how-often-change-hydroponic-water': 'water-pour-glass',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
