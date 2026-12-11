@@ -170,6 +170,38 @@ impressions in 28 days). Take this before item 26.
         3 at 17.7, "organic hydroponic fertilizers" 4 at 19.5, "best hydroponic solution" 1 at 9.0. No named
         products until an affiliate programme is approved. Keep the route and title intent; never invent figures.
 
+Added 2026-12-11 at the owner's request ("improve before publishing"). Search Console (Nov 12–Dec 9,
+checked 2026-12-11): 988 impressions but only 2 clicks in 28 days, average position 44.6, impressions per
+day flat for about 10 days, and 18 pages "Discovered - currently not indexed". Google is not keeping up
+with new pages, and the pages it already shows sit on pages 3–5. Until items 34–37 are done, publish no
+new guides: take these first, top to bottom, before item 26 (whose remaining IDs 99–100 improve existing
+tool pages and may follow). Each is a strengthening pass, not a rebuild: answer the queries the page
+already shows for in the first sentence, match their intent in a section, add internal links from related
+guides, keep the route and title intent, never invent figures. Change a title only if it is 14+ days since
+the last change, and add a "Changes to watch" row in `docs/research/search-console/log.md`. Queries listed
+below are report rows that match each topic; the page they land on is not confirmed per query.
+
+34. [ ] `/nutrients-water/hydroponic-nutrients-for-tomatoes/` — second strengthening pass (first pass 2026-11-26,
+        #135). Slipping: 76 impressions at 40.4 (was 44 at 20.0 before the pass, 86 at 36.1 on Dec 9); it has
+        1 of the site's 2 clicks. Queries: "best hydroponic nutrients for tomatoes" 8 at 51.2, "hydroponic
+        fertilizer tomatoes" 5 at 60.4, "hydroponic nutrients for tomatoes" 2 at 60.5, "tomato hydroponic
+        nutrients" 1 at 63.0, "hydroponic tomato fertilizer" 1 at 57.0, "ec for tomatoes hydroponics" 1 at 1.0.
+        Check overlap with `/nutrients-water/hydroponic-tomato-ph-ec/` and `/crops/hydroponic-tomatoes/` so the
+        three pages do not compete; make each one's intent distinct and link them to each other.
+35. [ ] `/crops/hydroponic-spinach/` — strengthening pass (updated 2026-11-25, never strengthened). The site's
+        most-shown page: 121 impressions at 42.9. Most of its queries are coded strings ("spinach72617" 52 at
+        45.1 and similar, 102 impressions in all) that say nothing about intent; the readable ones are
+        "hydroponic spinach" 1 at 69.0, "spinach in hydroponics" 1 at 69.0, "spinach hydroponic" 1 at 73.0 and
+        "hydroponic water spinach" 1 at 63.0. Sharpen the direct answer for "hydroponic spinach" and add links.
+36. [ ] `/systems/hydroponic-tower-garden/` — strengthening pass (published 2026-11-07, never strengthened).
+        65 impressions at 45.6, rising (55 on Dec 9). Queries: "hydroponic tower garden" 5 at 37.6, "hydro garden
+        tower" 5 at 38.8, "tower garden" 4 at 46.0, "hydroponic tower" 2 at 39.0, "hydroponic garden tower" 2 at
+        46.5, "how does a hydroponic tower work" 1 at 74.0. Lead with what a tower garden is and how it works.
+37. [ ] `/systems/diy-hydroponic-system-for-beginners/` — strengthening pass (rebuilt 2026-11-06). 23 impressions
+        at 29.1, the closest of these to page 2. Beginner and DIY queries: "diy hydroponics for beginners" 1 at
+        71.0, "diy dwc hydroponics" 1 at 48.0; check which beginner queries it shares with
+        `/best/hydroponic-systems-for-beginners/` and keep the two intents distinct (build it yourself vs what to buy).
+
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 
