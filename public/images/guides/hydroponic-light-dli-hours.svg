@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1080" width="640" height="1080" role="img" aria-labelledby="t2 d2">
+  <title id="t2">How light hours and intensity set the daily light integral</title>
+  <desc id="d2">DLI equals PPFD times hours times 0.0036. At 200 micromoles per square meter per second, 16 hours gives a DLI of 11.5. At 300, 16 hours gives 17.3. Leafy greens target a DLI of 12 to 17 and tomatoes and cucumbers 20 to 30. Tomatoes should not get more than 18 hours of light.</desc>
+  <rect width="640" height="1080" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Hours × intensity = DLI</text>
+    <rect x="20" y="78" width="600" height="96" rx="12" fill="#0F766E"/>
+    <text x="320" y="118" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">DLI = PPFD × hours × 0.0036</text>
+    <text x="320" y="152" font-size="20" fill="#FFFFFF" text-anchor="middle">PPFD in µmol/m²/s; DLI in mol/m²/day</text>
+    <rect x="90" y="300" width="510" height="200" fill="#FDE7C7"/>
+    <text x="110" y="334" font-size="22" font-weight="800" fill="#7C2D12">Tomatoes, cucumbers 20–30</text>
+    <rect x="90" y="560" width="510" height="100" fill="#D7EFE7"/>
+    <text x="110" y="594" font-size="22" font-weight="800" fill="#0B4F48">Greens 12–17</text>
+    <line x1="90" y1="900" x2="600" y2="900" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="78" y="907" font-size="20" fill="#3F5248" text-anchor="end">0</text>
+    <line x1="90" y1="700" x2="600" y2="700" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="78" y="707" font-size="20" fill="#3F5248" text-anchor="end">10</text>
+    <line x1="90" y1="500" x2="600" y2="500" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="78" y="507" font-size="20" fill="#3F5248" text-anchor="end">20</text>
+    <line x1="90" y1="300" x2="600" y2="300" stroke="#D5DDD3" stroke-width="2"/>
+    <text x="78" y="307" font-size="20" fill="#3F5248" text-anchor="end">30</text>
+    <text x="90.0" y="934" font-size="20" fill="#3F5248" text-anchor="middle">8 h</text>
+    <text x="217.5" y="934" font-size="20" fill="#3F5248" text-anchor="middle">12 h</text>
+    <text x="345.0" y="934" font-size="20" fill="#3F5248" text-anchor="middle">16 h</text>
+    <text x="472.5" y="934" font-size="20" fill="#3F5248" text-anchor="middle">20 h</text>
+    <text x="600.0" y="934" font-size="20" fill="#3F5248" text-anchor="middle">24 h</text>
+    <text x="345" y="972" font-size="20" fill="#3F5248" text-anchor="middle">Lights-on hours per day</text>
+    <text x="20" y="280" font-size="20" fill="#3F5248">DLI</text>
+    <line x1="408.8" y1="300" x2="408.8" y2="900" stroke="#B91C1C" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="416.8" y="840" font-size="20" font-weight="800" fill="#B91C1C">Tomato max 18 h</text>
+    <polyline points="90.0,784.8 600.0,554.4" fill="none" stroke="#1D4ED8" stroke-width="5"/>
+    <circle cx="345.0" cy="669.6" r="9" fill="#1D4ED8"/>
+    <text x="331.0" y="653.6" font-size="20" font-weight="800" fill="#1D4ED8" text-anchor="end">11.5</text>
+    <text x="596" y="540.4" font-size="20" font-weight="800" fill="#1D4ED8" text-anchor="end">200 PPFD</text>
+    <polyline points="90.0,727.2 600.0,381.6" fill="none" stroke="#0E1A14" stroke-width="5"/>
+    <circle cx="345.0" cy="554.4" r="9" fill="#0E1A14"/>
+    <text x="331.0" y="538.4" font-size="20" font-weight="800" fill="#0E1A14" text-anchor="end">17.3</text>
+    <text x="596" y="367.6" font-size="20" font-weight="800" fill="#0E1A14" text-anchor="end">300 PPFD</text>
+    <text x="20" y="1050" font-size="20" fill="#3F5248">Dots: 16 hours at each intensity</text>
+  </g>
+</svg>

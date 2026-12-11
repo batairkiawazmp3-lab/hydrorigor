@@ -217,6 +217,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-strawberries-not-fruiting': 'strawberries-hanging-close',
   // Seedlings on a raft above an open water surface: the reservoir whose temperature this guide is about; no photo of a thermometer in a home reservoir in the registry yet.
   'hydroponic-reservoir-temperature': 'seedlings-floating-raft',
+  // Lettuce seedlings under a bar of LED grow lights: the lights and young greens this schedule guide is about.
+  'hydroponic-light-schedule': 'led-lettuce-seedlings',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

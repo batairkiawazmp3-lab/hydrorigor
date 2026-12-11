@@ -618,6 +618,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
+    id: 97,
+    collection: 'articles',
+    category: 'equipment',
+    title: 'Hydroponic Light Schedule: Hours & DLI by Crop',
+    route: 'hydroponic-light-schedule',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic light schedule',
+    metricStatus: 'NOT_MEASURED',
+    sourceIds: ['vt-dli-spes-720', 'uky-hydroponic-lettuce', 'umn-lighting-indoor-plants', 'lanoue-tomato-continuous-light-2019', 'haque-tomato-continuous-light-2015', 'msu-herbs-photoperiod-producegrower-2021', 'msu-dli-delivery-producegrower-2022', 'optimia-indoor-production-faq-2022', 'msu-urban-ag-supplemental-lighting-2018', 'mizzou-understanding-grow-lights-g6987', 'runkle-lighting-greenhouse-vegetables-2011', 'cornell-cea-lettuce-handbook', 'purdue-supplemental-light-lettuce', 'vt-microgreens-spes-756', 'usu-seedling-culture', 'park-albion-photoperiod-ppfd-2023', 'cornell-strawberry-light-fgn-2020', 'han-lettuce-photoperiod-qtl-2021', 'lanoue-pepper-far-red-2022', 'walters-basil-density-2015', 'cornell-cea-spinach-2005', 'yost-leafy-greens-ec-dli-2021', 'bartok-hydroponic-solution-temperature-2018'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
+  {
     id: 101,
     collection: 'articles',
     category: 'systems',

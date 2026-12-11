@@ -191,7 +191,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 94 `/problems/hydroponic-tomato-flowers-dropping/`~~ (published 2026-12-09, "Hydroponic Tomato Flowers Dropping: Temps, Humidity & Fixes").
         ~~ID 95 `/problems/hydroponic-strawberries-not-fruiting/`~~ (published 2026-12-09, "Hydroponic Strawberries Not Fruiting: Causes, Temps & Fixes"; afternoon run).
         ~~ID 96 `/nutrients-water/hydroponic-reservoir-temperature/`~~ (published 2026-12-10, "Hydroponic Reservoir Temperature: Ideal Range & Control"; afternoon run; plan section "nutrients", so it lives in `/nutrients-water/`).
-        Next: ID 97 (`/equipment/hydroponic-light-schedule/`), then ID 98 (`/nutrients-water/how-often-change-hydroponic-water/`), in plan order.
+        ~~ID 97 `/equipment/hydroponic-light-schedule/`~~ (published 2026-12-11, "Hydroponic Light Schedule: Hours & DLI by Crop").
+        Next: ID 98 (`/nutrients-water/how-often-change-hydroponic-water/`), the last Stage 5 guide; then IDs 99–100 improve the existing tool pages.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"
