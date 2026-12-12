@@ -314,7 +314,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     primaryIntent: 'informational',
     primaryTopic: 'hydroponic spinach',
     metricStatus: 'NOT_MEASURED',
-    sourceIds: ['cornell-cea-spinach-2005', 'uga-greenhouse-spinach-c1304', 'hortsci-spinach-acidic-solution-2021', 'clemson-hgic-spinach-1320', 'osu-ph-ec-guide', 'vt-system-crop-comparisons', 'vt-nft-systems', 'osu-hydro-hints-dwc', 'osu-hydro-hints-nft', 'ohio-state-root-zone-leafy-greens-2019'],
+    sourceIds: ['cornell-cea-spinach-2005', 'uga-greenhouse-spinach-c1304', 'hortsci-spinach-acidic-solution-2021', 'clemson-hgic-spinach-1320', 'osu-ph-ec-guide', 'vt-system-crop-comparisons', 'vt-nft-systems', 'osu-hydro-hints-dwc', 'osu-hydro-hints-nft', 'ohio-state-root-zone-leafy-greens-2019', 'baumbauer-lettuce-kale-spinach-dli-2019', 'uga-water-spinach-c1368', 'ufifas-caip-water-spinach', 'ecfr-7cfr360-noxious-weeds'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
   {
