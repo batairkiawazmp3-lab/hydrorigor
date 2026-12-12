@@ -181,7 +181,7 @@ guides, keep the route and title intent, never invent figures. Change a title on
 the last change, and add a "Changes to watch" row in `docs/research/search-console/log.md`. Queries listed
 below are report rows that match each topic; the page they land on is not confirmed per query.
 
-34. [ ] `/nutrients-water/hydroponic-nutrients-for-tomatoes/` — second strengthening pass (first pass 2026-11-26,
+34. [x] `/nutrients-water/hydroponic-nutrients-for-tomatoes/` — second strengthening pass done 2026-12-12 ("Hydroponic Nutrients for Tomatoes: Best Fertilizer & Rates": first sentence names the fertilizer and its grams per gallon; new "How much fertilizer per gallon, by stage" section converting the UF/IFAS HS796 4-18-38 stock-tank program to g/gal and g/10 L with a new chart, UF/IFAS Table 1 vs Table 3 conflict shown; new "Bottled nutrients: scaling by stage" section (Ohio State half/three-quarter strength rule); water use per plant (UF/IFAS HS1274); EC and pH cut to a short summary that hands off to the tomato pH and EC guide, and that guide's and the tomatoes guide's link text now point here for fertilizer and rates, so the three pages split intent: fertilizer and rates here, targets and fixes there, growing on the crop page). Was: second strengthening pass (first pass 2026-11-26,
         #135). Slipping: 76 impressions at 40.4 (was 44 at 20.0 before the pass, 86 at 36.1 on Dec 9); it has
         1 of the site's 2 clicks. Queries: "best hydroponic nutrients for tomatoes" 8 at 51.2, "hydroponic
         fertilizer tomatoes" 5 at 60.4, "hydroponic nutrients for tomatoes" 2 at 60.5, "tomato hydroponic

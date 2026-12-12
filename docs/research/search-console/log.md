@@ -37,6 +37,7 @@ Figures are copied from Search Console (web search, last 28 days unless noted); 
 
 | Shipped | Page | Change | Check after |
 | --- | --- | --- | --- |
+| 2026-12-12 | /nutrients-water/hydroponic-nutrients-for-tomatoes/ | Second strengthening pass (title "Hydroponic Nutrients for Tomatoes: Best Fertilizer & Rates", fertilizer and grams per gallon first, per-gallon-by-stage table and chart, pH/EC section cut to a summary linking the tomato pH and EC guide); before: 76 impressions, position 40.4 (Nov 12–Dec 9) | 2026-12-26 |
 | 2026-12-10 | /best/hydroponic-nutrients-for-home-growers/ | Strengthening pass (#189: title "Best Hydroponic Nutrients: Solution by Crop, Dry & Organic", nutrient to buy named first, one-, two- or three-part solution section); before: 39 impressions, position 19.9 (Nov 10–Dec 7) | 2026-12-24 |
 | 2026-12-05 | /best/hydroponic-systems-for-beginners/ | Strengthening pass (#169: title "Best Hydroponic System for Beginners: Setup & Equipment", best and easiest system named first, equipment-by-system section and diagram, source-conflict table, 24 internal links); before: 80 impressions, position 19.8 (Nov 5–Dec 2) | 2026-12-19 |
 | 2026-12-01 | /equipment/leca-hydroponics/ | 2 new internal links (net pots FAQ, rockwool vs coco coir guide; was 2 inbound from the growing media and ebb and flow guides); before: 2 impressions, position 7.0 (Nov 2–29) | 2026-12-15 |
