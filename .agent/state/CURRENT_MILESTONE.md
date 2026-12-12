@@ -188,7 +188,7 @@ below are report rows that match each topic; the page they land on is not confir
         nutrients" 1 at 63.0, "hydroponic tomato fertilizer" 1 at 57.0, "ec for tomatoes hydroponics" 1 at 1.0.
         Check overlap with `/nutrients-water/hydroponic-tomato-ph-ec/` and `/crops/hydroponic-tomatoes/` so the
         three pages do not compete; make each one's intent distinct and link them to each other.
-35. [ ] `/crops/hydroponic-spinach/` — strengthening pass (updated 2026-11-25, never strengthened). The site's
+35. [x] `/crops/hydroponic-spinach/` — strengthening pass done 2026-12-12 (afternoon run; title kept: first sentence answers "can you grow spinach hydroponically" with pH, EC, temperature and harvest days; new "Water spinach is a different plant" section for "hydroponic water spinach" (UGA Circular 1368 DWC trial, federal noxious weed under 7 CFR 360.200, UF/IFAS) with a comparison card; spinach-vs-lettuce DLI response (HortScience 2019); two new FAQs; 7 new outbound links (tip burn, kale, reservoir temperature, light schedule, lettuce bolting, Kratky, water changes) and 3 new inbound links from the kale, reservoir temperature and light schedule guides). Was: strengthening pass (updated 2026-11-25, never strengthened). The site's
         most-shown page: 121 impressions at 42.9. Most of its queries are coded strings ("spinach72617" 52 at
         45.1 and similar, 102 impressions in all) that say nothing about intent; the readable ones are
         "hydroponic spinach" 1 at 69.0, "spinach in hydroponics" 1 at 69.0, "spinach hydroponic" 1 at 73.0 and
