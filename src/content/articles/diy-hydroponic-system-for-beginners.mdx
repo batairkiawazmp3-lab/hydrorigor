@@ -1,10 +1,10 @@
 ---
 title: "DIY Hydroponic System for Beginners: 3 Builds, Step by Step"
-description: "Build a Kratky bucket (no pump, 1–1.5 gal per lettuce), an aerated DWC tote (7–10 ppm oxygen) or Dutch buckets on drip for tomatoes. Parts and steps."
+description: "Build a Kratky bucket (no pump, 1–1.5 gal per lettuce), an aerated DWC tote or 5-gallon DWC bucket, or Dutch buckets for tomatoes. Parts, pH and steps."
 route: "diy-hydroponic-system-for-beginners"
 publishDate: 2026-09-12
-updatedDate: 2026-11-06
-author: "Najeeb"
+updatedDate: 2026-12-13
+author: "HydroRigor Editorial"
 category: "systems"
 tags: ["diy", "beginner", "system-planning"]
 sources:
@@ -23,11 +23,21 @@ sources:
     url: "https://extension.illinois.edu/sites/default/files/inline-files/Home%20Hydroponics.pdf"
     publisher: "University of Illinois Extension"
     accessedDate: 2026-11-06
+  - id: "uga-home-hydroponics"
+    title: "Hydroponic Gardening for the Homeowner and Small Grower (Circular 1315)"
+    url: "https://extension.uga.edu/publications/detail.html?number=C1315&title=hydroponic-gardening-for-the-homeowner-and-small-grower"
+    publisher: "University of Georgia Cooperative Extension (B. Westerfield, W. Ottinger), January 2025"
+    accessedDate: 2026-12-13
   - id: "ifas-volusia-dwc-bucket"
     title: "Making Your Own, Inexpensive Hydroponic Bucket (Deep Water Culture)"
     url: "https://www.volusia.org/core/fileparse.php/4461/urlt/making-your-own-hydroponic-bucket.pdf"
     publisher: "UF/IFAS Extension Volusia County (J. Sewards)"
-    accessedDate: 2026-11-06
+    accessedDate: 2026-12-13
+  - id: "sdsu-small-scale-hydroponics-p00337"
+    title: "Harvesting the Future: Your Guide to Growing Fresh, Year-Round Produce with Small-scale Hydroponic Production Systems (P-00337)"
+    url: "https://extension.sdstate.edu/sites/default/files/2025-06/P-00337.pdf"
+    publisher: "South Dakota State University Extension (V. Reints, K. Lang, R. Burrows), June 2025"
+    accessedDate: 2026-11-21
   - id: "osu-hydro-hints-dwc"
     title: "Hydro hints: Deep water culture (EM 9455)"
     url: "https://extension.oregonstate.edu/catalog/pub/em-9455-hydro-hints-deep-water-culture"
@@ -48,11 +58,21 @@ sources:
     url: "https://ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-466/spes-466.html"
     publisher: "Virginia Cooperative Extension"
     accessedDate: 2026-11-06
+  - id: "vt-dwc-systems-spes464"
+    title: "Hydroponic Production of Edible Crops: Deep Water Culture (DWC) Systems (SPES-464NP)"
+    url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html"
+    publisher: "Virginia Cooperative Extension"
+    accessedDate: 2026-12-02
   - id: "okstate-hydroponics-hla6442"
     title: "Hydroponics (HLA-6442)"
     url: "https://pods.okstate.edu/fact-sheets/HLA-6442pod.pdf"
     publisher: "Oklahoma State University Extension"
     accessedDate: 2026-11-06
+  - id: "ucanr-kratky-starter-kits"
+    title: "Opening the Door to Gardening in Small Spaces with Hydroponics"
+    url: "https://ucanr.edu/blog/uc-master-gardener-program-statewide-blog/article/opening-door-gardening-small-spaces"
+    publisher: "UC Agriculture and Natural Resources, UC Master Gardener Program Statewide Blog (K. M. Salgado-Jacobo), April 6, 2026"
+    accessedDate: 2026-11-16
 affiliateDisclosure: false
 commercialDestinationIds: []
 draft: false
@@ -60,16 +80,16 @@ draft: false
 
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-The easiest DIY hydroponic system is a **Kratky bucket**: a food-grade 5-gallon bucket, a lid with three 2-inch net cups, and about **1–1.5 gallons of nutrient solution for each lettuce plant**. It needs no pump and no electricity (UF/IFAS). When you want more plants, build an **aerated deep water culture (DWC) tote**: a tank with covered sides, a floating foam board, and an air pump, air stone and check valve (University of Illinois Extension). For **tomatoes, peppers and cucumbers**, build **Dutch buckets**, food-grade buckets of perlite fed by drip lines. In a Virginia Tech trial, media systems like these gave the best tomato and pepper yields.
+To build a DIY hydroponic system as a beginner, start with a **Kratky bucket**: a food-grade 5-gallon (19 L) bucket, a lid with three 2-inch (5 cm) net cups, and **1–1.5 gallons (about 4–6 L) of nutrient solution per lettuce plant** at about EC 1.25 and pH 5.5–6.0. It needs no pump and no electricity (UF/IFAS). When you want more greens, build an **aerated deep water culture (DWC) tote**, or a **5-gallon DWC bucket** for one large plant: a covered tank, an air pump running all the time, an air stone and a check valve (University of Illinois, UF/IFAS Volusia County). For **tomatoes, peppers and cucumbers**, build **Dutch buckets**: perlite-filled buckets fed by drip lines, the media system that gave the best tomato and pepper yields in a Virginia Tech trial.
 
-This guide gives the parts, steps and checks for each build, easiest first. If you are not sure which system suits your crop, start with [the best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/). Every figure below is tied to a university or extension source listed at the end.
+This page is about building a system yourself. If you would rather buy one, see [the best hydroponic system for beginners](/best/hydroponic-systems-for-beginners/) and [what indoor kits include](/best/indoor-hydroponic-system-kits/). Every figure below is tied to a university or extension source listed at the end.
 
 <KeyTargets
   title="DIY builds: the numbers to know"
   source="UF/IFAS, University of Illinois and Virginia Tech Extension"
   items={[
-    { label: 'Kratky solution', value: '1–1.5 gal', note: 'per lettuce plant, seed to harvest' },
-    { label: 'Kratky air gap', value: 'About 1 inch', note: 'below the lid at the start' },
+    { label: 'Kratky solution', value: '1–1.5 gal', note: 'per lettuce plant (about 4–6 L)' },
+    { label: 'Kratky air gap', value: 'About 1 inch', note: '2.5 cm below the lid at the start' },
     { label: 'DWC oxygen', value: '7–10 ppm', note: '4 ppm is the minimum' },
     { label: 'Solution pH', value: '5.5–6.2', note: 'check it weekly' },
   ]}
@@ -80,103 +100,151 @@ This guide gives the parts, steps and checks for each build, easiest first. If y
 | Question | Answer | Source |
 | --- | --- | --- |
 | Easiest DIY build | Kratky bucket: no pumps or electricity | UF/IFAS HS1488 |
-| Kratky bucket parts | Food-grade 5-gallon bucket and lid, three 2-inch net cups, nutrient solution | UF/IFAS HS1488 |
-| Solution per lettuce plant | 1–1.5 gal from seed to harvest; Kratky's own trials used 3–6 liters (0.8–1.6 gal) per plant | UF/IFAS HS1488; Kratky (University of Hawaii) |
-| Air gap at the start (Kratky) | About 1 inch below the lid | UF/IFAS HS1488 |
+| Kratky bucket parts | Food-grade 5-gallon (19 L) bucket and lid, three 2-inch (5 cm) net cups, nutrient solution | UF/IFAS HS1488 |
+| Solution per lettuce plant | 1–1.5 gal (about 4–6 L) from seed to harvest; Kratky's own trials used 3–6 L (0.8–1.6 gal) | UF/IFAS HS1488; Kratky (University of Hawaii) |
+| Air gap at the start (Kratky) | About 1 inch (2.5 cm) below the lid | UF/IFAS HS1488 |
 | Nutrient strength for Kratky lettuce | EC about 1.25 mS/cm (about 800 ppm on a TDS meter) | UF/IFAS HS1488 |
 | Build for more greens | Aerated DWC tote: covered tank, floating foam board, air pump, air stone and check valve | University of Illinois Extension |
+| Small tote size | About 15–20 in long, 12 in wide and 5–6 in deep (38–51 × 30 × 13–15 cm) | University of Georgia C1315 |
+| DWC bucket for one plant | 5-gallon bucket, 6-inch (15 cm) pot, 1–2 air stones on an aquarium pump | UF/IFAS Volusia County |
 | DWC dissolved oxygen | 7–10 ppm; 4 ppm is the minimum | Virginia Tech SPES-466 |
-| Solution pH | 5.5–6.0 (UF/IFAS) or about 5.8–6.2 (Illinois): keep it within 5.5–6.2 and check it weekly | UF/IFAS HS1488; University of Illinois Extension |
+| Solution pH | Keep it within 5.5–6.2 and check it weekly (sources range from 5.0 to 6.8; see the conflict table) | UF/IFAS HS1488; University of Illinois; Virginia Tech SPES-464 |
 | Build for tomatoes and peppers | Dutch buckets: perlite-filled food-grade buckets on drip, draining back to a reservoir | Oregon State EM 9456; Virginia Tech SPES-466 |
-| Drip rate used in the Virginia Tech trial | Two drip stakes per bucket at 0.5 gal per hour each | Virginia Tech SPES-466 |
-| Light | 6–8 hours a day from a sunny spot or a grow light | University of Illinois Extension |
+| Drip rate in the Virginia Tech trial | Two drip stakes per bucket at 0.5 gal (1.9 L) per hour each | Virginia Tech SPES-466 |
+| Light | 6–8 hours of sun, or a grow light at least 12 hours a day | University of Illinois; University of Georgia C1315 |
 
 ![Three DIY builds compared, easiest first. Kratky bucket: no power; lettuce and short-cycle greens; a 5-gallon food-grade bucket, three 2-inch net cups and 1–1.5 gal of solution per lettuce plant with about 1 inch of air at the start. Aerated DWC tote: an air pump running all the time; lettuce, spinach, kale and herbs; a tank with covered sides, a floating foam board, an air pump, air stone and check valve; 7–10 ppm oxygen. Dutch buckets: a pump on a timer; tomatoes, peppers and cucumbers; perlite-filled buckets with screened outlets and two drip stakes per bucket at 0.5 gal per hour.](/images/guides/diy-hydroponic-builds-compared.svg)
 
 *Start with build 1; move up when you want more plants or fruiting crops. Figures from UF/IFAS HS1488, University of Illinois Extension, Virginia Tech SPES-466 and Oregon State EM 9456.*
+
+## Build it yourself or buy a kit?
+
+Build it yourself if you want to learn how the parts work, reuse containers you already have, or size the system to your space. South Dakota State Extension says simple systems such as Kratky or DWC "can be made with recycled containers" and suit herbs and leafy greens, as long as the containers are opaque and food-safe. A kit saves the drilling and usually bundles a light and timer; our [kit guide](/best/indoor-hydroponic-system-kits/) lists what kits include and what you would still add.
+
+Starting small works. UC Master Gardeners in Orange County offered participants a Kratky starter kit (a container, net cup, growing medium, seeds and instructions); 75% set it up right away and 50% went on to build or buy more systems. A single jar or bucket is enough to learn how pH, nutrient strength and light behave before you build anything bigger.
 
 ## Which build first?
 
 - **Never grown hydroponically?** Build 1. It has the fewest parts, and UF/IFAS says a well-lit Kratky bucket rarely needs pH or nutrient adjustments.
 - **Unreliable power?** Build 1. Nothing in it can switch off.
 - **Want salad every week?** Build 2. A DWC tank holds more plants and keeps a stable temperature, though Oregon State notes it is heavy and must sit on the ground.
-- **Want tomatoes, peppers or cucumbers?** Build 3. Oregon State recommends buckets for long-lived and vining crops because the bigger root zone is more forgiving.
+- **Want one big tomato or pepper on a patio or balcony?** The 5-gallon DWC bucket (build 2b).
+- **Want several tomatoes, peppers or cucumbers?** Build 3. Oregon State recommends buckets for long-lived and vining crops because the bigger root zone is more forgiving.
 
-Leave NFT channels for later. Oregon State gives a minimum 2% slope for the channels and warns that if the power or pump fails, plants can wilt almost at once because the nutrient film stops. That makes NFT a poor first build. If floor space is your limit, a vertical tower is another pump-fed option; our [hydroponic tower guide](/systems/hydroponic-tower-garden/) covers a university DIY design.
+Leave NFT channels for later. Oregon State gives a minimum 2% slope for the channels and warns that if the power or pump fails, plants can wilt almost at once because the nutrient film stops. A [wick system](/systems/wick-hydroponics/) is another no-pump option, and Oklahoma State calls it the simplest design, but it suits small herbs better than lettuce heads. If floor space is your limit, our [hydroponic tower guide](/systems/hydroponic-tower-garden/) covers a university DIY tower.
+
+Not sure what to plant first? The [best hydroponic plants for beginners](/crops/best-hydroponic-plants-for-beginners/) are mostly leafy greens and herbs, which suit builds 1 and 2.
 
 ## Materials that keep a build safe
 
-- **Food-grade containers.** Oregon State specifies food-grade buckets and containers. Do not use anything that has held chemicals.
+- **Food-grade containers.** Oregon State specifies food-grade buckets and containers such as HDPE, and says to avoid containers that held pesticides or paints.
 - **Block the light.** Illinois Extension says to cover the sides of a clear container to prevent algae. Oregon State adds that the raft should cover the tank with no gaps that let light reach the solution.
-- **Plan for the weight.** Water is heavy. Oregon State says a DWC tank must sit on the ground, with its bottom level to within one inch.
+- **Plan for the weight.** Water is heavy. Oregon State says a DWC tank must sit on the ground, with its bottom level to within one inch (2.5 cm).
 - **Make emptying easy.** Oregon State suggests a bulkhead fitting and a valve at the bottom of a DWC tank for draining.
 - **Keep electricity dry.** Keep the air pump outside the tank and fit a check valve in the air line, which Illinois says stops water flowing back. Keep plugs and power strips above and away from any spill path.
-- **Use fresh media in buckets.** Oregon State advises against reusing media between crops.
+- **Use fresh media in buckets.** Oregon State calls reused materials the primary cause of disease and pest spread in home systems.
+
+Net cups, media and pumps each have their own guide: [net pot sizes](/equipment/hydroponic-net-pots/), [growing media](/equipment/hydroponic-growing-media/) and [air pump sizing](/equipment/air-pump-for-dwc-hydroponics/).
 
 ## Build 1: a Kratky lettuce bucket
 
-**Parts:** a food-grade 5-gallon bucket with a lid, three 2-inch net cups, a drill with a 2-inch hole saw, a hydroponic nutrient, a pH test kit or meter, and three lettuce seedlings in starter cubes. Our [Kratky hydroponics guide](/systems/kratky-hydroponics/) explains the air gap and how much solution each plant needs.
+**Parts:** a food-grade 5-gallon (19 L) bucket with a lid, three 2-inch (5 cm) net cups, a drill with a 2-inch hole saw, a hydroponic nutrient, a pH test kit or meter, and three lettuce seedlings in starter cubes. Our [Kratky hydroponics guide](/systems/kratky-hydroponics/) explains the air gap and how much solution each plant needs.
 
 1. **Cut the lid.** Drill three 2-inch holes for the net cups, one plant per cup. Three lettuce plants at 1–1.5 gal each fit a 5-gallon bucket.
 2. **Mix the solution.** Follow your nutrient label. UF/IFAS uses about EC 1.25 mS/cm (roughly 800 ppm on a TDS meter) and a pH of 5.5–6.0. The [mixing guide](/nutrients-water/how-to-mix-hydroponic-nutrients/) and the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) help with the doses.
-3. **Fill it.** Bring the solution up until it reaches about halfway up the net cups, leaving about an inch of air below the lid.
+3. **Fill it.** Bring the solution up until it reaches about halfway up the net cups, leaving about an inch (2.5 cm) of air below the lid.
 4. **Plant.** Set seedlings that are one to three weeks old into the net cups.
-5. **Give it light.** Illinois Extension recommends 6–8 hours a day from a sunny spot or a grow light.
+5. **Give it light.** Illinois Extension recommends 6–8 hours a day from a sunny spot; under a grow light, Georgia Extension uses at least 12 hours. Our [light schedule guide](/equipment/hydroponic-light-schedule/) gives hours by crop.
 6. **Leave the level alone.** The whole crop can grow on the first fill. As the plants drink, the level falls and the roots above it get air, which is how Kratky's non-circulating method works.
 7. **Harvest.** UF/IFAS gives about three to four more weeks after transplanting for its Florida cool-season crop. Indoors, timing depends on your light and temperature.
 
 ## Build 2: an aerated DWC tote
 
-**Parts (University of Illinois Extension):** a container such as an aquarium, tote or bucket; an air stone, air pump and check valve; a foam board; rockwool or coconut coir starter cubes; a hydroponic nutrient; a pH test kit or meter; and a sunny spot or grow light.
+**Parts (University of Illinois Extension):** a container such as an aquarium, tote or bucket; an air stone, air pump and check valve; a foam board; rockwool or coconut coir starter cubes; a hydroponic nutrient; a pH test kit or meter; and a sunny spot or grow light. Georgia Extension's small home garden uses a storage tote about 15–20 in long, 12 in wide and 5–6 in deep (38–51 × 30 × 13–15 cm) and "a small fish tank aerator" with a bubbler stone.
 
-1. **Start seedlings first** in rockwool or coir cubes, so they are ready when the tank is.
+1. **Start seedlings first** in rockwool or coir cubes, so they are ready when the tank is. Our [seedlings guide](/problems/hydroponic-seedlings-dying/) covers what goes wrong at this stage.
 2. **Cover the sides** of a clear container to keep light out and prevent algae.
 3. **Place the tank** on a level floor where it can stay. Fit a drain valve near the bottom if you can (Oregon State).
-4. **Cut the board** to fit loosely so it floats on the solution, then cut holes for the cubes or net cups.
+4. **Cut the board or lid.** A board cut to fit loosely floats on the solution (Illinois); in a tote, Georgia cuts holes in the lid instead, slightly smaller than the lip of the net pots, plus a small hole for the air tube.
 5. **Connect the air.** Air stone, tubing, check valve, then pump. The stone goes on the bottom of the tank; the pump stays outside.
-6. **Fill and mix.** Fill the tank with water and mix in a pre-formulated hydroponic nutrient. Illinois advises against fertilizers made for soil.
-7. **Start the air and float the board.** Turn the pump on, float the board, and push each cube in so its bottom reaches the solution.
-8. **Run the air all the time.** Virginia Tech keeps dissolved oxygen at 7–10 ppm, with 4 ppm as the minimum. Few home growers measure it, so the practical rule is to keep the air stone running and check it bubbles evenly. Check pH weekly and keep it around 5.8–6.2 (Illinois).
+6. **Fill and mix.** Fill the tank with water and mix in a pre-formulated hydroponic nutrient. Illinois advises against fertilizers made for soil; Georgia says to start at the lightest label rate.
+7. **Start the air and plant.** The bottom of each cube or net pot should touch the solution (Illinois, Georgia).
+8. **Run the air all the time.** Georgia says aerators "should operate continuously". Virginia Tech keeps dissolved oxygen at 7–10 ppm, with 4 ppm as the minimum. Few home growers measure it, so the practical check is an evenly bubbling stone. Test pH weekly and keep it within 5.5–6.2.
 
 ![A labeled cross-section of a DIY deep water culture tank: a foam board cut to fit loosely so it floats, seedling cubes whose bottoms reach the solution, sides covered to block light, an air stone on the bottom feeding 7–10 ppm oxygen, an air line running over the rim to a pump outside the tank with a check valve in the line, a drain valve near the bottom, a level floor, and a weekly pH check at 5.8–6.2.](/images/guides/diy-dwc-tote-build.svg)
 
 *How the DWC parts fit together. Parts from University of Illinois Extension and Oregon State EM 9455; oxygen target from Virginia Tech SPES-466.*
 
-**A one-plant variation for a tomato.** UF/IFAS Volusia County Extension publishes a single-plant DWC bucket: a 5-gallon bucket with a 6-inch pot set into a 6-inch hole in the lid, a four-leg tomato cage pushed through four ¼-inch holes, and a 1-inch side hole for the air tube and for topping up. An aquarium pump drives one or two air stones. The author notes that roots can stay submerged as long as the solution is well oxygenated. It works, but Virginia Tech's trial got higher tomato yields from media systems, which is why build 3 is the main recommendation for fruiting crops. The [deep water culture guide](/systems/deep-water-culture-hydroponics/) covers DWC in more depth.
+## Build 2b: a 5-gallon DWC bucket (one plant)
+
+This is the classic DIY DWC build, published by UF/IFAS Volusia County Extension for long-term crops such as tomatoes, peppers, eggplant and cucumbers.
+
+**Parts:** a 5-gallon (19 L) bucket with a lid, a pot of about 6 inches (15 cm), a four-leg tomato cage, an aquarium air pump, air tubing and one or two air stones, long-fibered sphagnum moss and an inert media such as clay pellets, perlite or gravel. **Tools:** a jigsaw, a ¼-inch drill bit and a 1-inch hole saw.
+
+1. **Cut the lid.** Mark and cut a 6-inch (15 cm) hole for the pot, and a smaller hole of 1 inch (2.5 cm) or more to the side for the air tube and for topping up.
+2. **Fit the cage.** Drill four ¼-inch (6 mm) holes and push the cage legs through so they touch the bottom of the bucket.
+3. **Add the air.** Attach one or two air stones to the tubing, drop them to the bottom, and run the line out through the small lid hole to the pump. A check valve in the line (Illinois) keeps water out of the pump.
+4. **Mix the solution.** Volusia's recipe is 2 teaspoons of 20-20-20 water-soluble fertilizer with minor elements plus 1 teaspoon of Epsom salt per gallon (3.8 L). A complete hydroponic nutrient dosed by its label also works. Check the pH; Volusia gives no target, so use 5.5–6.2.
+5. **Plant.** Put 1–2 inches (2.5–5 cm) of sphagnum moss in the pot, then about an inch of media, and set the transplant in.
+6. **Top up.** Keep a 1-gallon jug of mixed solution ready and add it whenever the level drops.
+
+Volusia notes that roots can stay submerged as long as the solution is well oxygenated, so the pump runs all the time. Virginia Tech's trial got higher tomato yields from media systems than from DWC, which is why build 3 is the main pick for several fruiting plants. The [deep water culture guide](/systems/deep-water-culture-hydroponics/) covers depth, oxygen and spacing in more detail.
+
+![Five steps to build a 5-gallon DWC bucket: cut a 6-inch (15 cm) hole for the pot and a 1-inch (2.5 cm) hole beside it for air; drill quarter-inch (6 mm) holes so the tomato cage legs touch the bottom; put one or two air stones on the bottom with an aquarium pump outside; mix 2 teaspoons of 20-20-20 with minor elements and 1 teaspoon of Epsom salt per gallon; plant, and keep a 1-gallon jug of solution for top-ups.](/images/guides/diy-dwc-bucket-build-steps.svg)
+
+*The one-plant DWC bucket, step by step. Dimensions and recipe from UF/IFAS Extension Volusia County; the check valve is from University of Illinois Extension.*
 
 ## Build 3: Dutch buckets for tomatoes and peppers
 
-**Parts (Oregon State EM 9456):** food-grade buckets, perlite or a similar media, drip lines with a screen on each bucket outlet, a reservoir, a pump and a timer.
+**Parts (Oregon State EM 9456):** food-grade buckets, perlite or a similar media, drip lines with a screen on each bucket outlet, a reservoir, a [water pump](/equipment/hydroponic-water-pumps/) and a timer.
 
 1. **Set out the buckets** on a frame or shelf above the reservoir, so the drain line from each bucket can run back to it.
 2. **Screen each outlet** so media cannot wash into the drain and clog it (Oregon State).
-3. **Fill with fresh perlite** or similar media. Do not reuse media from an earlier crop.
-4. **Run the drip line.** Virginia Tech's trial used two drip stakes per bucket, each delivering 0.5 gal per hour.
+3. **Fill with fresh perlite** or similar media. Oregon State says porous media plus drip supply oxygen without extra aeration equipment.
+4. **Run the drip line.** Virginia Tech's trial used two drip stakes per bucket, each delivering 0.5 gal (1.9 L) per hour.
 5. **Set the timer.** The sources here do not give a home timer schedule. Start with your drip kit maker's setting and adjust so the media never dries out.
 6. **Plant and support.** Set a transplant in each bucket and give it a stake or cage, because fruiting crops need support as well as root room (Virginia Tech).
 
-Oregon State describes systems that scale "from a four-bucket system to a 16-bucket system", so a few buckets is a sensible first build. For drip timing, drain fraction and media, see the [Dutch bucket hydroponics guide](/systems/dutch-bucket-hydroponics/); for crop targets, see [hydroponic tomatoes](/crops/hydroponic-tomatoes/).
+Oregon State describes systems that scale "from a four-bucket system to a 16-bucket system", so a few buckets is a sensible first build. For drip timing, drain fraction and media, see the [Dutch bucket hydroponics guide](/systems/dutch-bucket-hydroponics/); for crop targets, see [hydroponic tomatoes](/crops/hydroponic-tomatoes/). South Dakota State allows at least 4 gallons (15 L) of solution per tomato or pepper; our [reservoir size guide](/equipment/hydroponic-reservoir-size/) sizes the tank.
+
+## Where the sources disagree
+
+Home-scale extension guides do not agree on every number. Here is where they differ and what this guide recommends.
+
+| Figure | What the sources say | Our reading |
+| --- | --- | --- |
+| Solution pH | UF/IFAS 5.5–6.0; Illinois 5.8–6.2; Virginia Tech 5.5–6.2; South Dakota State 5.5–6.5; Oklahoma State 5.0–6.0; Georgia 6.2–6.8 | 5.5–6.2, where most ranges overlap. Georgia's range is the outlier. |
+| Solution per lettuce | UF/IFAS 1–1.5 gal; Kratky 3–6 L (0.8–1.6 gal); South Dakota State 1 gal | Allow 1–1.5 gal (4–6 L) in a Kratky bucket so it does not run dry. |
+| Dissolved oxygen | Virginia Tech 7–10 ppm, 4 ppm minimum; South Dakota State above 5–8 mg/L | Run the air nonstop; both agree low oxygen invites root rot. |
+| Full solution change | Georgia every 3–4 weeks; South Dakota State every 1–2 weeks (weekly for small systems) | Every 1–2 weeks for small aerated tanks; Kratky buckets are not changed. |
+| Light | Illinois 6–8 h of sun; Georgia at least 12 h under lights; South Dakota State 12–16 h for leafy greens | 12–16 h under a grow light, the range where the indoor-light sources overlap. |
+
+![Hydroponic pH ranges from six extension sources on a scale from 5.0 to 7.0: UF/IFAS 5.5–6.0, University of Illinois 5.8–6.2, Virginia Tech 5.5–6.2, South Dakota State 5.5–6.5, Oklahoma State 5.0–6.0 and University of Georgia 6.2–6.8. A shaded band marks 5.5–6.2, the range this guide recommends, where most sources overlap.](/images/guides/diy-hydroponics-ph-range-by-source.svg)
+
+*Most pH ranges overlap between 5.5 and 6.2; Georgia's Circular 1315 sits higher. Sources: UF/IFAS HS1488, University of Illinois, Virginia Tech SPES-464, South Dakota State P-00337, Oklahoma State HLA-6442, University of Georgia C1315.*
 
 ## Your first month: the checks that matter
 
 | Check | How often | Why | Source |
 | --- | --- | --- | --- |
-| pH | Weekly | Keep it within 5.5–6.2 | University of Illinois Extension; UF/IFAS HS1488 |
+| pH | Weekly | Keep it within 5.5–6.2 | University of Illinois; UF/IFAS HS1488 |
 | Root start | Before transplanting | Gently lift a cube to see roots coming through | University of Illinois Extension |
 | Air pump and air stone (DWC) | Every check | Roots need oxygen; 4 ppm is the minimum | Oregon State EM 9455; Virginia Tech SPES-466 |
-| Light leaks and algae | Weekly | Green growth means light is reaching the solution | University of Illinois Extension; Oregon State EM 9455 |
+| Light leaks and algae | Weekly | Green growth means light is reaching the solution | University of Illinois; Oregon State EM 9455 |
 | Drip outlets (Dutch buckets) | Every check | Clogged outlets leave plants dry | Oregon State EM 9456 |
-| Kratky solution level | Every few days | It should fall as plants drink; the first fill can carry the whole crop | UF/IFAS HS1488 |
+| Solution level | Every few days | Kratky: it should fall; DWC: top up with mixed solution | UF/IFAS HS1488; UF/IFAS Volusia County |
+| Air temperature | Daily at first | Most hydroponic plants grow best at 65–75 °F (18–24 °C) | University of Georgia C1315 |
 
-For crop-specific pH and nutrient strength, use the [pH and EC target table](/tools/ph-ec-targets/).
+For crop-specific pH and nutrient strength, use the [pH and EC target table](/tools/ph-ec-targets/). For when to drain and refill, see [how often to change hydroponic water](/nutrients-water/how-often-change-hydroponic-water/), and for the water itself, [reservoir temperature](/nutrients-water/hydroponic-reservoir-temperature/).
 
 ## Troubleshooting a DIY build
 
 | Problem | Likely cause | What to do | Source |
 | --- | --- | --- | --- |
-| Green slime on the tank walls or board | Light reaching the solution | Cover the sides; close gaps around the board | University of Illinois Extension; Oregon State EM 9455 |
+| Green slime on the tank walls or board | Light reaching the solution | Cover the sides; close gaps; see our [algae guide](/problems/algae-in-hydroponic-system/) | University of Illinois; Oregon State EM 9455 |
 | Water backing up the air line | No check valve | Fit a check valve and keep the pump outside the tank | University of Illinois Extension |
-| Brown, slimy roots in DWC | Too little oxygen | Keep the air running; check the stone; Virginia Tech's target is 7–10 ppm | Virginia Tech SPES-466; Oregon State EM 9455 |
+| Brown, slimy or smelly roots in DWC | Too little oxygen | Keep the air running; check the stone; see the [root rot guide](/problems/hydroponic-root-rot/) | Virginia Tech SPES-466; South Dakota State P-00337 |
+| pH off after a refill | New water not adjusted | Adjust after every change in small steps, since a little pH up or down goes a long way; see [pH too high](/problems/hydroponic-ph-too-high/) | University of Georgia C1315 |
 | Seedling wilts after transplant | Cube not reaching the solution | Push the cube down so its bottom touches the solution | University of Illinois Extension |
 | Kratky bucket runs dry before harvest | Too many plants for the volume | Allow 1–1.5 gal per lettuce plant | UF/IFAS HS1488 |
 | Some Dutch buckets dry, others wet | Clogged drip lines or media in outlets | Clean the lines; screen every outlet | Oregon State EM 9456 |
@@ -186,15 +254,19 @@ For crop-specific pH and nutrient strength, use the [pH and EC target table](/to
 
 ### What is the easiest DIY hydroponic system?
 
-A Kratky bucket. UF/IFAS calls it "set it and forget it": no pumps, no electricity, and in good light it rarely needs adjusting. Oklahoma State calls the wick system the simplest design overall, but the sources here give little crop guidance for it.
+A Kratky bucket. UF/IFAS calls it "set it and forget it": no pumps, no electricity, and in good light it rarely needs adjusting. Oklahoma State calls the wick system the simplest design overall; our [wick guide](/systems/wick-hydroponics/) covers which crops suit it.
+
+### How do I build a DIY DWC bucket?
+
+Cut a 6-inch (15 cm) hole in a 5-gallon bucket lid for the pot and a 1-inch hole beside it for the air line, put one or two air stones on the bottom with an aquarium pump outside, fill with nutrient solution and keep the air running (UF/IFAS Volusia County). It holds one large plant.
 
 ### Do I need an air pump?
 
-Not for a Kratky bucket, because the falling solution level leaves air for the roots. A DWC tank does need one, running all the time, with an air stone and a check valve.
+Not for a Kratky bucket, because the falling solution level leaves air for the roots. A DWC tote or bucket does need one, running all the time, with an air stone and a check valve.
 
 ### What container can I use?
 
-A food-grade bucket or tote with a lid (Oregon State). Clear containers work if you cover the sides to keep out light (Illinois). Avoid anything that has held chemicals.
+A food-grade bucket or tote with a lid (Oregon State). Clear containers work if you cover the sides to keep out light (Illinois). Avoid anything that has held pesticides or paints.
 
 ### How many plants fit in a 5-gallon bucket?
 
@@ -206,6 +278,6 @@ Yes, but not as a first build. Oregon State gives a minimum 2% channel slope, an
 
 ### Which nutrients should I use?
 
-A complete, pre-formulated hydroponic nutrient, not a fertilizer made for soil (Illinois). Dose it by the label and check the result with an EC or TDS meter. The [hydroponic nutrients guide](/nutrients-water/hydroponic-nutrients/) and the [hydroponic lettuce guide](/crops/hydroponic-lettuce/) give the crop targets.
+A complete, pre-formulated hydroponic nutrient, not a fertilizer made for soil (Illinois), started at the lightest label rate (Georgia). Check the result with an EC or TDS meter. The [hydroponic nutrients guide](/nutrients-water/hydroponic-nutrients/) and the [hydroponic lettuce guide](/crops/hydroponic-lettuce/) give the crop targets.
 
 *Figures in this guide come from the university and extension sources listed below. Home builds vary, so treat them as starting points and check your own system as it grows. HydroRigor has not built and timed these designs itself for this guide.*
