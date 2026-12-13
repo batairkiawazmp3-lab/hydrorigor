@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 940" width="640" height="940" role="img" aria-labelledby="t d">
+  <title id="t">How a hydroponic tower works in four steps</title>
+  <desc id="d">Step 1: a submersible pump in the tank, switched by a timer, lifts nutrient solution up a pipe to the top of the tower; Oklahoma State's build uses a 400 gallon-per-hour pump. Step 2: the top cap spreads the solution through about 10 holes. Step 3: the solution trickles down inside the column past the roots of plants in staggered net pots. Step 4: it drains back into the tank and is pumped up again. If the pump stops, the roots stop getting water.</desc>
+  <rect width="640" height="940" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How a tower works</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">One closed loop, four steps</text>
+
+    <rect x="20" y="120" width="600" height="160" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="170" r="28" fill="#2E8B63"/>
+    <text x="70" y="180" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="118" y="166" font-size="26" font-weight="800" fill="#0E1A14">Pump lifts solution</text>
+    <text x="118" y="206" font-size="22" fill="#3F5248">From the tank up a pipe</text>
+    <text x="118" y="240" font-size="22" fill="#3F5248">400 gal/hr pump, on a timer</text>
+
+    <path d="M320 284 L320 306" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 302 L320 320 L332 302 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="324" width="600" height="140" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="374" r="28" fill="#2E8B63"/>
+    <text x="70" y="384" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="118" y="370" font-size="26" font-weight="800" fill="#0E1A14">Top cap spreads it</text>
+    <text x="118" y="410" font-size="22" fill="#3F5248">About 10 holes in the top</text>
+
+    <path d="M320 468 L320 490" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 486 L320 504 L332 486 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="508" width="600" height="160" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="558" r="28" fill="#2E8B63"/>
+    <text x="70" y="568" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="118" y="554" font-size="26" font-weight="800" fill="#0E1A14">Trickles past roots</text>
+    <text x="118" y="594" font-size="22" fill="#3F5248">Down inside the column</text>
+    <text x="118" y="628" font-size="22" fill="#3F5248">Net pots staggered</text>
+
+    <path d="M320 672 L320 694" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 690 L320 708 L332 690 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="712" width="600" height="140" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="762" r="28" fill="#2E8B63"/>
+    <text x="70" y="772" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="118" y="758" font-size="26" font-weight="800" fill="#0E1A14">Drains to the tank</text>
+    <text x="118" y="798" font-size="22" fill="#3F5248">Then pumped up again</text>
+
+    <rect x="20" y="872" width="600" height="52" rx="10" fill="#FCEFE3" stroke="#E7B98C" stroke-width="2"/>
+    <text x="40" y="906" font-size="21" font-weight="700" fill="#7A3E12">Pump off = roots dry. Plan for outages.</text>
+  </g>
+</svg>
