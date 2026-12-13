@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-labelledby="t d">
+  <title id="t">Light and lettuce weight fall from the top of a tower to the base</title>
+  <desc id="d">In Touliatos and colleagues' 2016 lettuce study, with lamps above the towers, light (PPFD) was 491 micromoles per square meter per second at the top of the column and 134 at the base, and the bottom layer produced 43 percent less shoot fresh weight than the top layer. Even so, the towers gave 13.8 times more lettuce per square meter of floor than horizontal hydroponics.</desc>
+  <rect width="640" height="760" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Light falls down a tower</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Lettuce towers, lamps above (2016 study)</text>
+
+    <text x="20" y="150" font-size="22" font-weight="700" fill="#0E1A14">Light (PPFD, µmol/m²/s)</text>
+    <text x="20" y="200" font-size="22" fill="#3F5248">Top</text>
+    <rect x="110" y="176" width="410" height="36" rx="6" fill="#E3A51C"/>
+    <text x="530" y="202" font-size="22" font-weight="800" fill="#0E1A14">491</text>
+    <text x="20" y="258" font-size="22" fill="#3F5248">Base</text>
+    <rect x="110" y="234" width="112" height="36" rx="6" fill="#E3A51C" fill-opacity="0.55"/>
+    <text x="232" y="260" font-size="22" font-weight="800" fill="#0E1A14">134</text>
+
+    <text x="20" y="340" font-size="22" font-weight="700" fill="#0E1A14">Lettuce fresh weight</text>
+    <text x="20" y="390" font-size="22" fill="#3F5248">Top</text>
+    <rect x="110" y="366" width="410" height="36" rx="6" fill="#2E8B63"/>
+    <text x="530" y="392" font-size="22" font-weight="800" fill="#0E1A14">100%</text>
+    <text x="20" y="448" font-size="22" fill="#3F5248">Base</text>
+    <rect x="110" y="424" width="234" height="36" rx="6" fill="#2E8B63" fill-opacity="0.55"/>
+    <text x="354" y="450" font-size="22" font-weight="800" fill="#0E1A14">43% less</text>
+
+    <rect x="20" y="510" width="600" height="220" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="556" font-size="22" font-weight="700" fill="#3F5248">Per square meter of floor</text>
+    <text x="44" y="620" font-size="44" font-weight="800" fill="#2E8B63">13.8×</text>
+    <text x="44" y="664" font-size="22" fill="#0E1A14">more lettuce than</text>
+    <text x="44" y="698" font-size="22" fill="#0E1A14">horizontal hydroponics</text>
+  </g>
+</svg>

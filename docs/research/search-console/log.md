@@ -37,6 +37,7 @@ Figures are copied from Search Console (web search, last 28 days unless noted); 
 
 | Shipped | Page | Change | Check after |
 | --- | --- | --- | --- |
+| 2026-12-13 | /systems/hydroponic-tower-garden/ | Strengthening pass (title kept; "what is a tower garden" and how-it-works answer first, four-step diagram, hydroponic vs aeroponic towers, pump-timing conflict table, top-to-base light chart, 3 new inbound links from water pumps, NFT and light schedule guides); before: 65 impressions, position 45.6 (Nov 12–Dec 9) | 2026-12-27 |
 | 2026-12-12 | /crops/hydroponic-spinach/ | Strengthening pass (title kept; "Yes, spinach grows well in hydroponics" answer first, water spinach section for "hydroponic water spinach", 3 new inbound links from kale, reservoir temperature and light schedule guides); before: 121 impressions, position 42.9 (Nov 12–Dec 9) | 2026-12-26 |
 | 2026-12-12 | /nutrients-water/hydroponic-nutrients-for-tomatoes/ | Second strengthening pass (title "Hydroponic Nutrients for Tomatoes: Best Fertilizer & Rates", fertilizer and grams per gallon first, per-gallon-by-stage table and chart, pH/EC section cut to a summary linking the tomato pH and EC guide); before: 76 impressions, position 40.4 (Nov 12–Dec 9) | 2026-12-26 |
 | 2026-12-10 | /best/hydroponic-nutrients-for-home-growers/ | Strengthening pass (#189: title "Best Hydroponic Nutrients: Solution by Crop, Dry & Organic", nutrient to buy named first, one-, two- or three-part solution section); before: 39 impressions, position 19.9 (Nov 10–Dec 7) | 2026-12-24 |

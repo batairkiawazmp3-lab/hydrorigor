@@ -193,7 +193,7 @@ below are report rows that match each topic; the page they land on is not confir
         45.1 and similar, 102 impressions in all) that say nothing about intent; the readable ones are
         "hydroponic spinach" 1 at 69.0, "spinach in hydroponics" 1 at 69.0, "spinach hydroponic" 1 at 73.0 and
         "hydroponic water spinach" 1 at 63.0. Sharpen the direct answer for "hydroponic spinach" and add links.
-36. [ ] `/systems/hydroponic-tower-garden/` — strengthening pass (published 2026-11-07, never strengthened).
+36. [x] `/systems/hydroponic-tower-garden/` — strengthening pass done 2026-12-13 (title kept; first sentence defines a hydroponic tower garden and how it works; new "What is a tower garden?" section (hydroponic trickle vs aeroponic towers, UF/IFAS 2019) and a four-step "How does a hydroponic tower work?" section with a step diagram; pump-timing source-conflict table (Oklahoma State continuous vs Touliatos 1 min/hour vs Georgia 3 on/12 off); Touliatos 2016 full text re-read (PPFD 491 to 134 top to base, 43% less fresh weight at the base, 13.8× yield per floor area) with a new light chart; Georgia 2025 tower vs DWC result; metric units; 13 new outbound and 3 new inbound links). Was: strengthening pass (published 2026-11-07, never strengthened).
         65 impressions at 45.6, rising (55 on Dec 9). Queries: "hydroponic tower garden" 5 at 37.6, "hydro garden
         tower" 5 at 38.8, "tower garden" 4 at 46.0, "hydroponic tower" 2 at 39.0, "hydroponic garden tower" 2 at
         46.5, "how does a hydroponic tower work" 1 at 74.0. Lead with what a tower garden is and how it works.
