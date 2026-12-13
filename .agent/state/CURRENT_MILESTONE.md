@@ -197,7 +197,7 @@ below are report rows that match each topic; the page they land on is not confir
         65 impressions at 45.6, rising (55 on Dec 9). Queries: "hydroponic tower garden" 5 at 37.6, "hydro garden
         tower" 5 at 38.8, "tower garden" 4 at 46.0, "hydroponic tower" 2 at 39.0, "hydroponic garden tower" 2 at
         46.5, "how does a hydroponic tower work" 1 at 74.0. Lead with what a tower garden is and how it works.
-37. [ ] `/systems/diy-hydroponic-system-for-beginners/` — strengthening pass (rebuilt 2026-11-06). 23 impressions
+37. [x] `/systems/diy-hydroponic-system-for-beginners/` — strengthening pass done 2026-12-13 (afternoon run; title kept: first sentence answers how to build a DIY system as a beginner with sizes, solution per plant, EC and pH; new "Build it yourself or buy a kit?" section pointing buyers to the beginner-systems and kits guides so the two pages split build vs buy; new "Build 2b: a 5-gallon DWC bucket" section for "diy dwc hydroponics" (UF/IFAS Volusia re-read) with a step diagram; Georgia C1315 small tote build re-read; pH source-conflict table and chart (5.0–6.8 across six sources); metric units; 17 new outbound and 2 new inbound links). Was: strengthening pass (rebuilt 2026-11-06). 23 impressions
         at 29.1, the closest of these to page 2. Beginner and DIY queries: "diy hydroponics for beginners" 1 at
         71.0, "diy dwc hydroponics" 1 at 48.0; check which beginner queries it shares with
         `/best/hydroponic-systems-for-beginners/` and keep the two intents distinct (build it yourself vs what to buy).

@@ -761,9 +761,9 @@ export const m06EditorialSources = [
     title: 'Hydroponic Gardening for the Homeowner and Small Grower',
     publisher: 'University of Georgia Cooperative Extension',
     url: 'https://extension.uga.edu/publications/detail.html?number=C1315&title=hydroponic-gardening-for-the-homeowner-and-small-grower',
-    accessedDate: '2026-09-12',
+    accessedDate: '2026-12-13',
     sourceType: 'university-extension',
-    locator: 'Home-system essentials, active/passive systems, and small DIY garden',
+    locator: 'Home-system essentials, active/passive systems, and small DIY garden; re-read 2026-12-13 (Circular 1315, B. Westerfield and W. Ottinger, published January 28, 2025; the extension.uga.edu URL redirects to fieldreport.caes.uga.edu/publications/C1315/): Hydroponics on a Small Scale: adjust water pH to 6.2–6.8; start with the lightest label fertilizer rate; small gardens probably need fertility added every 1–2 weeks; completely change the water every 3–4 weeks to prevent algae buildup, adjusting pH after each change; How to Build a Small Hydroponic Home Garden: storage container about 15–20 in long, 12 in wide and 5–6 in deep; holes slightly smaller than the lip of the net pots; a small hole for the aerator tube; one rockwool cube per net pot; fill to the depth where water touches the bottom of the net pots; a small fish tank aerator with a bubbler stone suffices and aerators should operate continuously; artificial light at least 12 hr a day, light 3–4 in above the container at first, raised as seedlings grow; Troubleshooting: most hydroponic plants grow best at air 65–75 °F. No EC or ppm, hole diameters, air-pump size, spacing, plant count or days to harvest',
   },
   {
     id: 'unh-home-hydroponics',
@@ -1373,9 +1373,9 @@ export const m06EditorialSources = [
     title: 'Making Your Own, Inexpensive Hydroponic Bucket (Deep Water Culture)',
     publisher: 'UF/IFAS Extension Volusia County (J. Sewards)',
     url: 'https://www.volusia.org/core/fileparse.php/4461/urlt/making-your-own-hydroponic-bucket.pdf',
-    accessedDate: '2026-11-06',
+    accessedDate: '2026-12-13',
     sourceType: 'university-extension',
-    locator: 'One-plant 5-gallon DWC bucket: 6-inch pot in a 6-inch lid hole, four 1/4-inch holes for a tomato cage, a 1-inch side hole for the air tube and topping up; aquarium pump with one or two air stones; roots can stay submerged if the solution is well oxygenated; suited to long-term crops such as tomatoes, peppers and cucumbers',
+    locator: 'One-plant 5-gallon DWC bucket: 6-inch pot in a 6-inch lid hole, four 1/4-inch holes for a tomato cage, a 1-inch hole in the lid beside it for the air tube and topping up; aquarium pump with one or two air stones; roots can stay submerged if the solution is well oxygenated; suited to long-term crops such as tomatoes, peppers and cucumbers; re-read 2026-12-13 (no date or number on the PDF): tools ¼-inch drill bit, 1-inch hole saw, jigsaw; smaller lid hole 1 inch or more; tomato cage legs touch the bucket bottom; 1–2 inches of long-fibered sphagnum moss in the pot, then about 1 inch of inert media (pine bark, gravel, clay pellets, perlite); nutrient solution 2 teaspoons per gallon of 20-20-20 water-soluble fertilizer with minor elements plus 1 teaspoon per gallon of Epsom salt (magnesium sulfate); keep a 1-gallon jug of solution to top up the bucket; long-term crops tomatoes, peppers, eggplant, cucumbers, squash, beans. No pH, EC, temperature, light or change interval',
   },
   {
     id: 'ifas-hydroponic-tomato-formulation',

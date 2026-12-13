@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1010" width="640" height="1010" role="img" aria-labelledby="t d">
+  <title id="t">How to build a 5-gallon DWC bucket in five steps</title>
+  <desc id="d">Step 1: cut a 6-inch (15 cm) hole in the lid for the pot and a 1-inch (2.5 cm) hole beside it for the air tube and top-ups. Step 2: drill quarter-inch (6 mm) holes for the tomato cage legs, which touch the bucket bottom. Step 3: put one or two air stones on the bottom, run by an aquarium pump outside the bucket. Step 4: mix 2 teaspoons of 20-20-20 fertilizer with minor elements and 1 teaspoon of Epsom salt per gallon (3.8 L). Step 5: line the pot with 1 to 2 inches of long-fibered sphagnum moss and about 1 inch of media, plant, and keep a 1-gallon jug of solution for top-ups. Source: UF/IFAS Extension Volusia County.</desc>
+  <rect width="640" height="1010" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">DIY DWC bucket</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">One plant, one 5-gal (19 L) bucket</text>
+
+    <rect x="20" y="116" width="600" height="150" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="166" r="28" fill="#2E8B63"/>
+    <text x="70" y="176" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="118" y="162" font-size="26" font-weight="800" fill="#0E1A14">Cut the lid</text>
+    <text x="118" y="200" font-size="22" fill="#3F5248">6 in (15 cm) hole for the pot</text>
+    <text x="118" y="234" font-size="22" fill="#3F5248">1 in (2.5 cm) hole beside it for air</text>
+
+    <path d="M320 268 L320 286" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 282 L320 300 L332 282 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="304" width="600" height="150" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="354" r="28" fill="#2E8B63"/>
+    <text x="70" y="364" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="118" y="350" font-size="26" font-weight="800" fill="#0E1A14">Fit the cage</text>
+    <text x="118" y="388" font-size="22" fill="#3F5248">¼ in (6 mm) holes for the legs</text>
+    <text x="118" y="422" font-size="22" fill="#3F5248">Legs touch the bucket bottom</text>
+
+    <path d="M320 456 L320 474" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 470 L320 488 L332 470 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="492" width="600" height="150" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="542" r="28" fill="#2E8B63"/>
+    <text x="70" y="552" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="118" y="538" font-size="26" font-weight="800" fill="#0E1A14">Add the air</text>
+    <text x="118" y="576" font-size="22" fill="#3F5248">1–2 air stones on the bottom</text>
+    <text x="118" y="610" font-size="22" fill="#3F5248">Aquarium pump outside</text>
+
+    <path d="M320 644 L320 662" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 658 L320 676 L332 658 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="680" width="600" height="150" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="730" r="28" fill="#2E8B63"/>
+    <text x="70" y="740" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="118" y="726" font-size="26" font-weight="800" fill="#0E1A14">Mix per gallon</text>
+    <text x="118" y="764" font-size="22" fill="#3F5248">2 tsp 20-20-20 with minors</text>
+    <text x="118" y="798" font-size="22" fill="#3F5248">1 tsp Epsom salt</text>
+
+    <path d="M320 832 L320 850" stroke="#2E8B63" stroke-width="6" fill="none"/>
+    <path d="M308 846 L320 864 L332 846 Z" fill="#2E8B63"/>
+
+    <rect x="20" y="868" width="600" height="122" rx="12" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="70" cy="918" r="28" fill="#2E8B63"/>
+    <text x="70" y="928" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="118" y="914" font-size="26" font-weight="800" fill="#0E1A14">Plant and top up</text>
+    <text x="118" y="952" font-size="22" fill="#3F5248">Keep a 1-gal jug of solution</text>
+  </g>
+</svg>
