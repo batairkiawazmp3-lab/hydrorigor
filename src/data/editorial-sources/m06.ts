@@ -3015,6 +3015,24 @@ export const m06EditorialSources = [
     sourceType: 'government',
     locator: 'PMC6754077 read 2026-12-11 through a fetch tool (verbatim to before the fruit-yield results, which were not used). Abstract: "lighting longer than 18 h causes leaf injury in tomato characterized by interveinal chlorosis"; "yield is no longer increased with further photoperiod extension in tomatoes". Methods Table 1: 12 h red 200 + blue 50 µmol/m²/s vs continuous light with red 200 by day and blue 50 at night, both DLI 10.8 mol/m²/day; the night was not dark. Intro: in lettuce, low-irradiance continuous light has been shown to increase growth (citing Kitaya 1998, Ohtake 2018). Research lighting; not a home recommendation',
   },
+  {
+    id: 'nist-hb44-appendix-c-2026',
+    title: 'Handbook 44 (2026), Appendix C: General Tables of Units of Measurement',
+    publisher: 'National Institute of Standards and Technology (NIST), doi 10.6028/NIST.HB.44-2026',
+    url: 'https://www.nist.gov/document/2026-nist-handbook-44-appendix-c',
+    accessedDate: '2026-12-14',
+    sourceType: 'government',
+    locator: 'PDF read 2026-12-14 through a fetch tool. Section 2, Units of Liquid Volume (p. C-6): "4 quarts = 1 gallon (gal) = 231 cubic inches"; apothecaries table: gallon "= 128 fluid ounces". Section 4, Units of Capacity or Volume, Liquid Volume Measure (p. C-16): "1 gallon (gal)" = 3 785.411 784 mL = 3.785 411 784 L; "1 fluid ounce (fl oz)" = 29.573 53 mL. Section 5, Tables of Equivalents (p. C-26; pages C-19 to C-28 came back only as a fetch-tool summary): "1 teaspoon, measuring" = "1/3 tablespoon (exactly)", about 5 mL; the equivalents of the imprecise units tablespoon and teaspoon are rounded to the nearest milliliter (p. C-21). 768 teaspoons per gallon is HydroRigor arithmetic (128 fl oz x 2 tbsp x 3 tsp), not stated in the handbook',
+  },
+  {
+    id: 'nist-metric-kitchen-equivalencies',
+    title: 'Metric Kitchen: Cooking Measurement Equivalencies',
+    publisher: 'NIST Office of Weights and Measures (created March 14, 2023; updated April 29, 2026)',
+    url: 'https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies',
+    accessedDate: '2026-12-14',
+    sourceType: 'government',
+    locator: 'Web page read 2026-12-14 through a fetch tool. Table "Metric | US Customary" (approximate equivalents): 1.25 mL = 1/4 teaspoon; 2.5 mL = 1/2 teaspoon; 5 mL = 1 teaspoon; 15 mL = 1 tablespoon (1/2 fluid ounce); 30 mL = 1 fluid ounce; 3.84 L = 1 gallon (4 quarts, 128 fluid ounces, 16 cups)',
+  },
 ] as const satisfies readonly M06EditorialSource[];
 
 export const m06EditorialSourceById = new Map(

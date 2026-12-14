@@ -113,6 +113,19 @@ test('nutrient calculator validates and produces the independent known answer', 
   await expect(page.getByRole('status')).toContainText(/positive finite number/i);
 });
 
+test('nutrient calculator scales three powder parts at half strength', async ({ page }) => {
+  await page.goto('/tools/nutrient-mixing-calculator/');
+  await page.getByLabel('Volume', { exact: true }).fill('5');
+  await page.getByLabel('Volume unit').selectOption('us-gallons');
+  await page.getByLabel('Dose printed on the label').fill('2.4');
+  await page.getByLabel('Label dose unit').selectOption('g-per-us-gallon');
+  await page.getByLabel('Second part, same unit').fill('1.5');
+  await page.getByLabel('Third part, same unit').fill('2.4');
+  await page.getByLabel('Percent of the label dose').fill('50');
+  await page.getByRole('button', { name: 'Scale label dose' }).click();
+  await expect(page.getByRole('status')).toContainText('part 1, 6 g; part 2, 3.75 g; part 3, 6 g');
+});
+
 for (const route of retiredRoutes) {
   test(`${route} retains honest 404 behavior`, async ({ page }) => {
     const response = await page.goto(route);

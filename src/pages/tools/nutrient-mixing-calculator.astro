@@ -1,12 +1,101 @@
 ---
 import NutrientMixingCalculator from '../../components/tools/NutrientMixingCalculator.astro';
+import KeyTargets from '../../components/content/KeyTargets.astro';
 import Breadcrumbs from '../../components/seo/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { m06EditorialSourceById } from '../../data/editorial-sources/m06.ts';
 import { US_GALLON_LITERS } from '../../lib/tools/nutrient-mixing.ts';
+
+const updatedDate = '2026-12-14';
+
+interface StackTable {
+  headers: string[];
+  rows: string[][];
+}
+
+const quickAnswer: StackTable = {
+  headers: ['Question', 'Answer', 'Source'],
+  rows: [
+    ['The formula', 'Amount to add = reservoir liters × label dose per liter × strength', 'Label dose; NIST units'],
+    ['1 US gallon', '3.785 411 784 L (128 fl oz, 231 cubic inches)', 'NIST Handbook 44, App. C'],
+    ['1 US teaspoon', '4.93 mL (1/3 tablespoon; NIST rounds it to 5 mL in the kitchen)', 'NIST Handbook 44; NIST Metric Kitchen'],
+    ['1 tsp per gallon', '1.30 mL per liter', 'HydroRigor arithmetic from NIST'],
+    ['1 mL per gallon', '0.264 mL per liter', 'HydroRigor arithmetic from NIST'],
+    ['Seedlings', 'Half rates (50%) until well established', 'Masterblend mixing instructions'],
+    ['Tomato stages', '50% to the second truss, 75% to the fifth, then 100%', 'Ohio State HYG-1437'],
+    ['Stock at 1:100', '1 gal of stock per 100 gal of water, or 10 mL per liter', 'UF/IFAS HS796; Penn State'],
+    ['After mixing', 'Set EC first, then pH', 'Oklahoma State HLA-6722'],
+  ],
+};
+
+const conversions: StackTable = {
+  headers: ['Label says', 'Per liter', 'Per 5 gal (18.93 L)'],
+  rows: [
+    ['1 mL per gallon', '0.264 mL', '5 mL'],
+    ['1 tsp per gallon', '1.30 mL (0.26 tsp)', '24.6 mL (5 tsp)'],
+    ['1 g per gallon', '0.264 g', '5 g'],
+    ['1 mL per liter', '1 mL', '18.9 mL'],
+    ['1 g per liter', '1 g', '18.9 g'],
+  ],
+};
+
+const workedExamples: StackTable = {
+  headers: ['Situation', 'Enter', 'Result'],
+  rows: [
+    ['Masterblend 4-18-38 in a 5 gal bucket', '5 US gal; 2.4, 1.5 and 2.4 g per gal; 100%', '12 g, 7.5 g and 12 g'],
+    ['Same bucket, seedlings', 'As above at 50%', '6 g, 3.75 g and 6 g'],
+    ['Masterblend in a 10 L tote', '10 L; 2.4, 1.5 and 2.4 g per gal; 100%', '6.34 g, 3.96 g and 6.34 g'],
+    ['Your own 1:100 stock, 20 L reservoir', '20 L; 10 mL per liter', '200 mL of each stock'],
+    ['1:100 stock, 5 gal bucket', '5 US gal; 10 mL per liter', '189.27 mL of each stock'],
+  ],
+};
+
+const ecTargets: StackTable = {
+  headers: ['Crop', 'EC after mixing (mS/cm)', 'Source'],
+  rows: [
+    ['Lettuce', '1.2–1.8 (Purdue recommends 1.3)', 'UF/IFAS HS1422; Purdue HO-309-W'],
+    ['Basil', '1.0–1.6', 'Oklahoma State HLA-6722'],
+    ['Strawberry', '1.8–2.2', 'Oklahoma State HLA-6722'],
+    ['Tomato', '2.0–4.0', 'Oklahoma State HLA-6722'],
+  ],
+};
+
+const troubleshooting: StackTable = {
+  headers: ['Problem', 'Likely cause', 'What to do'],
+  rows: [
+    ['EC far above target', 'Wrong unit chosen (per liter instead of per gallon), or volume overestimated', 'Re-check the unit box and the real water volume; dilute with water and re-measure (Oklahoma State)'],
+    ['EC far below target', 'A part left out, or the reservoir holds more than you entered', 'Add concentrate in the label order until EC reaches target (Oklahoma State)'],
+    ['Cloudy water or white sediment', 'Calcium met concentrated phosphate or sulfate', 'Mix fresh, dissolving each part before the next (Missouri G6984; Penn State)'],
+    ['EC right, plants still deficient', 'EC shows the total, not the balance of nutrients', 'Check every part went in; follow the label order (Missouri G6984)'],
+    ['Teaspoon doses read inconsistently', 'Heaped or kitchen spoons vary', 'Use a measuring syringe or cylinder in mL; the calculator shows both'],
+    ['Powder will not dissolve', 'Too much salt for the water, or cold water', 'Stir longer, add more water, or make a weaker stock (Penn State)'],
+  ],
+};
+
+const pageSourceIds = [
+  'nist-hb44-appendix-c-2026',
+  'nist-metric-kitchen-equivalencies',
+  'masterblend-mixing-instructions',
+  'gh-floraseries-program',
+  'ohio-state-tomato-nutrient-solution',
+  'ifas-hydroponic-tomato-formulation',
+  'psu-nutrient-programs',
+  'osu-ph-ec-guide',
+  'mu-nutrient-solutions',
+  'ifas-lettuce-small-systems',
+  'purdue-lettuce-ec-ho309',
+] as const;
+
+const pageSources = pageSourceIds.map((id) => {
+  const source = m06EditorialSourceById.get(id);
+  if (!source) throw new Error(`Unregistered source on the calculator page: ${id}`);
+  return source;
+});
 ---
 <BaseLayout
-  title="Nutrient mixing calculator — HydroRigor"
-  description="Scale a manufacturer-provided nutrient dose to a reservoir volume in liters or US gallons without inventing a formulation."
+  title="Hydroponic Nutrient Calculator: Scale Label Doses by Volume"
+  description="Amount to add = liters × label dose per liter. 1 gal = 3.785 L, 1 tsp = 4.93 mL. Scale mL, tsp or gram doses at full or half strength."
+  updatedDate={updatedDate}
 >
   <article class="py-14 sm:py-20">
     <div class="hr-container">
@@ -17,9 +106,9 @@ import { US_GALLON_LITERS } from '../../lib/tools/nutrient-mixing.ts';
       ]} />
 
       <header class="max-w-4xl">
-        <p class="font-mono text-xs font-semibold tracking-[0.1em] text-hydro-teal uppercase">Volume scaler · v1</p>
-        <h1 class="mt-3 font-heading text-4xl font-extrabold tracking-[-0.045em] text-hydro-deep sm:text-5xl">Nutrient mixing calculator</h1>
-        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate">Scale the dose printed on a nutrient product label to your reservoir volume. This calculator supplies no dose or product recommendation of its own.</p>
+        <p class="font-mono text-xs font-semibold tracking-[0.1em] text-hydro-teal uppercase">Volume scaler · v2 · updated December 14, 2026</p>
+        <h1 class="mt-3 font-heading text-4xl font-extrabold tracking-[-0.045em] text-hydro-deep sm:text-5xl">Hydroponic nutrient mixing calculator</h1>
+        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate">To get the right strength, <strong>multiply your reservoir volume in liters by the label dose per liter</strong>, then by the strength you want: 100% for the full label rate, 50% for seedlings. One US gallon is 3.785 liters and one teaspoon is 4.93 mL (NIST). Enter each part of your nutrient below; the calculator does the unit conversions in mL, teaspoons or grams. It supplies no dose of its own.</p>
       </header>
 
       <div class="mt-10 grid gap-8 lg:grid-cols-[1.3fr_.7fr] lg:items-start">
@@ -29,11 +118,13 @@ import { US_GALLON_LITERS } from '../../lib/tools/nutrient-mixing.ts';
           <h2 id="formula-heading" class="font-heading text-xl font-bold text-hydro-deep">What the calculator does</h2>
           <ol class="mt-4 grid gap-3 text-sm leading-6 text-slate">
             <li><strong>1.</strong> Convert reservoir volume to liters.</li>
-            <li><strong>2.</strong> Convert the label dose to mL per liter.</li>
-            <li><strong>3.</strong> Multiply liters × mL/L.</li>
+            <li><strong>2.</strong> Convert the label dose to mL (or g) per liter.</li>
+            <li><strong>3.</strong> Multiply liters × dose per liter × strength.</li>
+            <li><strong>4.</strong> Repeat for each part you enter.</li>
           </ol>
           <p class="mt-5 border-t border-hydro-deep/10 pt-5 font-mono text-xs leading-5 text-hydro-deep">1 US gallon = {US_GALLON_LITERS} liters</p>
-          <p class="mt-3 font-mono text-xs leading-5 text-hydro-deep">total concentrate mL = reservoir liters × label dose mL/L</p>
+          <p class="mt-3 font-mono text-xs leading-5 text-hydro-deep">1 US teaspoon = 1/768 gallon ≈ 4.929 mL</p>
+          <p class="mt-3 font-mono text-xs leading-5 text-hydro-deep">amount = reservoir liters × label dose per liter × strength %</p>
         </aside>
       </div>
 
@@ -46,9 +137,135 @@ import { US_GALLON_LITERS } from '../../lib/tools/nutrient-mixing.ts';
           <li>The calculator scales volume only; it does not predict final EC.</li>
           <li>It does not replace an EC meter, source-water assessment, or manufacturer instructions.</li>
           <li>It does not formulate fertilizer, recommend crop dosing, diagnose a reservoir, or calculate pH adjustment.</li>
+          <li>Strength is capped at 100%: going above a label rate is a decision for the label's own heavier schedule, not for arithmetic.</li>
+          <li>Grams and milliliters are not interchangeable: a powder dose stays in grams and needs a scale.</li>
         </ul>
         <p class="mt-5 text-sm leading-6 text-slate">Calculation occurs only in your browser. No network request is needed and no input is stored.</p>
       </section>
+
+      <div class="hr-prose mt-14 max-w-3xl">
+        <KeyTargets
+          title="Nutrient calculator: the numbers"
+          source="NIST Handbook 44, Masterblend, Ohio State HYG-1437 and UF/IFAS HS796"
+          items={[
+            { label: '1 US gallon', value: '3.785 L', note: '128 fl oz' },
+            { label: '1 teaspoon', value: '4.93 mL', note: '1/3 tablespoon' },
+            { label: 'Seedlings', value: '50%', note: 'half rates' },
+            { label: 'Stock at 1:100', value: '10 mL/L', note: 'of each stock' },
+          ]}
+        />
+
+        <h2 id="quick-answer">Quick answer: nutrient calculator numbers and sources</h2>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{quickAnswer.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {quickAnswer.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={quickAnswer.headers[index]} class={index === 2 ? 'hr-cell-source' : undefined}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p>HydroRigor has not tested any nutrient product. Doses come from each maker's label, unit definitions from the US National Institute of Standards and Technology (NIST), and strength and EC guidance from the university sources listed at the end.</p>
+
+        <h2 id="how-to-use">How to use the nutrient calculator, step by step</h2>
+        <ol>
+          <li><strong>Measure the real water volume.</strong> A "5-gallon" bucket filled to a few inches below the rim holds less than 5 gallons. Mark the fill line once with a measuring jug and use that number. Masterblend's first mixing step is to choose the final solution volume, because every rate follows from it.</li>
+          <li><strong>Read the dose and its unit from the label.</strong> Liquids are usually given in mL or teaspoons per gallon; powders in grams per gallon or liter. Pick the matching unit in the calculator.</li>
+          <li><strong>Enter the first part</strong> in "Dose printed on the label" and any second or third part under "More parts". All parts share one unit, so if one part is in grams and another in mL, run them separately.</li>
+          <li><strong>Set the strength.</strong> Leave 100 for the full label rate. Use 50 for seedlings when a label calls for half rates (Masterblend does, "until seedlings are well established"), or the stage percentages below.</li>
+          <li><strong>Measure each part on its own</strong> with a syringe, measuring cylinder or scale, and add them to the water one at a time in the label's order. General Hydroponics, for example, adds FloraMicro first, then FloraGro, then FloraBloom, and warns never to combine the concentrates undiluted.</li>
+          <li><strong>Check EC, then pH.</strong> Stir, let the reading settle for a couple of minutes, and adjust EC first and pH second (Oklahoma State). The calculator cannot know your water or the product's salt content, so the meter has the last word.</li>
+        </ol>
+
+        <figure class="hr-figure hr-figure-tall">
+          <img src="/images/guides/nutrient-calculator-formula-steps.svg" width="640" height="900" loading="lazy" decoding="async" alt="How the calculator scales a label dose in three steps. 1: convert the reservoir to liters; 1 US gallon is 3.785 liters, so 5 gallons is 18.93 liters. 2: convert the label dose to an amount per liter; 1 mL per gallon is 0.264 mL per liter and 1 teaspoon per gallon is 1.30 mL per liter. 3: multiply liters by dose per liter, then by strength, 100 percent or 50 percent, for each part. Then measure EC first and pH second." />
+          <figcaption><em>The arithmetic behind every result. Unit definitions from NIST Handbook 44, Appendix C; EC-then-pH order from Oklahoma State HLA-6722.</em></figcaption>
+        </figure>
+
+        <h2 id="units">Gallons, teaspoons and grams: the conversions</h2>
+        <p>NIST Handbook 44 defines the US gallon as exactly 3.785 411 784 liters, 128 fluid ounces or 231 cubic inches. A fluid ounce is 29.57 mL, a tablespoon half a fluid ounce, and a measuring teaspoon a third of a tablespoon, so a gallon holds 768 teaspoons and one teaspoon is about 4.93 mL. NIST's own kitchen chart rounds the teaspoon to 5 mL and the gallon to 3.84 L; that is fine for a recipe but drifts by 1–2% at reservoir scale, so the calculator uses the exact figures.</p>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{conversions.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {conversions.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={conversions.headers[index]}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p><em>Per-liter figures are HydroRigor's arithmetic from the NIST definitions; 5 gallons is 18.93 L.</em></p>
+        <p><strong>Recommendation:</strong> measure liquid concentrates in mL with a syringe or measuring cylinder rather than a teaspoon. A kitchen spoon is not a calibrated measure, and at 1 tsp per gallon a 10% heaped spoon is a 10% stronger solution. For powders, a scale is the only reliable measure; Masterblend's table is in grams and gives no spoon equivalents. The <a href="/nutrients-water/powder-vs-liquid-hydroponic-nutrients/">powder vs liquid nutrients guide</a> compares the two formats.</p>
+
+        <h2 id="strength">Building the right strength: full, half or by stage</h2>
+        <p>"Right strength" means the label's rate for your crop and stage, confirmed with an EC meter. Two sources give percentages you can enter directly in the Strength box.</p>
+        <ul>
+          <li><strong>Seedlings:</strong> Masterblend's 4-18-38 instructions say to use half rates during initial growth until seedlings are well established. Enter 50.</li>
+          <li><strong>Tomatoes by stage:</strong> The Ohio State University fact sheet HYG-1437 says that if only a stage 3 recipe is available, use half strength for stage 1 (until the second truss has open flowers) and three-quarter strength for stage 2 (third to fifth truss). Enter 50, then 75, then 100 beyond the fifth truss.</li>
+        </ul>
+        <figure class="hr-figure">
+          <img src="/images/guides/nutrient-calculator-strength-by-stage.svg" width="640" height="640" loading="lazy" decoding="async" alt="Bar chart of nutrient strength as a percent of the full recipe. Seedlings in a Masterblend mix: 50 percent. Tomato stage 1, to the second truss: 50 percent. Tomato stage 2, third to fifth truss: 75 percent. Tomato stage 3, beyond the fifth truss: 100 percent." />
+          <figcaption><em>Strength percentages to enter in the calculator. Seedlings from Masterblend's mixing instructions; tomato stages from Ohio State HYG-1437.</em></figcaption>
+        </figure>
+        <p>Many bottled programs publish their own week-by-week chart instead. General Hydroponics' FloraSeries tables, for example, list a dose for each part by week, with light, medium and aggressive schedules. With a chart like that, enter the chart's dose for the current week at 100% rather than scaling the full rate yourself. Feeding schedules by crop are in the <a href="/nutrients-water/hydroponic-nutrients-for-tomatoes/">tomato nutrients guide</a> and the <a href="/crops/hydroponic-strawberry-nutrient-schedule/">strawberry nutrient schedule</a>.</p>
+
+        <h2 id="examples">Worked examples</h2>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{workedExamples.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {workedExamples.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={workedExamples.headers[index]}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p><em>Masterblend rates (2.4 g 4-18-38, 1.5 g magnesium sulfate and 2.4 g calcium nitrate per gallon) from the manufacturer's mixing instructions; results are the calculator's arithmetic.</em></p>
+        <p>Masterblend's own table jumps from 2 to 10 gallons, with no row for the common 5-gallon bucket. The calculator gives 12 g, 7.5 g and 12 g from the 1-gallon row; halving the maker's 10-gallon row gives 11.5 g, 7 g and 11.5 g. The difference is rounding in the maker's table and well inside what an EC check will catch. The <a href="/reviews/masterblend-hydroponic-nutrients/">Masterblend guide</a> covers that product in detail.</p>
+
+        <h2 id="stock">Diluting your own stock concentrate</h2>
+        <p>Growers who mix concentrated stock solutions dilute them by a fixed ratio. Penn State Extension says 50×, 100× and 200× stocks are common; UF/IFAS HS796 builds its tomato program on 1:100, one gallon of each stock to 100 gallons of final solution. A 1:100 ratio is 10 mL of each stock per liter of water, so enter 10 with the unit "mL per liter". For 1:50 enter 20; for 1:200 enter 5.</p>
+        <p>Keep calcium in its own stock. Ohio State notes that at 100× the calcium portion "must be separated from the other macronutrients" or gypsum and phosphate precipitates form. Dilute each stock into the reservoir water separately. The <a href="/nutrients-water/how-to-mix-hydroponic-nutrients/">how to mix hydroponic nutrients guide</a> has a two-tank layout and Ohio State's stock recipe.</p>
+
+        <h2 id="ec-check">Check the result with an EC meter</h2>
+        <p>The calculator cannot predict EC. Missouri Extension explains that EC shows the total amount of fertilizer, not the balance of individual nutrients, and your tap water adds its own salts: Missouri gives 0.2–0.8 as a workable source-water EC. Measure after mixing and compare with your crop's target. Oklahoma State's rule: if EC is high, dilute with water; if it is low, add concentrate; then adjust pH.</p>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{ecTargets.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {ecTargets.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={ecTargets.headers[index]} class={index === 2 ? 'hr-cell-source' : undefined}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p><strong>Where sources differ.</strong> For tomatoes, Oklahoma State's 2.0–4.0 is wider than other extension ranges; Ohio State describes EC about 2.0 in stage 1 rising toward 2.4 in stage 3. Start low and raise it with the stage. More crops are in the <a href="/tools/ph-ec-targets/">pH and EC target reference</a>, and the fixes are in the <a href="/problems/hydroponic-ec-too-high/">EC too high</a> and <a href="/problems/hydroponic-ec-too-low/">EC too low</a> guides.</p>
+
+        <h2 id="troubleshooting">Troubleshooting a calculated mix</h2>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{troubleshooting.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {troubleshooting.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={troubleshooting.headers[index]}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+
+        <h2 id="faq">Frequently asked questions</h2>
+        <h3>How do I calculate hydroponic nutrients per gallon?</h3>
+        <p>Multiply the label dose per gallon by the number of gallons. For dose labels in mL per liter, convert first: one US gallon is 3.785 liters, so 2 mL per liter is 7.57 mL per gallon. The calculator does this for each part.</p>
+        <h3>How many mL is a teaspoon of nutrients?</h3>
+        <p>A US measuring teaspoon is about 4.93 mL (one third of a tablespoon, which is half a fluid ounce, per NIST Handbook 44). NIST's kitchen chart rounds it to 5 mL.</p>
+        <h3>Should I use half strength nutrients?</h3>
+        <p>For seedlings, if the label says so: Masterblend uses half rates until seedlings are well established. For tomatoes, Ohio State uses half strength to the second truss and three-quarter strength to the fifth when only a full-strength recipe is available. Otherwise follow the label's chart and confirm with EC.</p>
+        <h3>Can I add all the parts at once?</h3>
+        <p>No. Add each part to the water separately and stir before the next. Concentrated calcium reacts with phosphates and sulfates to form solids roots cannot use (Missouri; Penn State).</p>
+        <h3>Why does my EC not match what I expected?</h3>
+        <p>Your source water has its own EC, bucket volumes are often smaller than their nominal size, and products differ in salt content. That is why the calculator gives an amount, not an EC. See <a href="/nutrients-water/hydroponic-nutrient-solution/">the nutrient solution guide</a> for ppm and EC.</p>
+        <h3>How big should my reservoir be?</h3>
+        <p>That depends on the system and the crop; the <a href="/equipment/hydroponic-reservoir-size/">reservoir size guide</a> gives gallons per plant by system. Once you know the volume, enter it here. When the batch is due for a change, the <a href="/nutrients-water/how-often-change-hydroponic-water/">water change guide</a> has the schedules.</p>
+
+        <h2 id="sources">Sources</h2>
+        <ul>
+          {pageSources.map((source) => (
+            <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>, {source.publisher}.</li>
+          ))}
+        </ul>
+        <p>Written by HydroRigor Editorial. Updated December 14, 2026.</p>
+      </div>
     </div>
   </article>
 </BaseLayout>

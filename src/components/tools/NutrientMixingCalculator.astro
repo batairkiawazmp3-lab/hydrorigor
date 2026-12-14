@@ -43,12 +43,61 @@
       <select id="dose-unit" class="hr-focus mt-2 w-full rounded-lg border border-hydro-deep/20 bg-white px-4 py-3" name="doseUnit">
         <option value="ml-per-liter">mL per liter</option>
         <option value="ml-per-us-gallon">mL per US gallon</option>
+        <option value="tsp-per-us-gallon">teaspoons per US gallon</option>
+        <option value="g-per-liter">grams per liter (powder)</option>
+        <option value="g-per-us-gallon">grams per US gallon (powder)</option>
       </select>
     </fieldset>
   </div>
 
+  <div class="mt-7 grid gap-7 md:grid-cols-2">
+    <fieldset>
+      <legend class="font-heading text-lg font-bold text-hydro-deep">3. Strength</legend>
+      <label class="mt-4 block text-sm font-semibold text-ink" for="strength-percent">Percent of the label dose</label>
+      <input
+        id="strength-percent"
+        class="hr-focus mt-2 w-full rounded-lg border border-hydro-deep/20 bg-white px-4 py-3 text-base"
+        name="strengthPercent"
+        type="number"
+        inputmode="decimal"
+        min="1"
+        max="100"
+        step="any"
+        value="100"
+        aria-describedby="strength-guidance calculator-status"
+      />
+      <p id="strength-guidance" class="mt-2 text-sm leading-6 text-slate">100 = full label rate. 50 = half strength, for seedlings or a label that says so.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend class="font-heading text-lg font-bold text-hydro-deep">4. More parts (optional)</legend>
+      <label class="mt-4 block text-sm font-semibold text-ink" for="part-two-dose">Second part, same unit</label>
+      <input
+        id="part-two-dose"
+        class="hr-focus mt-2 w-full rounded-lg border border-hydro-deep/20 bg-white px-4 py-3 text-base"
+        name="partTwoDose"
+        type="number"
+        inputmode="decimal"
+        min="0"
+        step="any"
+        aria-describedby="calculator-status"
+      />
+      <label class="mt-4 block text-sm font-semibold text-ink" for="part-three-dose">Third part, same unit</label>
+      <input
+        id="part-three-dose"
+        class="hr-focus mt-2 w-full rounded-lg border border-hydro-deep/20 bg-white px-4 py-3 text-base"
+        name="partThreeDose"
+        type="number"
+        inputmode="decimal"
+        min="0"
+        step="any"
+        aria-describedby="calculator-status"
+      />
+    </fieldset>
+  </div>
+
   <p id="calculator-guidance" class="mt-7 rounded-xl bg-water-mist p-4 text-sm leading-6 text-slate">
-    Use the actual dose printed by your nutrient manufacturer. Different products and formulations cannot share an assumed dose. Calculate every part of a multi-part nutrient separately.
+    Use the actual dose printed by your nutrient manufacturer. Different products and formulations cannot share an assumed dose. Calculate every part of a multi-part nutrient separately: enter the first part above and any others under "More parts", then add them to the water one at a time.
   </p>
 
   <button class="hr-focus mt-6 rounded-lg bg-hydro-teal px-5 py-3 font-bold text-white hover:bg-hydro-deep" type="submit">Scale label dose</button>
@@ -65,6 +114,7 @@
 <script>
   import {
     calculateNutrientMix,
+    describeAmount,
     formatMeasuredAmount,
     type DoseUnit,
     type ReservoirUnit,
@@ -77,20 +127,29 @@
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const values = new FormData(form);
+      const strengthRaw = String(values.get('strengthPercent') ?? '').trim();
+      const strengthPercent = strengthRaw === '' ? 100 : Number(strengthRaw);
+      const shared = {
+        reservoirVolume: Number(values.get('reservoirVolume')),
+        reservoirUnit: String(values.get('reservoirUnit')) as ReservoirUnit,
+        doseUnit: String(values.get('doseUnit')) as DoseUnit,
+        strengthPercent,
+      };
 
       try {
-        const result = calculateNutrientMix({
-          reservoirVolume: Number(values.get('reservoirVolume')),
-          reservoirUnit: String(values.get('reservoirUnit')) as ReservoirUnit,
-          labelDose: Number(values.get('labelDose')),
-          doseUnit: String(values.get('doseUnit')) as DoseUnit,
-        });
-        const milliliters = formatMeasuredAmount(result.totalMl);
-        const liters = result.totalMl >= 1000
-          ? ` (${formatMeasuredAmount(result.totalMl / 1000, 3)} L)`
-          : '';
+        const doses = [Number(values.get('labelDose'))];
+        for (const name of ['partTwoDose', 'partThreeDose']) {
+          const raw = String(values.get(name) ?? '').trim();
+          if (raw !== '') doses.push(Number(raw));
+        }
+        const amounts = doses.map((labelDose) => describeAmount(calculateNutrientMix({ ...shared, labelDose })));
+        const strengthNote = strengthPercent === 100
+          ? ''
+          : ` at ${formatMeasuredAmount(strengthPercent, 1)}% of the label dose`;
 
-        status.textContent = `Scaled amount: ${milliliters} mL${liters}. Measure each nutrient part separately and follow the product instructions.`;
+        status.textContent = amounts.length === 1
+          ? `Scaled amount: ${amounts[0]}${strengthNote}. Measure each nutrient part separately and follow the product instructions.`
+          : `Scaled amounts${strengthNote}: ${amounts.map((amount, index) => `part ${index + 1}, ${amount}`).join('; ')}. Add each part to the water on its own, in the label's order, and stir before the next.`;
         status.dataset.state = 'success';
       } catch (error) {
         status.textContent = error instanceof Error
