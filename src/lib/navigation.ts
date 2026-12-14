@@ -22,7 +22,7 @@ export const toolNavigation = [
   {
     label: 'pH & EC Target Reference',
     href: '/tools/ph-ec-targets/',
-    description: 'Compare source-supported crop pH and EC ranges with their published context.',
+    description: 'pH, EC and ppm targets for 25 crops, each with its source, plus where published ranges disagree.',
   },
   {
     label: 'Nutrient Mixing Calculator',

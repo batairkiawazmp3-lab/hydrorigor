@@ -205,7 +205,7 @@ below are report rows that match each topic; the page they land on is not confir
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 
-26. [ ] Stage 5 troubleshooting guides from the 100-article plan (IDs 81–98), in plan order, in `/problems/`
+26. [x] Stage 5 troubleshooting guides from the 100-article plan (IDs 81–98), in plan order, in `/problems/`
         unless the plan names another section; IDs 99–100 improve the existing tool pages instead.
         Done: ~~ID 81 `/problems/hydroponic-ph-too-high/`~~ (published 2026-11-29, "Hydroponic pH Too High: Causes, Fixes & How to Lower It"; first troubleshooting guide, `/problems/` removed from `EMPTY_SECTION_PATHS`).
         ~~ID 82 `/problems/hydroponic-ph-too-low/`~~ (published 2026-11-30, "Hydroponic pH Too Low: Causes, Fixes & How to Raise It").
@@ -226,7 +226,7 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 97 `/equipment/hydroponic-light-schedule/`~~ (published 2026-12-11, "Hydroponic Light Schedule: Hours & DLI by Crop").
         ~~ID 98 `/nutrients-water/how-often-change-hydroponic-water/`~~ (published 2026-12-11, "How Often to Change Hydroponic Water: Schedule by System"; afternoon run; last Stage 5 guide).
         ~~ID 99 `/tools/nutrient-mixing-calculator/`~~ (improved 2026-12-14, "Hydroponic Nutrient Calculator: Scale Label Doses by Volume": teaspoon and gram dose units, a strength box (50% seedlings per Masterblend; 50/75/100% tomato stages per Ohio State HYG-1437), up to three parts per run, plus about 1,900 words of sourced guidance with two diagrams, worked examples, stock dilution, EC check, troubleshooting and FAQ; NIST Handbook 44 and NIST Metric Kitchen registered).
-        Next: ID 100 improves `/tools/ph-ec-targets/` (plan notes), then the item is done.
+        ~~ID 100 `/tools/ph-ec-targets/`~~ (improved 2026-12-14, "Hydroponic pH & EC Chart: Targets for 25 Crops"; afternoon run: direct answer, KeyTargets, quick-answer table, a 25-crop chart with pH, EC and ppm (Oklahoma State HLA-6722 Table 2 for 20 crops, crop-guide sources for kale, cilantro, mint, microgreens and green onions), EC by stage, source-conflict table, EC-to-ppm section (UC ANR, newly registered), steps, troubleshooting and FAQ; two diagrams; the context records table kept). Item 26 is done.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"

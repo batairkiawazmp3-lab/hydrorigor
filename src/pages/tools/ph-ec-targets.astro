@@ -1,12 +1,127 @@
 ---
 import PhEcTargetTable from '../../components/tools/PhEcTargetTable.astro';
+import KeyTargets from '../../components/content/KeyTargets.astro';
 import Breadcrumbs from '../../components/seo/Breadcrumbs.astro';
 import { hydroData } from '../../data/index.ts';
+import { m06EditorialSourceById } from '../../data/editorial-sources/m06.ts';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const updatedDate = '2026-12-14';
+
+interface StackTable {
+  headers: string[];
+  rows: string[][];
+}
+
+const quickAnswer: StackTable = {
+  headers: ['Question', 'Answer', 'Source'],
+  rows: [
+    ['pH, most crops', '5.5–6.5', 'University of Missouri G6984'],
+    ['EC, leafy greens', '1.2–2.0 mS/cm (pH 5.5–6.2)', 'Virginia Tech SPES-463'],
+    ['EC, fruiting crops', '2.0–3.0 mS/cm for most of the season', 'University of Tennessee W 844-C'],
+    ['EC, fruiting seedlings', '0.5–1.0 mS/cm; 1.0–1.5 at transplant', 'University of Tennessee W 844-C'],
+    ['EC as ppm', 'ppm ≈ EC × 640 (real solutions 550–700)', 'UC ANR'],
+    ['Source water', 'EC 0.2–0.8, ideally below 1', 'University of Missouri G6984'],
+    ['How often to check', 'Daily, at the same time', 'Oklahoma State HLA-6722'],
+    ['Adjust in which order', 'EC first, then pH', 'Oklahoma State HLA-6722'],
+    ['EC calibration standard', '1.41 mS/cm', 'Oklahoma State HLA-6722'],
+  ],
+};
+
+const chart: StackTable = {
+  headers: ['Crop', 'pH', 'EC (mS/cm)', 'ppm (× 640)', 'Source'],
+  rows: [
+    ['Asparagus', '6.0–6.8', '1.4–1.8', '900–1,150', 'Oklahoma State'],
+    ['Basil', '5.5–6.0', '1.0–1.6', '640–1,020', 'Oklahoma State'],
+    ['Bean', '6.0', '2.0–4.0', '1,280–2,560', 'Oklahoma State'],
+    ['Broccoli', '6.0–6.8', '2.8–3.5', '1,790–2,240', 'Oklahoma State'],
+    ['Cabbage', '6.5–7.0', '2.5–3.0', '1,600–1,920', 'Oklahoma State'],
+    ['Celery', '6.5', '1.8–2.4', '1,150–1,540', 'Oklahoma State'],
+    ['Cilantro', '5.5–6.0', '1.2–2.0', '770–1,280', 'Iowa State (pH); Virginia Tech (EC)'],
+    ['Cucumber', '5.0–5.5', '1.7–2.0', '1,090–1,280', 'Oklahoma State'],
+    ['Eggplant', '6.0', '2.5–3.5', '1,600–2,240', 'Oklahoma State'],
+    ['Green onions', '6.5', 'Not published', '–', 'Kane et al. 2006'],
+    ['Kale', '5.8', '1.5–2.1', '960–1,340', 'Cornell; UF/IFAS; Ohio State'],
+    ['Leek', '6.5–7.0', '1.4–1.8', '900–1,150', 'Oklahoma State'],
+    ['Lettuce', '6.0–7.0', '1.2–1.8', '770–1,150', 'Oklahoma State'],
+    ['Microgreens', '5.5–6.0', '1.0 or more', '640 or more', 'Virginia Tech SPES-756'],
+    ['Mint', '5.5–6.5', '1.4–2.5', '900–1,600', 'Missouri; Tabriz; Turin'],
+    ['Okra', '6.5', '2.0–2.4', '1,280–1,540', 'Oklahoma State'],
+    ['Pak choi (bok choy)', '7.0', '1.5–2.0', '960–1,280', 'Oklahoma State'],
+    ['Parsley', '6.0–6.5', '1.8–2.2', '1,150–1,410', 'Oklahoma State'],
+    ['Pepper', '5.5–6.0', '0.8–1.8', '510–1,150', 'Oklahoma State'],
+    ['Rhubarb', '5.5–6.0', '1.6–2.0', '1,020–1,280', 'Oklahoma State'],
+    ['Sage', '5.5–6.5', '1.0–1.6', '640–1,020', 'Oklahoma State'],
+    ['Spinach', '6.0–7.0', '1.8–2.3', '1,150–1,470', 'Oklahoma State'],
+    ['Strawberry', '6.0', '1.8–2.2', '1,150–1,410', 'Oklahoma State'],
+    ['Tomato', '6.0–6.5', '2.0–4.0', '1,280–2,560', 'Oklahoma State'],
+    ['Zucchini (courgette)', '6.0', '1.8–2.4', '1,150–1,540', 'Oklahoma State'],
+  ],
+};
+
+const conflicts: StackTable = {
+  headers: ['Crop', 'Oklahoma State', 'Other sources', 'What we suggest'],
+  rows: [
+    ['Lettuce', 'pH 6.0–7.0, EC 1.2–1.8', 'Kentucky: pH 5.5–6.0, EC about 1.5; UF/IFAS: EC 1.4–1.8; Purdue: best growth at 1.3 and 2.0 of four levels', 'pH 5.8–6.2, EC 1.4–1.8'],
+    ['Strawberry', 'pH 6.0, EC 1.8–2.2', 'University of Arizona: pH 5.5–6.0, EC 1.0 or less; Cornell: 1.2 works in most cases', 'Start near EC 1.0–1.2 indoors'],
+    ['Tomato', 'pH 6.0–6.5, EC 2.0–4.0', 'UF/IFAS: pH 5.8–6.2; Tennessee: EC 2.0–3.0; Alabama: EC 2.0–2.5; Ohio State: about 2.0 rising to 2.4', 'EC 2.0–3.0, raised by stage'],
+    ['Cucumber', 'pH 5.0–5.5, EC 1.7–2.0', 'UF/IFAS: pH 5.5–6.0; Alabama: EC 2.0–2.5, pH 5.5–6.5', 'pH 5.5–6.0, EC 2.0–2.5 when fruiting'],
+    ['Pepper', 'pH 5.5–6.0, EC 0.8–1.8', 'Tennessee: EC 2.0–3.0 most of the season; Virginia trials: pH 6.5, EC 2.0–2.5 for mature plants', 'EC 2.0–2.5 once fruiting'],
+    ['Spinach', 'pH 6.0–7.0, EC 1.8–2.3', 'Cornell research ponds: pH 5.8, EC about 1.2', 'Either works; lower EC in warm water'],
+  ],
+};
+
+const troubleshooting: StackTable = {
+  headers: ['Problem', 'Likely cause', 'What to do'],
+  rows: [
+    ['EC reads far above the chart', 'Meter on a ppm scale, or water lost to evaporation', 'Check the unit and scale; top up with plain water and re-measure (Oklahoma State)'],
+    ['EC reads far below the chart', 'Too little concentrate, or a part left out', 'Add concentrate until EC reaches the target (Oklahoma State)'],
+    ['pH will not stay in range', 'Low alkalinity water, or fertilizer additions', 'Check more often; below 40 ppm alkalinity pH swings constantly (Missouri)'],
+    ['pH climbs after mixing', 'Alkaline source water above 75 ppm', 'Use an acidic fertilizer, acid or reverse osmosis water (Oklahoma State)'],
+    ['Readings jump around', 'Meter not calibrated, or reading taken too soon', 'Calibrate (EC 1.41 standard); stir and wait a couple of minutes (Oklahoma State)'],
+    ['EC in range, plants still deficient', 'EC shows the total, not the balance', 'Replace the solution and mix a complete fertilizer (Missouri)'],
+  ],
+};
+
+const pageSourceIds = [
+  'osu-ph-ec-guide',
+  'mu-nutrient-solutions',
+  'vt-nft-systems',
+  'tennessee-fruiting-crops',
+  'ucanr-salinity-unit-conversion',
+  'umass-soluble-salts-ec',
+  'uky-hydroponic-lettuce',
+  'ifas-lettuce-small-systems',
+  'purdue-lettuce-ec-ho309',
+  'ua-strawberry-irrigation',
+  'cornell-indoor-strawberry-basics',
+  'ifas-hydroponic-tomato-formulation',
+  'aces-greenhouse-tomato-anr2955',
+  'ohio-state-tomato-nutrient-solution',
+  'ifas-greenhouse-cucumber-cv268',
+  'aces-greenhouse-cucumber-anr2926',
+  'cornell-cea-spinach-2005',
+  'mattson-hydroponic-leafy-greens-gpn-2016',
+  'ifas-svaec-kale-cultivars-2015',
+  'yang-kale-collard-ec-2024',
+  'currey-herb-nutrition-producegrower-2024',
+  'currey-herbs-ec-dli-2019',
+  'tabatabaie-peppermint-ec-tjaf-2007',
+  'hazrati-mint-ngs-2024',
+  'vt-microgreens-spes-756',
+  'kane-onion-nutrient-ph-2006',
+] as const;
+
+const pageSources = pageSourceIds.map((id) => {
+  const source = m06EditorialSourceById.get(id);
+  if (!source) throw new Error(`Unregistered source on the pH/EC page: ${id}`);
+  return source;
+});
 ---
 <BaseLayout
-  title="Hydroponic pH & EC target reference — HydroRigor"
-  description="Source-supported hydroponic pH and EC ranges for lettuce, basil, strawberry, tomato, and pepper with visible context."
+  title="Hydroponic pH & EC Chart: Targets for 25 Crops"
+  description="Most crops: pH 5.5–6.5; EC 1.2–2.0 mS/cm for greens, 2.0–3.0 for fruiting crops. A chart of 25 crops with ppm values and named sources."
+  updatedDate={updatedDate}
 >
   <article class="py-14 sm:py-20">
     <div class="hr-container">
@@ -17,15 +132,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       ]} />
 
       <header class="max-w-4xl">
-        <p class="font-mono text-xs font-semibold tracking-[0.1em] text-hydro-teal uppercase">Sourced crop reference</p>
-        <h1 class="mt-3 font-heading text-4xl font-extrabold tracking-[-0.045em] text-hydro-deep sm:text-5xl">Hydroponic pH & EC target reference</h1>
-        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate">Compare published reference ranges without collapsing different sources or growing contexts into one unsupported optimum.</p>
+        <p class="font-mono text-xs font-semibold tracking-[0.1em] text-hydro-teal uppercase">Sourced crop reference · updated December 14, 2026</p>
+        <h1 class="mt-3 font-heading text-4xl font-extrabold tracking-[-0.045em] text-hydro-deep sm:text-5xl">Hydroponic pH & EC target reference: chart by crop</h1>
+        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate">Most hydroponic crops grow well at a <strong>solution pH of 5.5–6.5</strong> (University of Missouri). For EC, run <strong>leafy greens at 1.2–2.0 mS/cm</strong> (Virginia Tech) and <strong>fruiting crops such as tomatoes, peppers and cucumbers at 2.0–3.0 mS/cm</strong> for most of the season, starting seedlings at 0.5–1.0 (University of Tennessee). The chart below gives pH, EC and ppm for 25 crops, each with its source, and shows where sources disagree.</p>
       </header>
 
       <section class="mt-10 grid gap-4 md:grid-cols-2" aria-labelledby="units-heading">
         <div class="rounded-2xl border border-hydro-deep/10 bg-white p-6">
           <h2 id="units-heading" class="font-heading text-xl font-bold text-hydro-deep">How units are shown</h2>
-          <p class="mt-3 text-sm leading-6 text-slate"><strong>pH</strong> is dimensionless. <strong>EC</strong> is electrical conductivity and every value here is displayed in millisiemens per centimeter (mS/cm). One dS/m is numerically equivalent to one mS/cm.</p>
+          <p class="mt-3 text-sm leading-6 text-slate"><strong>pH</strong> is dimensionless. <strong>EC</strong> is electrical conductivity and every value here is displayed in millisiemens per centimeter (mS/cm). One dS/m is numerically equivalent to one mS/cm, and 1 mS/cm is 1,000 µS/cm (UMass).</p>
         </div>
         <div class="rounded-2xl border border-amber-measure/30 bg-mineral-sand p-6">
           <h2 class="font-heading text-xl font-bold text-hydro-deep">Read the context first</h2>
@@ -33,14 +148,122 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </div>
       </section>
 
+      <div class="hr-prose mt-14 max-w-3xl">
+        <KeyTargets
+          title="pH and EC: the numbers"
+          source="University of Missouri G6984, Virginia Tech SPES-463 and University of Tennessee W 844-C"
+          items={[
+            { label: 'pH, most crops', value: '5.5–6.5' },
+            { label: 'EC, leafy greens', value: '1.2–2.0', note: 'mS/cm' },
+            { label: 'EC, fruiting crops', value: '2.0–3.0', note: 'mS/cm' },
+            { label: 'EC, fruiting seedlings', value: '0.5–1.0', note: 'mS/cm' },
+          ]}
+        />
+
+        <h2 id="quick-answer">Quick answer: hydroponic pH and EC numbers</h2>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{quickAnswer.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {quickAnswer.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={quickAnswer.headers[index]} class={index === 2 ? 'hr-cell-source' : undefined}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p>HydroRigor has not grown these crops to test the ranges. Every figure comes from a university extension service or a peer-reviewed study, listed under Sources at the end of the page.</p>
+
+        <h2 id="chart">Hydroponic pH and EC chart by crop</h2>
+        <p>Twenty of the 25 rows come from one table: Table 2 of Oklahoma State University's fact sheet HLA-6722, the most complete extension crop list we have found. Kale, cilantro, mint, microgreens and green onions are not in it, so their rows come from the studies and fact sheets behind our crop guides. The ppm column is our arithmetic, EC × 640, explained further down.</p>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{chart.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {chart.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={chart.headers[index]} class={index === 4 ? 'hr-cell-source' : undefined}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p><em>Oklahoma State HLA-6722 Table 2 does not say which cultivar, stage, climate or system each row applies to, and gives a single pH for some crops. Kale: pH 5.8 in Ohio State and UF/IFAS trials, EC about 1.5 (Cornell) to 2.0 (UF/IFAS), best yield at 2.1 in Ohio. Cilantro: pH 5.5–6.0 for herbs (Iowa State), EC 1.2–2.0 for leafy greens (Virginia Tech); Iowa State found 0.5–4.0 gave the same cilantro yield. Mint: pH 5.5–6.5 for most hydroponic crops (Missouri), EC 1.4 best for peppermint (Tabriz) and 2.0–2.5 in an Italian trial (Turin). Green onions: pH 6.5 gave more growth than 5.8 (Kane et al.); no EC was published.</em></p>
+        <p>Links to the full guides for each crop: <a href="/crops/hydroponic-lettuce/">lettuce</a>, <a href="/crops/hydroponic-basil/">basil</a>, <a href="/crops/hydroponic-spinach/">spinach</a>, <a href="/crops/hydroponic-kale/">kale</a>, <a href="/crops/hydroponic-tomatoes/">tomatoes</a>, <a href="/crops/hydroponic-peppers/">peppers</a>, <a href="/crops/hydroponic-cucumbers/">cucumbers</a> and <a href="/crops/hydroponic-strawberries/">strawberries</a>.</p>
+
+        <figure class="hr-figure hr-figure-tall">
+          <img src="/images/guides/hydroponic-ec-chart-by-crop.svg" width="640" height="1074" loading="lazy" decoding="async" alt="Range bars of EC targets in mS/cm from Oklahoma State Table 2: pepper 0.8 to 1.8, basil 1.0 to 1.6, lettuce 1.2 to 1.8, cucumber 1.7 to 2.0, parsley 1.8 to 2.2, strawberry 1.8 to 2.2, spinach 1.8 to 2.3, cabbage 2.5 to 3.0, tomato 2.0 to 4.0, eggplant 2.5 to 3.5 and broccoli 2.8 to 3.5. Leafy crops and herbs sit lowest; fruiting crops and brassicas highest." />
+          <figcaption><em>EC ranges for eleven common crops, sorted from lowest to highest. All values from Oklahoma State University Extension HLA-6722, Table 2.</em></figcaption>
+        </figure>
+
+        <h2 id="pattern">The pattern behind the numbers</h2>
+        <p>Two rules cover most of the chart. First, <strong>pH clusters between 5.5 and 6.5</strong>. The University of Missouri gives 5.5–6.5 as a rule of thumb for most hydroponic crops because that is where nutrients stay available to the roots. A handful of rows sit higher (cabbage, leek and pak choi at up to 7.0) and one lower (cucumber at 5.0–5.5), but the middle of that band suits the greens and herbs most home growers mix on one shelf.</p>
+        <p>Second, <strong>EC rises with the size and fruit load of the crop</strong>. Lettuce, basil and herbs sit around 1.0–2.0 mS/cm; fruiting crops and brassicas run 2.0 and above. Virginia Tech's NFT fact sheet sets leafy greens at 1.2–2.0 mS/cm with pH 5.5–6.2, and the University of Tennessee runs tomatoes, peppers and cucumbers at 2.0–3.0 for much of the season.</p>
+        <p><strong>Recommendation for a mixed system:</strong> if you grow several crops on one reservoir, choose them from the same EC band. Lettuce, basil and most herbs share 1.2–1.6 comfortably. A tomato fed at lettuce strength will be underfed once it fruits, and lettuce at tomato strength risks salt stress. Our <a href="/crops/best-herbs-for-hydroponics/">best herbs for hydroponics</a> guide groups herbs that share a tank.</p>
+
+        <h2 id="stages">EC by growth stage</h2>
+        <p>A single range in a chart hides the fact that young plants want a weaker solution. The University of Tennessee's fruiting-crop guide gives the clearest ladder: 0.5–1.0 mS/cm for seedlings, 1.0–1.5 at transplanting, then 2.0–3.0 for most of the season. The University of Kentucky runs lettuce seedlings at 1.0 and grown plants at about 1.5. Ohio State's tomato recipe starts near 2.0 and rises toward 2.4 in the last stage.</p>
+        <figure class="hr-figure">
+          <img src="/images/guides/hydroponic-ec-by-growth-stage.svg" width="640" height="810" loading="lazy" decoding="async" alt="Bar chart of EC by growth stage in mS/cm. Fruiting crops: seedlings 0.5 to 1.0, at transplant 1.0 to 1.5, most of the season 2.0 to 3.0. Lettuce: seedlings 1.0, growing on about 1.5." />
+          <figcaption><em>Start low and step EC up as plants grow. Fruiting-crop stages from University of Tennessee W 844-C; lettuce from University of Kentucky CCD-CP-63.</em></figcaption>
+        </figure>
+        <p>To build a weaker solution, scale the label dose rather than guessing: the <a href="/tools/nutrient-mixing-calculator/">nutrient mixing calculator</a> has a strength box for 50% and 75% mixes.</p>
+
+        <h2 id="conflicts">Where sources disagree</h2>
+        <p>Different publications were written for different systems, climates and cultivars, so the same crop can carry different numbers. Rather than average them, here is what each says and what we suggest for a home system.</p>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{conflicts.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {conflicts.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={conflicts.headers[index]}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p><strong>Why we suggest what we do.</strong> For lettuce, 5.8–6.2 straddles the point where Kentucky's 5.5–6.0 ends and Oklahoma State's 6.0–7.0 begins, and 1.4–1.8 is the UF/IFAS "ideal" for small home systems. For strawberries, the University of Arizona and Cornell both grow indoors at far lower EC than Oklahoma State's table, and indoor growing is what our readers do. For tomatoes and peppers, Oklahoma State's 4.0 ceiling is the outlier; three other extension services stop at 2.5–3.0. The <a href="/nutrients-water/hydroponic-lettuce-ph-ec/">lettuce pH and EC guide</a> and the <a href="/nutrients-water/hydroponic-tomato-ph-ec/">tomato pH and EC guide</a> go deeper.</p>
+      </div>
+
       <section class="mt-12" aria-labelledby="ranges-heading">
-        <h2 id="ranges-heading" class="font-heading text-2xl font-bold text-hydro-deep">Reported reference ranges</h2>
-        <p class="mt-3 max-w-3xl leading-7 text-slate">The {hydroData.cropTargets.length} records below cover five crops. Repeated crops intentionally preserve source or production context.</p>
+        <h2 id="ranges-heading" class="font-heading text-2xl font-bold text-hydro-deep">Reported reference ranges with their published context</h2>
+        <p class="mt-3 max-w-3xl leading-7 text-slate">The {hydroData.cropTargets.length} records below cover five crops with the full context each source gives. Repeated crops intentionally preserve source or production context.</p>
         <div class="mt-6"><PhEcTargetTable /></div>
       </section>
 
+      <div class="hr-prose mt-14 max-w-3xl">
+        <h2 id="ppm">Converting EC to ppm</h2>
+        <p>Many pens show ppm (also labeled TDS, total dissolved solids) instead of EC. They measure EC and multiply by a fixed factor. UC Agriculture and Natural Resources gives ppm ≈ EC (dS/m) × 640 for EC between 0.1 and 5, and notes that the real ratio for salt solutions ranges from 550 to 700 depending on which salts are dissolved. That is why the chart above uses 640 and rounds to the nearest 10.</p>
+        <p>The catch is that meters do not all use the same factor, so a ppm reading from one pen may not match another. <strong>Recommendation:</strong> set your meter to EC in mS/cm if it allows, or check its manual for the factor before comparing with any ppm chart. EC is what extension sources publish, and it does not depend on the meter's assumption.</p>
+
+        <h2 id="how-to-use">How to use the chart, step by step</h2>
+        <ol>
+          <li><strong>Calibrate the meters.</strong> Oklahoma State uses a 1.41 mS/cm standard for EC and pH 4, 7 or 10 buffers for pH. Our <a href="/best/hydroponic-ph-meter/">pH meter guide</a> covers calibration and storage.</li>
+          <li><strong>Test your source water.</strong> Missouri suggests water with EC 0.2–0.8, ideally below 1. Water already near 0.8 uses up part of a lettuce crop's budget before you add fertilizer.</li>
+          <li><strong>Mix the nutrient</strong> at the label rate for the stage, each part separately. The <a href="/nutrients-water/how-to-mix-hydroponic-nutrients/">nutrient mixing guide</a> gives the order.</li>
+          <li><strong>Set EC first.</strong> Stir, let the reading settle for a couple of minutes, then dilute with water if high or add concentrate if low (Oklahoma State).</li>
+          <li><strong>Then set pH.</strong> Adjust slowly and wait several minutes between additions. Lowering and raising pH have their own guides: <a href="/problems/hydroponic-ph-too-high/">pH too high</a> and <a href="/problems/hydroponic-ph-too-low/">pH too low</a>.</li>
+          <li><strong>Check daily.</strong> Oklahoma State checks pH and EC every day at the same time; Virginia Tech's NFT guide checks two to three times a week. Daily is safer in small reservoirs, which change fastest.</li>
+        </ol>
+
+        <h2 id="troubleshooting">Troubleshooting readings that miss the chart</h2>
+        <table class="hr-table-stack" role="table">
+          <thead><tr>{troubleshooting.headers.map((header) => <th>{header}</th>)}</tr></thead>
+          <tbody>
+            {troubleshooting.rows.map((row) => (
+              <tr>{row.map((cell, index) => <td data-label={troubleshooting.headers[index]}>{cell}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+        <p>For readings that stay out of range, see <a href="/problems/hydroponic-ec-too-high/">EC too high</a>, <a href="/problems/hydroponic-ec-too-low/">EC too low</a> and <a href="/problems/hydroponic-ph-keeps-changing/">pH keeps changing</a>.</p>
+
+        <h2 id="faq">Frequently asked questions</h2>
+        <h3>What is the best pH for hydroponics?</h3>
+        <p>5.5–6.5 for most crops (University of Missouri). If you grow one crop, use its row in the chart; for a mixed system, aim for the middle of that band and group crops whose rows overlap.</p>
+        <h3>What EC should my hydroponic system be?</h3>
+        <p>1.2–2.0 mS/cm for leafy greens and herbs (Virginia Tech) and 2.0–3.0 for fruiting crops for most of the season (University of Tennessee). Start seedlings lower: 0.5–1.0 for fruiting crops, about 1.0 for lettuce.</p>
+        <h3>What is 1.5 EC in ppm?</h3>
+        <p>About 960 ppm on the 640 factor UC ANR uses. Your meter may use a different factor, so check its manual.</p>
+        <h3>Should I adjust pH or EC first?</h3>
+        <p>EC first. Adding nutrients or water shifts pH, so Oklahoma State adjusts pH only once EC is in range.</p>
+        <h3>Why do sources give different numbers for the same crop?</h3>
+        <p>They were measured in different systems, climates and cultivars, and some are research set points rather than recommendations. Virginia Tech says its trial settings are not exact parameters for any crop or system. The <a href="#conflicts">conflict table</a> shows the main disagreements.</p>
+        <h3>How warm should the solution be?</h3>
+        <p>Oklahoma State gives about 72–75 °F (22–24 °C). Cooler water holds more oxygen; the <a href="/nutrients-water/hydroponic-reservoir-temperature/">reservoir temperature guide</a> explains the trade-off.</p>
+      </div>
+
       <section class="mt-14" aria-labelledby="sources-heading">
-        <h2 id="sources-heading" class="font-heading text-2xl font-bold text-hydro-deep">Source records</h2>
+        <h2 id="sources-heading" class="font-heading text-2xl font-bold text-hydro-deep">Source records for the context table</h2>
         <div class="mt-6 grid gap-5 lg:grid-cols-3">
           {hydroData.sources.map((source) => (
             <article id={`source-${source.id}`} class="scroll-mt-8 rounded-2xl border border-hydro-deep/10 bg-white p-6">
@@ -57,6 +280,16 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           ))}
         </div>
       </section>
+
+      <div class="hr-prose mt-14 max-w-3xl">
+        <h2 id="sources">Sources</h2>
+        <ul>
+          {pageSources.map((source) => (
+            <li><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>, {source.publisher}.</li>
+          ))}
+        </ul>
+        <p>Written by HydroRigor Editorial. Updated December 14, 2026.</p>
+      </div>
 
       <aside class="mt-12 rounded-2xl bg-hydro-deep p-7 text-white" aria-labelledby="not-dose-heading">
         <h2 id="not-dose-heading" class="font-heading text-xl font-bold">A target is not a mixing dose</h2>
