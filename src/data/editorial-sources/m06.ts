@@ -3033,6 +3033,15 @@ export const m06EditorialSources = [
     sourceType: 'government',
     locator: 'Web page read 2026-12-14 through a fetch tool. Table "Metric | US Customary" (approximate equivalents): 1.25 mL = 1/4 teaspoon; 2.5 mL = 1/2 teaspoon; 5 mL = 1 teaspoon; 15 mL = 1 tablespoon (1/2 fluid ounce); 30 mL = 1 fluid ounce; 3.84 L = 1 gallon (4 quarts, 128 fluid ounces, 16 cups)',
   },
+  {
+    id: 'ucanr-salinity-unit-conversion',
+    title: 'Salinity measurement and unit conversion',
+    publisher: 'University of California Agriculture and Natural Resources (UC ANR), Salinity Management',
+    url: 'https://ucanr.edu/sites/Salinity/Salinity_Management/Salinity_Basics/Salinity_measurement_and_unit_conversions',
+    accessedDate: '2026-12-14',
+    sourceType: 'university-extension',
+    locator: 'Web page read 2026-12-14 through a fetch tool (no author or date in the fetched text). Unit conversions: "1 dS/m = 1 mmho/cm"; "TDS (mg/L or ppm) = EC (dS/m) x 640 (EC from 0.1 to 5 dS/m)"; "TDS (mg/L or ppm) = EC (dS/m) x 800 (EC > 5 dS/m)"; "The ratio of TDS to EC of various salt solutions ranges from 550 to 700 ppm per dS/m, depending on the compositions of the solutes in the water." No meter-brand factors (500, 700) are named',
+  },
 ] as const satisfies readonly M06EditorialSource[];
 
 export const m06EditorialSourceById = new Map(

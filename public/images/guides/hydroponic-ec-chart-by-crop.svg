@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1074" width="640" height="1074" role="img" aria-labelledby="t d">
+  <title id="t">EC target ranges by crop, Oklahoma State Table 2</title>
+  <desc id="d">Range bars of EC in mS/cm. Pepper 0.8 to 1.8. Basil 1.0 to 1.6. Lettuce 1.2 to 1.8. Cucumber 1.7 to 2.0. Parsley 1.8 to 2.2. Strawberry 1.8 to 2.2. Spinach 1.8 to 2.3. Cabbage 2.5 to 3.0. Tomato 2.0 to 4.0. Eggplant 2.5 to 3.5. Broccoli 2.8 to 3.5. Leafy crops and herbs sit lowest, fruiting crops and brassicas highest. Source: Oklahoma State University Extension HLA-6722, Table 2.</desc>
+  <rect width="640" height="1074" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">EC by crop (mS/cm)</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="94" font-size="21" fill="#3F5248">Oklahoma State, Table 2</text>
+    <line x1="200" y1="150" x2="200" y2="974" stroke="#C9D6CE" stroke-width="2"/>
+    <text x="200" y="1004" font-size="20" text-anchor="middle" fill="#3F5248">0</text>
+    <line x1="300" y1="150" x2="300" y2="974" stroke="#C9D6CE" stroke-width="2"/>
+    <text x="300" y="1004" font-size="20" text-anchor="middle" fill="#3F5248">1</text>
+    <line x1="400" y1="150" x2="400" y2="974" stroke="#C9D6CE" stroke-width="2"/>
+    <text x="400" y="1004" font-size="20" text-anchor="middle" fill="#3F5248">2</text>
+    <line x1="500" y1="150" x2="500" y2="974" stroke="#C9D6CE" stroke-width="2"/>
+    <text x="500" y="1004" font-size="20" text-anchor="middle" fill="#3F5248">3</text>
+    <line x1="600" y1="150" x2="600" y2="974" stroke="#C9D6CE" stroke-width="2"/>
+    <text x="600" y="1004" font-size="20" text-anchor="middle" fill="#3F5248">4</text>
+    <text x="20" y="174" font-size="22" font-weight="800" fill="#0E1A14">Pepper</text>
+    <text x="20" y="202" font-size="20" fill="#3F5248">0.8–1.8</text>
+    <rect x="280" y="162" width="100" height="32" rx="8" fill="#52B788"/>
+    <text x="20" y="248" font-size="22" font-weight="800" fill="#0E1A14">Basil</text>
+    <text x="20" y="276" font-size="20" fill="#3F5248">1.0–1.6</text>
+    <rect x="300" y="236" width="60.00000000000001" height="32" rx="8" fill="#52B788"/>
+    <text x="20" y="322" font-size="22" font-weight="800" fill="#0E1A14">Lettuce</text>
+    <text x="20" y="350" font-size="20" fill="#3F5248">1.2–1.8</text>
+    <rect x="320" y="310" width="60.00000000000001" height="32" rx="8" fill="#52B788"/>
+    <text x="20" y="396" font-size="22" font-weight="800" fill="#0E1A14">Cucumber</text>
+    <text x="20" y="424" font-size="20" fill="#3F5248">1.7–2.0</text>
+    <rect x="370" y="384" width="30.000000000000004" height="32" rx="8" fill="#2E8B57"/>
+    <text x="20" y="470" font-size="22" font-weight="800" fill="#0E1A14">Parsley</text>
+    <text x="20" y="498" font-size="20" fill="#3F5248">1.8–2.2</text>
+    <rect x="380" y="458" width="40.000000000000014" height="32" rx="8" fill="#2E8B57"/>
+    <text x="20" y="544" font-size="22" font-weight="800" fill="#0E1A14">Strawberry</text>
+    <text x="20" y="572" font-size="20" fill="#3F5248">1.8–2.2</text>
+    <rect x="380" y="532" width="40.000000000000014" height="32" rx="8" fill="#2E8B57"/>
+    <text x="20" y="618" font-size="22" font-weight="800" fill="#0E1A14">Spinach</text>
+    <text x="20" y="646" font-size="20" fill="#3F5248">1.8–2.3</text>
+    <rect x="380" y="606" width="49.99999999999998" height="32" rx="8" fill="#2E8B57"/>
+    <text x="20" y="692" font-size="22" font-weight="800" fill="#0E1A14">Cabbage</text>
+    <text x="20" y="720" font-size="20" fill="#3F5248">2.5–3.0</text>
+    <rect x="450" y="680" width="50" height="32" rx="8" fill="#0F3D2E"/>
+    <text x="20" y="766" font-size="22" font-weight="800" fill="#0E1A14">Tomato</text>
+    <text x="20" y="794" font-size="20" fill="#3F5248">2.0–4.0</text>
+    <rect x="400" y="754" width="200" height="32" rx="8" fill="#0F3D2E"/>
+    <text x="20" y="840" font-size="22" font-weight="800" fill="#0E1A14">Eggplant</text>
+    <text x="20" y="868" font-size="20" fill="#3F5248">2.5–3.5</text>
+    <rect x="450" y="828" width="100" height="32" rx="8" fill="#0F3D2E"/>
+    <text x="20" y="914" font-size="22" font-weight="800" fill="#0E1A14">Broccoli</text>
+    <text x="20" y="942" font-size="20" fill="#3F5248">2.8–3.5</text>
+    <rect x="480" y="902" width="70.00000000000001" height="32" rx="8" fill="#0F3D2E"/>
+    <text x="400" y="1040" font-size="20" text-anchor="middle" fill="#3F5248">EC, mS/cm</text>
+  </g>
+</svg>
