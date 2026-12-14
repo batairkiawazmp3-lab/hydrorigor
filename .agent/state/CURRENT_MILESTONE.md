@@ -225,7 +225,8 @@ item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01
         ~~ID 96 `/nutrients-water/hydroponic-reservoir-temperature/`~~ (published 2026-12-10, "Hydroponic Reservoir Temperature: Ideal Range & Control"; afternoon run; plan section "nutrients", so it lives in `/nutrients-water/`).
         ~~ID 97 `/equipment/hydroponic-light-schedule/`~~ (published 2026-12-11, "Hydroponic Light Schedule: Hours & DLI by Crop").
         ~~ID 98 `/nutrients-water/how-often-change-hydroponic-water/`~~ (published 2026-12-11, "How Often to Change Hydroponic Water: Schedule by System"; afternoon run; last Stage 5 guide).
-        Next: IDs 99–100 improve the existing tool pages (plan notes), then the item is done.
+        ~~ID 99 `/tools/nutrient-mixing-calculator/`~~ (improved 2026-12-14, "Hydroponic Nutrient Calculator: Scale Label Doses by Volume": teaspoon and gram dose units, a strength box (50% seedlings per Masterblend; 50/75/100% tomato stages per Ohio State HYG-1437), up to three parts per run, plus about 1,900 words of sourced guidance with two diagrams, worked examples, stock dilution, EC check, troubleshooting and FAQ; NIST Handbook 44 and NIST Metric Kitchen registered).
+        Next: ID 100 improves `/tools/ph-ec-targets/` (plan notes), then the item is done.
         Was (monthly SEO review, 2026-12-01): ID 86 `/problems/hydroponic-root-rot/` first, ahead of plan order:
         "hydroponic root rot" 210 / difficulty 12 (Ubersuggest, US, 2026-12-01), the only Stage 5 topic with
         measurable demand in this check. "hydroponic ec too low" (ID 85) was 0 / 4, "yellow leaves hydroponics"

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="t d">
+  <title id="t">Nutrient strength by stage, as a percent of the full recipe</title>
+  <desc id="d">Bar chart. Seedlings in a Masterblend mix: 50 percent, half rates until well established. Tomato stage 1, to the second truss: 50 percent. Tomato stage 2, third to fifth truss: 75 percent. Tomato stage 3, beyond the fifth truss: 100 percent. Seedling figure from Masterblend's mixing instructions; tomato stages from Ohio State HYG-1437.</desc>
+  <rect width="640" height="640" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Strength by stage</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="92" font-size="21" fill="#3F5248">Percent of the full recipe</text>
+    <text x="20" y="150" font-size="22" font-weight="800" fill="#0E1A14">Seedlings (Masterblend)</text>
+    <rect x="20" y="164" width="290" height="44" rx="8" fill="#9BB5A5"/>
+    <text x="324" y="195" font-size="24" font-weight="800" fill="#0E1A14">50%</text>
+    <text x="20" y="262" font-size="22" font-weight="800" fill="#0E1A14">Tomato stage 1 (Ohio State)</text>
+    <rect x="20" y="276" width="290" height="44" rx="8" fill="#52B788"/>
+    <text x="324" y="307" font-size="24" font-weight="800" fill="#0E1A14">50%</text>
+    <text x="20" y="374" font-size="22" font-weight="800" fill="#0E1A14">Tomato stage 2 (Ohio State)</text>
+    <rect x="20" y="388" width="435" height="44" rx="8" fill="#2E8B57"/>
+    <text x="469" y="419" font-size="24" font-weight="800" fill="#0E1A14">75%</text>
+    <text x="20" y="486" font-size="22" font-weight="800" fill="#0E1A14">Tomato stage 3 (Ohio State)</text>
+    <rect x="20" y="500" width="580" height="44" rx="8" fill="#0F3D2E"/>
+    <text x="540" y="531" font-size="24" font-weight="800" fill="#FFFFFF">100%</text>
+    <text x="20" y="600" font-size="20" fill="#3F5248">Enter these in the Strength box</text>
+  </g>
+</svg>

@@ -27,7 +27,7 @@ export const toolNavigation = [
   {
     label: 'Nutrient Mixing Calculator',
     href: '/tools/nutrient-mixing-calculator/',
-    description: 'Scale a manufacturer-provided label dose to a reservoir volume.',
+    description: 'Scale a manufacturer label dose in mL, teaspoons or grams to your reservoir, at full or half strength.',
   },
 ] as const satisfies readonly NavigationLink[];
 

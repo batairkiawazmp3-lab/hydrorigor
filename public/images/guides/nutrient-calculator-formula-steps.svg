@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">How the nutrient calculator scales a label dose</title>
+  <desc id="d">Three steps. 1: convert the reservoir to liters; 1 US gallon is 3.785 liters. 2: convert the label dose to an amount per liter; 1 mL per gallon is 0.264 mL per liter and 1 teaspoon per gallon is 1.30 mL per liter. 3: multiply liters by the dose per liter, then by the strength, 100 percent for the full label rate or 50 percent for half strength. Repeat for each part.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Scaling a label dose</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="92" font-size="21" fill="#3F5248">Three steps, one part at a time</text>
+    <rect x="20" y="124" width="600" height="190" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="74" cy="180" r="32" fill="#2E8B57"/>
+    <text x="74" y="190" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="126" y="174" font-size="25" font-weight="800" fill="#0E1A14">Reservoir to liters</text>
+    <text x="126" y="210" font-size="21" fill="#3F5248">1 US gal = 3.785 L</text>
+    <text x="126" y="244" font-size="21" fill="#3F5248">5 gal = 18.93 L</text>
+    <text x="126" y="278" font-size="21" fill="#3F5248">(NIST Handbook 44)</text>
+    <path d="M74 314 L74 340" stroke="#9BB5A5" stroke-width="4"/>
+    <rect x="20" y="340" width="600" height="190" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="74" cy="396" r="32" fill="#2E8B57"/>
+    <text x="74" y="406" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="126" y="390" font-size="25" font-weight="800" fill="#0E1A14">Label dose per liter</text>
+    <text x="126" y="426" font-size="21" fill="#3F5248">1 mL/gal = 0.264 mL/L</text>
+    <text x="126" y="460" font-size="21" fill="#3F5248">1 tsp/gal = 1.30 mL/L</text>
+    <text x="126" y="494" font-size="21" fill="#3F5248">Grams work the same way</text>
+    <path d="M74 530 L74 556" stroke="#9BB5A5" stroke-width="4"/>
+    <rect x="20" y="556" width="600" height="190" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="74" cy="612" r="32" fill="#E0A23B"/>
+    <text x="74" y="622" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="126" y="606" font-size="25" font-weight="800" fill="#0E1A14">Multiply, then strength</text>
+    <text x="126" y="642" font-size="21" fill="#3F5248">liters × dose per liter</text>
+    <text x="126" y="676" font-size="21" fill="#3F5248">× 100% (full) or 50% (half)</text>
+    <text x="126" y="710" font-size="21" fill="#3F5248">Repeat for each part</text>
+    <rect x="20" y="776" width="600" height="96" rx="18" fill="#0F3D2E"/>
+    <text x="44" y="816" font-size="22" font-weight="800" fill="#FFFFFF">Then measure: EC first, pH second</text>
+    <text x="44" y="850" font-size="20" fill="#D8F3DC">The calculator cannot predict EC</text>
+  </g>
+</svg>

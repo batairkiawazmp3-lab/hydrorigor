@@ -10,6 +10,8 @@ import {
   convertDoseToMlPerLiter,
   convertVolumeToLiters,
   formatMeasuredAmount,
+  describeAmount,
+  US_TEASPOON_ML,
 } from '../src/lib/tools/nutrient-mixing.ts';
 import { requiredPublicRoutes, toolNavigation } from '../src/lib/navigation.ts';
 
@@ -181,6 +183,64 @@ test('known answer D: 10 L at 4 mL/US gal uses independent division', () => {
   closeTo(result.totalMl, expected);
 });
 
+test('known answer E: a US teaspoon is 1/768 gallon and 1 tsp/gal over 5 gal is 5 tsp', () => {
+  closeTo(US_TEASPOON_ML, 4.92892159375);
+  const result = calculateNutrientMix({
+    reservoirVolume: 5,
+    reservoirUnit: 'us-gallons',
+    labelDose: 1,
+    doseUnit: 'tsp-per-us-gallon',
+  });
+  closeTo(result.totalTeaspoons, 5);
+  closeTo(result.totalMl, 5 * 4.92892159375, 1e-9);
+  assert.equal(result.measure, 'volume');
+});
+
+test('known answer F: Masterblend 2.4 g/US gal over 5 gal is 12 g, 6 g at 50% strength', () => {
+  const full = calculateNutrientMix({
+    reservoirVolume: 5,
+    reservoirUnit: 'us-gallons',
+    labelDose: 2.4,
+    doseUnit: 'g-per-us-gallon',
+  });
+  closeTo(full.total, 12, 1e-9);
+  assert.equal(full.measure, 'mass');
+  assert.equal(full.totalMl, undefined);
+  assert.equal(describeAmount(full), '12 g');
+
+  const half = calculateNutrientMix({
+    reservoirVolume: 5,
+    reservoirUnit: 'us-gallons',
+    labelDose: 2.4,
+    doseUnit: 'g-per-us-gallon',
+    strengthPercent: 50,
+  });
+  closeTo(half.total, 6, 1e-9);
+});
+
+test('known answer G: a 1:100 stock at 10 mL/L over 20 L is 200 mL', () => {
+  const result = calculateNutrientMix({
+    reservoirVolume: 20,
+    reservoirUnit: 'liters',
+    labelDose: 10,
+    doseUnit: 'ml-per-liter',
+  });
+  closeTo(result.totalMl, 200);
+  assert.equal(describeAmount(result), '200 mL');
+});
+
+test('strength outside 1–100 percent is rejected', () => {
+  for (const strengthPercent of [0, 0.5, 101, Number.NaN, Number.POSITIVE_INFINITY]) {
+    assert.throws(() => calculateNutrientMix({
+      reservoirVolume: 10,
+      reservoirUnit: 'liters',
+      labelDose: 2,
+      doseUnit: 'ml-per-liter',
+      strengthPercent,
+    }), /Strength must be between 1 and 100 percent/);
+  }
+});
+
 test('zero, negative, NaN, and infinite calculator inputs are rejected', () => {
   for (const invalid of [0, -1, Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY]) {
     assert.throws(() => calculateNutrientMix({
@@ -201,6 +261,7 @@ test('zero, negative, NaN, and infinite calculator inputs are rejected', () => {
 test('unsupported units and invalid display amounts are rejected', () => {
   assert.throws(() => convertVolumeToLiters(1, 'quarts'), /Unsupported reservoir unit/);
   assert.throws(() => convertDoseToMlPerLiter(1, 'ounces-per-gallon'), /Unsupported dose unit/);
+  assert.throws(() => convertDoseToMlPerLiter(1, 'g-per-liter'), /Unsupported dose unit/);
   assert.throws(() => formatMeasuredAmount(-1), /finite, non-negative/);
   assert.equal(formatMeasuredAmount(20), '20');
   assert.equal(formatMeasuredAmount(37.85411784), '37.85');
