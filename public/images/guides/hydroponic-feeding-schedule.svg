@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1242" width="640" height="1242" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponic feeding schedule</title>
+  <desc id="d">Daily: check EC, then pH, at the same time and top up with water (Oklahoma State). Weekly: calibrate the pH meter with pH 4 and 7 buffers (University of Missouri). Every 1 to 2 weeks: add nutrients to a small garden (University of Georgia); replace a small reservoir about every 2 weeks (Oklahoma State). Every 3 to 4 weeks: fully change a small home garden (University of Georgia). Once a year: test your source water (Purdue).</desc>
+  <rect width="640" height="1242" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Hydroponic feeding schedule</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="90" font-size="20" fill="#3F5248">Daily checks, weekly calibration,</text>
+    <text x="20" y="116" font-size="20" fill="#3F5248">regular changes, a yearly water test</text>
+    <rect x="20" y="170" width="600" height="212" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="170" width="14" height="212" rx="7" fill="#3A7CA5"/>
+    <text x="54" y="212" font-size="24" font-weight="800" fill="#0E1A14">Daily</text>
+    <text x="54" y="250" font-size="22" font-weight="800" fill="#0F6B4F">EC first, then pH</text>
+    <text x="54" y="284" font-size="21" fill="#3F5248">Same time each day</text>
+    <text x="54" y="318" font-size="21" fill="#3F5248">Top up with water</text>
+    <text x="54" y="350" font-size="20" fill="#5B6B62">Oklahoma State</text>
+    <rect x="20" y="404" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="404" width="14" height="176" rx="7" fill="#2E8B57"/>
+    <text x="54" y="446" font-size="24" font-weight="800" fill="#0E1A14">Weekly</text>
+    <text x="54" y="484" font-size="22" font-weight="800" fill="#0F6B4F">Calibrate the pH meter</text>
+    <text x="54" y="518" font-size="21" fill="#3F5248">pH 4 and pH 7 buffers</text>
+    <text x="54" y="550" font-size="20" fill="#5B6B62">University of Missouri</text>
+    <rect x="20" y="602" width="600" height="212" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="602" width="14" height="212" rx="7" fill="#C8A96B"/>
+    <text x="54" y="644" font-size="24" font-weight="800" fill="#0E1A14">Every 1–2 weeks</text>
+    <text x="54" y="682" font-size="22" font-weight="800" fill="#0F6B4F">Small garden: add nutrients</text>
+    <text x="54" y="716" font-size="21" fill="#3F5248">Small tank: replace about</text>
+    <text x="54" y="750" font-size="21" fill="#3F5248">every 2 weeks</text>
+    <text x="54" y="782" font-size="20" fill="#5B6B62">Georgia; Oklahoma State</text>
+    <rect x="20" y="836" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="836" width="14" height="176" rx="7" fill="#7FB069"/>
+    <text x="54" y="878" font-size="24" font-weight="800" fill="#0E1A14">Every 3–4 weeks</text>
+    <text x="54" y="916" font-size="22" font-weight="800" fill="#0F6B4F">Small garden: full change</text>
+    <text x="54" y="950" font-size="21" fill="#3F5248">Prevents algae buildup</text>
+    <text x="54" y="982" font-size="20" fill="#5B6B62">University of Georgia</text>
+    <rect x="20" y="1034" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="1034" width="14" height="176" rx="7" fill="#0F6B4F"/>
+    <text x="54" y="1076" font-size="24" font-weight="800" fill="#0E1A14">Once a year</text>
+    <text x="54" y="1114" font-size="22" font-weight="800" fill="#0F6B4F">Test your source water</text>
+    <text x="54" y="1148" font-size="21" fill="#3F5248">pH, alkalinity, Ca, Mg, EC</text>
+    <text x="54" y="1180" font-size="20" fill="#5B6B62">Purdue</text>
+  </g>
+</svg>

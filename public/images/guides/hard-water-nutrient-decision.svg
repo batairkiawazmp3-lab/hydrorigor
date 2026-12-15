@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1044" width="640" height="1044" role="img" aria-labelledby="t d">
+  <title id="t">Hard tap water: what to do</title>
+  <desc id="d">Step 1: test pH, alkalinity, calcium, magnesium and EC; UMass says always include both pH and alkalinity. Step 2: if alkalinity is above 160 ppm, neutralize it with acid or use reverse osmosis water (University of Missouri, Oklahoma State). Step 3: if calcium is below 150 ppm, count it toward the recipe: a 170 ppm calcium target minus 29 ppm in the water leaves 141 ppm to add (University of Arizona). Step 4: if EC is above 1 or calcium above 150 ppm, use reverse osmosis water, which removes 95 to 99 percent of dissolved salts (University of Missouri, UMass).</desc>
+  <rect width="640" height="1044" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Hard tap water: what to do</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="90" font-size="20" fill="#3F5248">Test it, count its calcium,</text>
+    <text x="20" y="116" font-size="20" fill="#3F5248">tame alkalinity or switch to RO</text>
+    <rect x="20" y="170" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="170" width="14" height="176" rx="7" fill="#3A7CA5"/>
+    <text x="54" y="212" font-size="24" font-weight="800" fill="#0E1A14">1. Test the water</text>
+    <text x="54" y="250" font-size="22" font-weight="800" fill="#0F6B4F">pH, alkalinity, Ca, Mg, EC</text>
+    <text x="54" y="284" font-size="21" fill="#3F5248">Always both pH and alkalinity</text>
+    <text x="54" y="316" font-size="20" fill="#5B6B62">UMass</text>
+    <rect x="20" y="368" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="368" width="14" height="176" rx="7" fill="#C8A96B"/>
+    <text x="54" y="410" font-size="24" font-weight="800" fill="#0E1A14">2. Alkalinity over 160 ppm?</text>
+    <text x="54" y="448" font-size="22" font-weight="800" fill="#0F6B4F">Add acid or use RO water</text>
+    <text x="54" y="482" font-size="21" fill="#3F5248">Expect pH to keep rising</text>
+    <text x="54" y="514" font-size="20" fill="#5B6B62">Missouri; Oklahoma State</text>
+    <rect x="20" y="566" width="600" height="248" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="566" width="14" height="248" rx="7" fill="#2E8B57"/>
+    <text x="54" y="608" font-size="24" font-weight="800" fill="#0E1A14">3. Calcium under 150 ppm?</text>
+    <text x="54" y="646" font-size="22" font-weight="800" fill="#0F6B4F">Count it in the recipe</text>
+    <text x="54" y="680" font-size="21" fill="#3F5248">Target 170 ppm Ca</text>
+    <text x="54" y="714" font-size="21" fill="#3F5248">Water has 29 ppm</text>
+    <text x="54" y="748" font-size="21" fill="#3F5248">Add 141 ppm</text>
+    <text x="54" y="780" font-size="20" fill="#5B6B62">University of Arizona</text>
+    <rect x="20" y="836" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="836" width="14" height="176" rx="7" fill="#0F6B4F"/>
+    <text x="54" y="878" font-size="24" font-weight="800" fill="#0E1A14">4. EC over 1 or Ca over 150?</text>
+    <text x="54" y="916" font-size="22" font-weight="800" fill="#0F6B4F">Use reverse osmosis water</text>
+    <text x="54" y="950" font-size="21" fill="#3F5248">Removes 95–99% of salts</text>
+    <text x="54" y="982" font-size="20" fill="#5B6B62">Missouri; UMass</text>
+  </g>
+</svg>
