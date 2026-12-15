@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1086" width="640" height="1086" role="img" aria-labelledby="t d">
+  <title id="t">Best systems for organic feed</title>
+  <desc id="d">Rank 1, substrate containers and Dutch buckets: about 9 to 36 percent less yield than mineral nutrients (Alneyadi et al. 2024, Son et al. Purdue). Rank 2, deep water culture: 15 to 44 percent behind substrate containers on the same organic fertilizer (Chowdhury et al. 2024, Ohio State). Rank 3, NFT: 23.5 to 40.3 percent of mineral yield (Liu et al. 2025) and 29 to 60 percent behind substrate containers (Ohio State). Kratky: no trial found.</desc>
+  <rect width="640" height="1086" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Best systems for organic feed</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="90" font-size="20" fill="#3F5248">Ranked by lettuce and strawberry</text>
+    <text x="20" y="116" font-size="20" fill="#3F5248">trials, best first</text>
+    <rect x="20" y="170" width="600" height="212" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="170" width="14" height="212" rx="7" fill="#0F6B4F"/>
+    <text x="54" y="212" font-size="24" font-weight="800" fill="#0E1A14">1. Media: buckets, containers</text>
+    <text x="54" y="250" font-size="22" font-weight="800" fill="#0F6B4F">About 9–36% less than mineral</text>
+    <text x="54" y="284" font-size="21" fill="#3F5248">Perlite or peat</text>
+    <text x="54" y="318" font-size="21" fill="#3F5248">around the roots</text>
+    <text x="54" y="350" font-size="20" fill="#5B6B62">Alneyadi 2024; Purdue</text>
+    <rect x="20" y="404" width="600" height="212" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="404" width="14" height="212" rx="7" fill="#3A7CA5"/>
+    <text x="54" y="446" font-size="24" font-weight="800" fill="#0E1A14">2. Deep water culture</text>
+    <text x="54" y="484" font-size="22" font-weight="800" fill="#0F6B4F">15–44% behind media</text>
+    <text x="54" y="518" font-size="21" fill="#3F5248">Same organic feed</text>
+    <text x="54" y="552" font-size="21" fill="#3F5248">Aerate hard</text>
+    <text x="54" y="584" font-size="20" fill="#5B6B62">Ohio State 2024</text>
+    <rect x="20" y="638" width="600" height="212" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="638" width="14" height="212" rx="7" fill="#C8A96B"/>
+    <text x="54" y="680" font-size="24" font-weight="800" fill="#0E1A14">3. NFT</text>
+    <text x="54" y="718" font-size="22" font-weight="800" fill="#0F6B4F">23.5–40.3% of mineral yield</text>
+    <text x="54" y="752" font-size="21" fill="#3F5248">29–60% behind media</text>
+    <text x="54" y="786" font-size="21" fill="#3F5248">Biofilm, high nitrite</text>
+    <text x="54" y="818" font-size="20" fill="#5B6B62">Liu 2025; Ohio State 2024</text>
+    <rect x="20" y="872" width="600" height="182" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="872" width="14" height="182" rx="7" fill="#5B6B62"/>
+    <text x="54" y="914" font-size="24" font-weight="800" fill="#0E1A14">Kratky</text>
+    <text x="54" y="952" font-size="22" font-weight="800" fill="#0F6B4F">No trial found</text>
+    <text x="54" y="986" font-size="21" fill="#3F5248">Still, unaerated water</text>
+    <text x="54" y="1020" font-size="21" fill="#3F5248">Use mineral nutrients</text>
+  </g>
+</svg>
