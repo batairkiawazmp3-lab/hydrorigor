@@ -202,6 +202,12 @@ below are report rows that match each topic; the page they land on is not confir
         71.0, "diy dwc hydroponics" 1 at 48.0; check which beginner queries it shares with
         `/best/hydroponic-systems-for-beginners/` and keep the two intents distinct (build it yourself vs what to buy).
 
+Added 2026-12-15 by the Tuesday content run: the queue was empty except item 32 (dated for the 2027-01-01
+review), so, following the 2026-12-11 owner direction (strengthen pages Google already shows rather than publish
+new ones), the run took the highest-impression page that had never had a strengthening pass.
+
+38. [x] `/nutrients-water/hydroponic-nutrients/` — strengthening pass done 2026-12-15 (title kept; first sentence answers what hydroponic nutrients are with pH, EC, check and replace intervals; new "How to test nutrient levels" section (Kentucky, Oklahoma State, SARE FNE24-085 EC-vs-ion data), "Hydroponic feeding schedule" section with a schedule card and a two-week vs three-to-four-week source conflict, "Nutrients for a small hydro setup" (Georgia C1315, Kratky CTAHR), "Hard water and hydroponic nutrients" with a decision diagram and source-limits conflict table (Missouri, UMass, Purdue, University of Arizona subtraction example); troubleshooting table; two new sources (UMass water quality, Arizona CEAC Ch. 10); 7 new internal links). Search Console (Nov 12–Dec 9, checked 2026-12-11): 83 impressions at 66.6, 0 clicks; matching queries "nutrients for small hydro setup" 12 at 82.0, "hard water hydroponic nutrients" 10 at 82.8, "hydroponic feeding basics" 3 at 73.7, "how to test nutrient levels in hydroponics" 3 at 81.0, "hydroponic feeding schedule" 1 at 58.0 (page not confirmed per query).
+
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 

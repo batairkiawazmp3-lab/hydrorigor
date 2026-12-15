@@ -1,10 +1,10 @@
 ---
 title: "Hydroponic Nutrients: pH, EC & Mixing Guide for Beginners"
-description: "Hydroponic nutrients explained: the 17 essential elements, pH 5.5–6.5, EC by crop, how to mix A/B solutions safely and how to spot deficiencies."
+description: "Hydroponic nutrients basics: a complete A/B nutrient at pH 5.5–6.5, EC 1.0–2.0+ by crop, checked daily and replaced every ~2 weeks. Hard water and testing."
 route: "hydroponic-nutrients"
 publishDate: 2026-09-12
-updatedDate: 2026-11-12
-author: "Najeeb"
+updatedDate: 2026-12-15
+author: "HydroRigor Editorial"
 category: "nutrients"
 tags: ["nutrients", "beginner", "water-quality"]
 sources:
@@ -28,15 +28,65 @@ sources:
     url: "https://cales.arizona.edu/strawberry/Hydroponic_Strawberry_Information_Website/Irrigation.html"
     publisher: "University of Arizona CEAC Hydroponic Strawberry Information Website"
     accessedDate: 2026-11-02
+  - id: "umass-water-quality-crop-production"
+    title: "Water Quality for Crop Production"
+    url: "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/greenhouse-best-management-practices-bmp-manual/water-quality-for-crop-production"
+    publisher: "UMass Extension Greenhouse Crops and Floriculture Program"
+    accessedDate: 2026-12-15
+  - id: "arizona-ceac-fertigation-ch10"
+    title: "Fertigation Systems and Nutrient Solutions (Chapter 10)"
+    url: "https://www.ceac.arizona.edu/sites/default/files/Ch10.pdf"
+    publisher: "University of Arizona Controlled Environment Agriculture Center"
+    accessedDate: 2026-12-15
+  - id: "purdue-alkalinity-ho242"
+    title: "Alkalinity Management in Soilless Substrates (HO-242-W)"
+    url: "https://www.extension.purdue.edu/extmedia/HO/HO-242-W.pdf"
+    publisher: "Purdue Extension"
+    accessedDate: 2026-11-29
+  - id: "uga-home-hydroponics"
+    title: "Hydroponic Gardening for the Homeowner and Small Grower"
+    url: "https://extension.uga.edu/publications/detail.html?number=C1315&title=hydroponic-gardening-for-the-homeowner-and-small-grower"
+    publisher: "University of Georgia Cooperative Extension"
+    accessedDate: 2026-12-13
+  - id: "ctahr-kratky-lettuce-stock-solutions"
+    title: "Fertilizer Stock Solutions for Lettuce"
+    url: "https://www.ctahr.hawaii.edu/Hawaii/downloads/Fertilizer_Stock_Solutions_for_lettuce.pdf"
+    publisher: "University of Hawaii CTAHR"
+    accessedDate: 2026-12-10
+  - id: "uky-monitoring-ph-ec"
+    title: "Monitoring pH and EC in Greenhouse Production (CCD-TA-01)"
+    url: "https://ccd.uky.edu/sites/default/files/2025-06/ccd-ta-01_monitoring-ph-ec.pdf"
+    publisher: "University of Kentucky Center for Crop Diversification"
+    accessedDate: 2026-11-06
+  - id: "sare-fne24-085-nutrient-replacement"
+    title: "Nutrient Replacement Strategies for Hydroponics (FNE24-085)"
+    url: "https://projects.sare.org/project-reports/fne24-085/"
+    publisher: "USDA Sustainable Agriculture Research and Education (SARE)"
+    accessedDate: 2026-12-01
+  - id: "ohio-state-tomato-nutrient-solution"
+    title: "Hydroponic Nutrient Solution for Optimized Greenhouse Tomato Production (HYG-1437)"
+    url: "https://cfaes.osu.edu/fact-sheet/hydroponic-nutrient-solution-optimized-greenhouse-tomato-production"
+    publisher: "The Ohio State University CFAES"
+    accessedDate: 2026-12-12
+  - id: "ifas-tabletop-hydroponics"
+    title: "Tabletop Hydroponics Tutorial"
+    url: "https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/tabletop-hydroponics/"
+    publisher: "UF/IFAS Extension Gardening Solutions"
+    accessedDate: 2026-11-15
+  - id: "masterblend-mixing-instructions"
+    title: "4-18-38 Tomato Formula Mixing Instructions"
+    url: "https://www.masterblend.com/wp-content/uploads/2022/09/Masterblend-4-18-38-Mixing-Instructions-092922.pdf"
+    publisher: "Masterblend International"
+    accessedDate: 2026-11-15
 affiliateDisclosure: false
 commercialDestinationIds: []
 draft: false
 ---
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-In hydroponics there is no soil to hold a reserve of food, so everything a plant needs to grow has to be dissolved in the water you give it. Get the nutrient solution right and plants grow faster and cleaner than in soil. Get it wrong and you see yellow leaves, burned edges or stalled growth within days.
+**Hydroponic nutrients are a complete fertilizer dissolved in water: use one made for hydroponics (usually two parts, A and B), keep the solution at pH 5.5–6.5 and an EC of about 1.0 for basil up to 2.0 or more for tomatoes, check both daily, and replace a small reservoir about every two weeks** (University of Missouri Extension; Oklahoma State Extension). Hard tap water changes that recipe, so test your water first.
 
-The good news is that you only need to control four things: **use a complete hydroponic nutrient, mix it in the right order, keep EC (strength) in the right range for your crop, and keep pH where roots can take nutrients up.** This guide explains each one, with the numbers from university extension sources.
+There is no soil to hold a reserve of food, so everything a plant needs has to be in the water you give it. Get the solution right and plants grow fast and clean. Get it wrong and you see yellow leaves, burned edges or stalled growth within days. This guide covers the basics with numbers from university extension sources: what to buy, how to mix it, how to test it, a feeding schedule, and what to do about hard water.
 
 <KeyTargets
   title="Hydroponic nutrients: the numbers to know"
@@ -49,58 +99,52 @@ The good news is that you only need to control four things: **use a complete hyd
   ]}
 />
 
-![Four-step diagram for mixing hydroponic nutrients: start with clean water, add part A and stir, add part B and stir, then check EC first and pH last.](/images/guides/nutrients-mixing-steps.svg)
-
 ## Quick answer
 
 | Question | Short answer | Source |
 | --- | --- | --- |
-| What do plants need? | 17 essential elements; plants get carbon, hydrogen and oxygen from air and water, the rest from your solution | Penn State Extension |
-| What pH? | 5.5–6.5 for most hydroponic crops; solutions are usually run near 5.5–6.0 | University of Missouri; Oklahoma State |
-| What EC? | Depends on the crop, from about 1.0 for basil to 2.0 and above for tomatoes | Oklahoma State (crop table below) |
+| What do plants need? | 17 essential elements; carbon, hydrogen and oxygen come from air and water, the other 14 from your solution | Penn State Extension |
+| What pH? | 5.5–6.5 for most hydroponic crops; often run near 5.5–6.0 | University of Missouri; Oklahoma State |
+| What EC? | About 1.0 for basil to 2.0 and above for tomatoes (crop table below) | Oklahoma State |
 | How often to check? | pH and EC daily, at the same time of day | Oklahoma State |
 | How often to replace? | About every two weeks for a small reservoir | Oklahoma State |
 | Water temperature? | About 72–75 °F (22–24 °C) | Oklahoma State |
-| What water? | Ideally starting EC below 1 dS/m, sodium below 50 ppm | University of Missouri |
+| What water? | Starting EC ideally below 1, alkalinity 40–160 ppm, sodium below 50 ppm | University of Missouri |
 
 ## What "complete" hydroponic nutrients contain
 
-Penn State Extension lists 17 elements plants need. Carbon, hydrogen and oxygen come from air and water. The other 14 have to be in your solution:
+Penn State Extension lists 17 essential elements plants need: macronutrients and micronutrients. The 14 that must be in your solution:
 
 | Group | Elements | What they do (Penn State) |
 | --- | --- | --- |
-| Primary macronutrients | Nitrogen (N), phosphorus (P), potassium (K) | Proteins and growth (N); energy transfer and roots (P); water balance and enzymes (K) |
-| Secondary macronutrients | Calcium (Ca), magnesium (Mg), sulfur (S) | Cell walls and signaling (Ca); the center of chlorophyll (Mg); proteins (S) |
-| Micronutrients | Iron, manganese, boron, zinc, copper, chlorine, molybdenum, nickel | Photosynthesis, enzymes and cell division, needed in tiny amounts |
+| Primary macronutrients | Nitrogen (N), phosphorus (P), potassium (K) | Growth and proteins; energy and roots; water balance |
+| Secondary macronutrients | Calcium (Ca), magnesium (Mg), sulfur (S) | Cell walls; the center of chlorophyll; proteins |
+| Micronutrients | Iron, manganese, boron, zinc, copper, chlorine, molybdenum, nickel | Enzymes and photosynthesis, in tiny amounts |
 
-**Recommendation:** buy a nutrient labeled for hydroponics that lists calcium, magnesium and the micronutrients, not just N-P-K. Ordinary garden fertilizers are designed to work with soil, which supplies many of these elements; in water nothing fills the gap. For an overview of product types, see [the best hydroponic nutrients for home growers](/best/hydroponic-nutrients-for-home-growers/) and [powder vs liquid hydroponic nutrients](/nutrients-water/powder-vs-liquid-hydroponic-nutrients/).
+**Recommendation:** buy a nutrient labeled for hydroponics that lists calcium, magnesium and micronutrients, not just N-P-K. Garden fertilizers rely on soil to supply part of the diet; in water nothing fills the gap. To compare products, see [the best hydroponic nutrients for home growers](/best/hydroponic-nutrients-for-home-growers/) and [powder vs liquid hydroponic nutrients](/nutrients-water/powder-vs-liquid-hydroponic-nutrients/).
 
-## Why two-part (A/B) nutrients exist
+### Why two-part (A/B) nutrients exist
 
-Many hydroponic nutrients come as two or three bottles or bags. The University of Missouri explains why: calcium fertilizers react with phosphate and sulfate fertilizers and form insoluble solids that settle out, so roots can no longer use them. Keeping them in separate concentrates stops that reaction.
-
-That leads to the one mixing rule you must never break: **never pour concentrate A straight into concentrate B.** Always dilute each in the full volume of water first.
+The University of Missouri explains that calcium fertilizers react with phosphate and sulfate fertilizers and form solids roots cannot use. Keeping them in separate concentrates stops that. Hence the one rule never to break: **never pour concentrate A straight into concentrate B.** Dilute each in the full volume of water first. Kratky's lettuce stock-solution handout from the University of Hawaii says the same: the stocks react when concentrated but not once diluted in the tank.
 
 ## How to mix a nutrient solution
 
+![Four-step diagram for mixing hydroponic nutrients: start with clean water, add part A and stir, add part B and stir, then check EC first and pH last.](/images/guides/nutrients-mixing-steps.svg)
+
+*Mix in this order every time: water, part A, part B, then EC, then pH.*
+
 1. **Start with clean water** in the reservoir, close to your target temperature.
-2. **Add part A**, measured from the label for your reservoir volume, and stir until fully dissolved. Missouri advises dissolving each formulation completely before combining.
+2. **Add part A**, measured from the label for your volume, and stir until dissolved. Missouri advises dissolving each formulation completely before adding the next.
 3. **Add part B** (and C, if your program has one) the same way.
-4. **Check EC first.** Oklahoma State says to get EC in range before adjusting pH: add concentrate if it is low, or dilute with water if it is high.
-5. **Adjust pH last**, in small steps, waiting a few minutes between additions.
-6. **Record** the EC, pH and date.
+4. **Check EC first.** Oklahoma State: add concentrate if EC is low, dilute with water if it is high.
+5. **Adjust pH last**, in small steps, waiting several minutes between additions.
+6. **Record** EC, pH and the date.
 
-Use the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) to scale the label dose to your reservoir, and the step-by-step [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) guide for more detail.
+The [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) scales a label dose to your reservoir, and [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) has more detail.
 
-## EC: how strong the solution is
+## EC and pH by crop
 
-Electrical conductivity (EC) measures the total amount of dissolved salts. Higher EC means a stronger solution. Oklahoma State recommends reading it in mS/cm. The University of Missouri adds an important limit: **EC tells you the total, not whether each nutrient is in balance**, which is why you start from a complete, correctly mixed product rather than chasing a number.
-
-Meters that display "ppm" convert EC with a built-in factor, and different meters use different factors. Record EC in mS/cm so your numbers always mean the same thing.
-
-### EC and pH ranges by crop
-
-Oklahoma State Extension publishes a general chart. A selection:
+EC (electrical conductivity) measures total dissolved salts: higher EC, stronger solution. Read it in mS/cm; meters showing "ppm" convert EC with built-in factors that differ between brands. pH controls whether roots can take nutrients up. Oklahoma State's general chart:
 
 | Crop | EC (mS/cm) | pH |
 | --- | --- | --- |
@@ -109,77 +153,115 @@ Oklahoma State Extension publishes a general chart. A selection:
 | Peppers | 0.8–1.8 | 5.5–6.0 |
 | Cucumber | 1.7–2.0 | 5.0–5.5 |
 | Spinach | 1.8–2.3 | 6.0–7.0 |
-| Parsley | 1.8–2.2 | 6.0–6.5 |
 | Tomato | 2.0–4.0 | 6.0–6.5 |
 | Strawberry | 1.8–2.2 | 6.0 |
 
-**Use crop-specific research when it exists.** General charts and crop studies don't always agree. For strawberries, the University of Arizona's controlled-environment work recommends a much weaker solution, an EC of 1.0 or less, and pH 5.5–6.0. HydroRigor's crop guides use crop-specific figures where they exist: see [hydroponic strawberries](/crops/hydroponic-strawberries/), [hydroponic lettuce](/crops/hydroponic-lettuce/), [hydroponic nutrients for tomatoes](/nutrients-water/hydroponic-nutrients-for-tomatoes/) and the sourced [pH and EC target table](/tools/ph-ec-targets/).
+**Crop studies can disagree with general charts.** For strawberries, the University of Arizona's controlled-environment work recommends EC 1.0 or less and pH 5.5–6.0, far weaker than the chart. Our crop guides use crop-specific figures where they exist: see [hydroponic strawberries](/crops/hydroponic-strawberries/), [hydroponic lettuce](/crops/hydroponic-lettuce/), [hydroponic nutrients for tomatoes](/nutrients-water/hydroponic-nutrients-for-tomatoes/) and the [pH and EC chart for 25 crops](/tools/ph-ec-targets/).
 
-## pH: whether roots can take nutrients up
+**Adjusting pH:** to lower it, Missouri lists citric or acetic acid as safest to handle, then phosphoric or sulfuric; commercial "pH down" contains these acids. To raise it, use potassium bicarbonate or potassium hydroxide ("pH up"); Missouri warns against sodium-based bases. Add a few drops, stir, wait several minutes, re-test. If pH will not stay put, see [why hydroponic pH keeps changing](/problems/hydroponic-ph-keeps-changing/).
 
-pH controls nutrient availability. Oklahoma State notes that nutrients are most available in the pH 5–6 range, and the University of Missouri gives 5.5–6.5 as the rule of thumb for most hydroponic crops.
+## How to test nutrient levels in hydroponics
 
-- **To lower pH:** Missouri lists citric or acetic acid as the safest to handle, then phosphoric or sulfuric acid; nitric acid is the most hazardous. Commercial "pH down" products contain these acids.
-- **To raise pH:** potassium bicarbonate or potassium hydroxide ("pH up"). Missouri warns against sodium-based bases, which can be toxic to plants.
-- **Go slowly:** add a few drops, stir, wait several minutes and re-test.
+Home growers test with two handheld meters, EC and pH. The University of Kentucky calls portable handheld meters "accurate and affordable".
 
-pH drifts as plants feed, so expect to adjust it regularly, especially in small reservoirs.
+1. **Calibrate.** pH meter weekly with pH 4 and pH 7 buffers (Missouri); EC meter with a 1.41 mS/cm standard (Oklahoma State).
+2. **Rinse** the probe in distilled water, which "does not conduct electricity" (Kentucky).
+3. **Take the reading from the reservoir** after the pump has run or you have stirred, and let it stabilize; Oklahoma State says this "may take a couple of minutes".
+4. **Read EC, then pH**, at the same time every day.
+5. **Store the pH probe** in pH 4 buffer or storage solution, never plain water (Kentucky). Expect a probe to last 1–2 years (Missouri).
 
-## Start with good water
+Avoid pH test strips in nutrient solutions; fertilizer dyes can distort the color.
 
-Your tap water already contains dissolved minerals. The University of Missouri gives these targets for source water:
+**What a meter cannot tell you.** EC reports the total, not the balance. Missouri warns EC can be "on target" while individual nutrients are out of balance. A SARE-funded farm trial in Connecticut measured it: EC accounted for only about 43–50% of the variation in phosphorus, potassium, calcium, magnesium and sulfur, and about 5% for nitrogen; the report concludes "EC alone was not predictive of individual nutrient concentrations". (A farmer-led trial, not peer reviewed.)
 
-| Measure | Target |
-| --- | --- |
-| EC | 0.2–0.8 dS/m, ideally below 1 |
-| pH | 5.5–7.0 |
-| Alkalinity | 40–160 ppm as calcium carbonate |
-| Sodium | Below 50 ppm |
-| Chlorine | Below 70 ppm |
-| Calcium | Below 150 ppm |
-| Boron | Below 0.5 ppm |
+That is why replacing the solution on a schedule matters: it resets the balance a meter cannot see. A lab analysis of the solution is the only way to see each element; the University of Arizona's fertigation chapter describes closed systems being "analyzed for pH and nutrients" and adjusted. None of the sources we read gives a lab-test interval for home growers, so we don't suggest one. For a home tank, a scheduled change does the same job more cheaply. For a choice of meter, see [how to choose and calibrate a pH meter](/best/hydroponic-ph-meter/).
 
-Alkalinity matters more than many beginners expect. Above about 160 ppm you need more acid to move pH; below about 40 ppm, pH swings easily. Oklahoma State adds that alkalinity above 75 ppm pushes pH up over time, so check pH more often. If your water is hard or salty, filtered or reverse-osmosis water gives you a cleaner start. Ask your water supplier for a report, or send your water to a lab for testing.
+## Hydroponic feeding schedule
 
-## Look after your meters
+![Feeding schedule card: daily, check EC then pH at the same time; weekly, calibrate the pH meter with pH 4 and 7 buffers; every 1 to 2 weeks, add nutrients to a small garden and replace a small reservoir about every 2 weeks; every 3 to 4 weeks, fully change a small home garden; once a year, test your source water.](/images/guides/hydroponic-feeding-schedule.svg)
 
-Meters that read wrong are worse than no meter at all.
+*A home feeding routine built from Oklahoma State (daily checks, about 2-week changes), the University of Missouri (weekly calibration), the University of Georgia (small gardens) and Purdue (yearly water test).*
 
-- Calibrate the pH meter weekly with pH 4 and pH 7 buffers (University of Missouri); calibrate EC meters with a standard such as 1.41 mS/cm (Oklahoma State).
-- Rinse probes with distilled or deionised water between readings.
-- Never store a pH probe in plain water; use storage solution or pH 4 buffer.
-- Expect a pH probe to last 1–2 years (Missouri).
-- Avoid pH test strips in nutrient solutions; fertilizer dyes can distort the color.
+| When | Task | Source |
+| --- | --- | --- |
+| Daily | Check EC, then pH, same time of day; top up with water as plants drink | Oklahoma State |
+| Weekly | Calibrate the pH meter at pH 4 and 7 | University of Missouri |
+| Every 1–2 weeks | Small gardens probably need nutrients added | University of Georgia C1315 |
+| About every 2 weeks | Replace the whole solution in a small reservoir | Oklahoma State |
+| Every 3–4 weeks | Completely change a small home garden's water to prevent algae | University of Georgia C1315 |
+| At least once a year | Test your source water | Purdue HO-242 |
 
-For what to look for when buying one, see [how to choose and calibrate a pH meter](/best/hydroponic-ph-meter/).
+**Note the conflict:** Oklahoma State replaces a small reservoir about every two weeks; Georgia changes a small home garden every three to four weeks and adds nutrients in between. The two-week rule is the safer default for a beginner without lab tests; the longer interval works if you add nutrients and EC stays in range. Our guide on [how often to change hydroponic water](/nutrients-water/how-often-change-hydroponic-water/) compares more sources by system.
+
+**By growth stage:** start seedlings weak. Masterblend's instructions say to use half rates "during initial growth until seedlings are well established", and Ohio State's tomato fact sheet runs half strength in the first stage and three-quarter strength in the second when only a full-strength recipe is available.
+
+## Nutrients for a small hydro setup
+
+A jar, tote or countertop unit holds little water, so EC and pH drift faster than in a big tank. The University of Georgia's small-garden advice for home growers:
+
+- Start with **the lightest fertilizer rate on the label**.
+- Adjust water to pH **6.2–6.8**, after every water change.
+- Add nutrients every **1–2 weeks** and change all the water every **3–4 weeks**.
+
+Georgia's pH range sits higher than Missouri's 5.5–6.5; the two overlap at 6.2–6.5, a sensible target if you follow both.
+
+**No meter yet?** B. A. Kratky's handout (University of Hawaii) gives a no-meter dose for his own two lettuce stock solutions: ½ ounce (1 tablespoon) of each per gallon of tank water, which brings the tank to about EC 1.5. That figure applies only to his recipe; for a bottled nutrient, follow its label and scale it with the [nutrient calculator](/tools/nutrient-mixing-calculator/). For a no-pump jar or bucket, see [Kratky hydroponics](/systems/kratky-hydroponics/).
+
+Pod-style countertop units have their own rule: UF/IFAS advises against well or soft water in them, because it can damage the system and affect growth.
+
+## Hard water and hydroponic nutrients
+
+Hard water holds a lot of calcium and magnesium; UMass Extension defines hardness as "an indication of the amount of calcium and magnesium in the water". It usually comes with high **alkalinity** (bicarbonates and carbonates), which acts like lime and keeps pushing pH up. Purdue says water alkalinity, not water pH, is usually the real source of high-pH problems.
+
+![Hard water decision card: test pH, alkalinity, calcium, magnesium and EC; if alkalinity is above 160 ppm, neutralize it with acid or use reverse osmosis water; if calcium is below 150 ppm, count it toward the recipe, for example a 170 ppm calcium target minus 29 ppm in the water leaves 141 ppm to add; if EC is above 1 or calcium above 150 ppm, use reverse osmosis water, which removes 95 to 99 percent of dissolved salts.](/images/guides/hard-water-nutrient-decision.svg)
+
+*What to do with hard tap water, from the University of Missouri (limits), the University of Arizona (subtracting the water's calcium) and UMass (reverse osmosis).*
+
+**What to do:**
+
+1. **Get a water test** for pH, alkalinity, calcium, magnesium, sodium and EC; your supplier's report may list them. UMass: tests "should always include both pH and alkalinity", because pH alone says nothing about alkalinity.
+2. **Compare it with the limits** in the table below.
+3. **Count the calcium and magnesium you already have.** The University of Arizona's worked recipe subtracts the source water: a target of 170 ppm calcium with 29 ppm in the water leaves 141 ppm to add. Ohio State's tomato recipes are written for RO water; with hard water a full label dose adds its calcium and magnesium on top of what is already there, so watch EC and keep it inside your crop's range.
+4. **Tame alkalinity.** Oklahoma State notes alkalinity above 75 ppm pushes pH up over time; it can be removed with acid, acidic fertilizer or reverse osmosis. Expect to use more pH down and check pH more often.
+5. **Switch to reverse osmosis (RO) water** if the water fails on EC, sodium or calcium. UMass says RO removes 95 to 99 percent of dissolved salts. RO water has almost no alkalinity, so pH will swing more easily (Missouri: below about 40 ppm pH changes constantly); a complete nutrient with calcium and magnesium matters even more.
+
+### Source water limits, and where sources disagree
+
+| Measure | University of Missouri | Other sources |
+| --- | --- | --- |
+| EC | Ideally below 1 (0.2–0.8) | UMass: 0–1.5 acceptable, below 1 for seedlings |
+| Alkalinity (ppm CaCO3) | 40–160 | UMass: 0–100 desirable, 30–60 optimum; Purdue: 120 likely causes high pH |
+| Calcium | Below 150 ppm | UMass: 40–100 ppm desirable |
+| Magnesium | Below 75 ppm | UMass: 30–50 ppm desirable |
+| Sodium | Below 50 ppm | UMass: below 50 ppm |
+| Boron | Below 0.5 ppm | — |
+
+UMass and Purdue write for greenhouse irrigation water and substrates, Missouri for hydroponic solutions, so for hydroponics we lead with Missouri's limits. UMass also notes that water with moderate alkalinity "can be an important source of Ca and Mg", so moderately hard water is not automatically bad. If pH climbs anyway, see [hydroponic pH too high](/problems/hydroponic-ph-too-high/).
 
 ## What to buy to mix and check a solution
 
 | Item | Look for | Why |
 | --- | --- | --- |
-| Complete hydroponic nutrient | Labeled for hydroponics; lists calcium, magnesium and micronutrients, not just N-P-K | Plants need 14 elements from the solution (Penn State) |
-| EC meter | Reads in mS/cm | Record EC in mS/cm; ppm scales differ between meters |
-| EC calibration standard | 1.41 mS/cm | Oklahoma State |
-| pH meter | Calibratable, with a replaceable probe | Probes last 1–2 years (University of Missouri) |
-| pH 4 and pH 7 buffers, storage solution | For weekly calibration and probe storage | University of Missouri |
-| pH up and pH down | Small bottles; add in small steps | Adjust pH after EC |
-| Measuring syringes or cups | Marked in mL | Scale the label dose to your reservoir |
-| Filtered or RO water (if needed) | Only if your water fails the targets above | Hard or salty water |
+| Complete hydroponic nutrient | Lists Ca, Mg and micronutrients | 14 elements must come from the solution (Penn State) |
+| EC meter and 1.41 mS/cm standard | Reads in mS/cm | Oklahoma State |
+| pH meter | Calibratable, replaceable probe | Probes last 1–2 years (Missouri) |
+| pH 4 and 7 buffers, storage solution | For weekly calibration | Missouri; Kentucky |
+| pH up and pH down | Small bottles | Adjust pH after EC |
+| Measuring syringes or cups | Marked in mL | Scale the label dose |
+| RO water (if needed) | Only if your water fails the limits above | Hard or salty water |
 
-For nutrient product types, see [the best hydroponic nutrients for home growers](/best/hydroponic-nutrients-for-home-growers/).
+## Troubleshooting
 
-## Reading your plants: deficiency and excess
-
-| What you see | Likely cause (Penn State) | First check |
+| What you see | Likely cause (Penn State unless noted) | First check |
 | --- | --- | --- |
-| Pale, light green plants, slow growth | Nitrogen shortage | EC too low, or solution old |
-| Yellowing between veins on **new** leaves | Iron deficiency, most often caused by high pH | Bring pH back into range |
+| Pale, light green plants, slow growth | Nitrogen shortage | EC too low or solution old; see [EC too low](/problems/hydroponic-ec-too-low/) |
+| Yellowing between veins on **new** leaves | Iron deficiency, most often from high pH | Bring pH into range; check water alkalinity (Purdue) |
 | Yellowing between veins on **older** leaves | Magnesium deficiency | Use a complete nutrient with Mg |
-| Brown edges on new leaves, tipburn in lettuce, blossom-end rot in tomatoes | Calcium not reaching fast-growing tissue | Check EC and airflow; avoid heat and very high light |
-| Wilting even though roots are wet, burned leaf edges, dark leaves | Too much salt (solution too strong) | Dilute or replace the solution |
-| Yellow, dead spots on leaf margins | Boron excess (it has the narrowest safe range) | Check your water's boron |
+| Brown edges on new leaves, tipburn, blossom-end rot | Calcium not reaching fast-growing tissue | Check EC and airflow |
+| Wilting with wet roots, burned leaf edges | Too much salt | Dilute or replace; see [nutrient burn](/problems/hydroponic-nutrient-burn/) |
+| pH rises every day | High-alkalinity water (Oklahoma State) | Test alkalinity; use acid or RO water |
 
-Penn State also warns about **antagonisms**: too much of one nutrient can block another, for example excess potassium reducing calcium or magnesium uptake. That's another reason not to add single nutrients by guesswork. Our [nutrient deficiency chart](/problems/hydroponic-nutrient-deficiency-chart/) sorts deficiency symptoms by nutrient and leaf age.
+Penn State also warns about **antagonisms**: too much of one nutrient can block another, such as excess potassium reducing calcium or magnesium uptake. The [nutrient deficiency chart](/problems/hydroponic-nutrient-deficiency-chart/) sorts symptoms by nutrient and leaf age.
 
 ## Frequently asked questions
 
@@ -187,20 +269,24 @@ Penn State also warns about **antagonisms**: too much of one nutrient can block 
 
 Use a nutrient made for hydroponics that includes calcium, magnesium and micronutrients. Many soil fertilizers rely on the soil to supply part of what plants need.
 
-### How often should I change hydroponic nutrient solution?
+### Can I use hard tap water for hydroponics?
 
-Oklahoma State suggests replacing it completely about every two weeks. Larger systems are often topped up and replaced every few weeks; the [hydroponic lettuce guide](/crops/hydroponic-lettuce/) gives a 3–4 week example.
+Often yes, if it passes the limits above (Missouri: EC ideally below 1, alkalinity 40–160 ppm, calcium below 150 ppm). Count its calcium and magnesium, expect pH to rise, and switch to RO water if it fails.
+
+### How do I test nutrient levels at home?
+
+With a calibrated EC meter and pH meter, daily. Only a lab analysis shows individual nutrients; EC shows the total.
 
 ### Should I adjust pH or EC first?
 
-EC first, then pH, because adding nutrients or water changes pH.
+EC first, then pH, because adding nutrients or water changes pH (Oklahoma State).
 
-### What is the best pH for hydroponics?
+### How often should I change the nutrient solution?
 
-5.5–6.5 for most crops, with most solutions run near 5.5–6.0. Check crop-specific guides where they exist.
+About every two weeks for a small reservoir (Oklahoma State); Georgia allows three to four weeks for small home gardens with nutrients added in between.
 
 ## Next steps
 
-Compare nutrient types in [hydroponic nutrient solution: how to choose, mix and use it](/nutrients-water/hydroponic-nutrient-solution/), read [organic hydroponic nutrients](/nutrients-water/organic-hydroponic-nutrients/) if you want an organic program, and look up your crop in the [pH and EC target table](/tools/ph-ec-targets/). Feeding several crops at once? [Hydroponic nutrients for vegetables](/nutrients-water/hydroponic-nutrients-for-vegetables/) groups them by how they feed. Still choosing a setup? The [best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/) matches each system to the crops it suits. If you already own a branded program, see how the [Masterblend 4-18-38 system](/reviews/masterblend-hydroponic-nutrients/) and the [General Hydroponics FloraSeries](/reviews/general-hydroponics-nutrients/) are meant to be mixed, based on their manufacturers' instructions.
+Compare nutrient types in [hydroponic nutrient solution](/nutrients-water/hydroponic-nutrient-solution/), read [organic hydroponic nutrients](/nutrients-water/organic-hydroponic-nutrients/) for an organic program, and keep the tank at the right [reservoir temperature](/nutrients-water/hydroponic-reservoir-temperature/). Feeding several crops? [Hydroponic nutrients for vegetables](/nutrients-water/hydroponic-nutrients-for-vegetables/) groups them by how they feed. Still choosing a setup? The [best hydroponic system for home growers](/best/hydroponic-system-for-home-growers/) matches each system to the crops it suits. Already own a branded program? See how [Masterblend 4-18-38](/reviews/masterblend-hydroponic-nutrients/) and the [General Hydroponics FloraSeries](/reviews/general-hydroponics-nutrients/) are meant to be mixed.
 
-*This guide summarizes the university extension sources listed below. Always follow your nutrient manufacturer's label for doses. HydroRigor has not run its own nutrient trial for this guide.*
+*This guide summarizes the university extension and research sources listed below. Always follow your nutrient manufacturer's label for doses. HydroRigor has not run its own nutrient trial for this guide.*
