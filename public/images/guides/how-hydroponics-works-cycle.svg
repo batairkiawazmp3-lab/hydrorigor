@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1130" width="640" height="1130" role="img" aria-labelledby="t d">
+  <title id="t">How a hydroponic system works, in five steps</title>
+  <desc id="d">The loop a recirculating hydroponic system runs. Step 1: mix fertilizer into water in the reservoir and set EC for the crop, for example 1.2 to 1.8 for lettuce, then pH 5.5 to 6.5. Step 2: a pump, air stone or air gap brings solution and oxygen to the roots, aiming for 7 to 10 ppm dissolved oxygen. Step 3: the roots take up water and nutrients while a grow light runs about 12 to 16 hours a day. Step 4: unused solution drains back to the reservoir; open systems do not reuse it. Step 5: check pH and EC daily and replace the solution about every two weeks.</desc>
+  <rect width="640" height="1130" fill="#F5F7F2"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0F6B4F"/>
+    </marker>
+  </defs>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How hydroponics works</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">The loop a recirculating system runs</text>
+
+    <rect x="20" y="120" width="600" height="150" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="66" cy="166" r="26" fill="#0F6B4F"/>
+    <text x="66" y="175" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="108" y="164" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Mix the solution</text>
+    <text x="108" y="200" font-size="21" fill="#0E1A14">Fertilizer in water, in the reservoir</text>
+    <text x="108" y="230" font-size="21" fill="#0E1A14">EC by crop (lettuce 1.2–1.8)</text>
+    <text x="108" y="258" font-size="21" fill="#0E1A14">then pH 5.5–6.5</text>
+
+    <path d="M320 274 L320 306" stroke="#0F6B4F" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="20" y="314" width="600" height="150" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="66" cy="360" r="26" fill="#0F6B4F"/>
+    <text x="66" y="369" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="108" y="358" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Deliver it to the roots</text>
+    <text x="108" y="394" font-size="21" fill="#0E1A14">Pump, air stone or air gap</text>
+    <text x="108" y="424" font-size="21" fill="#0E1A14">brings solution and oxygen</text>
+    <text x="108" y="452" font-size="21" fill="#0E1A14">7–10 ppm dissolved oxygen</text>
+
+    <path d="M320 468 L320 500" stroke="#0F6B4F" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="20" y="508" width="600" height="150" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="66" cy="554" r="26" fill="#0F6B4F"/>
+    <text x="66" y="563" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="108" y="552" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Roots feed, leaves grow</text>
+    <text x="108" y="588" font-size="21" fill="#0E1A14">Roots take up water and</text>
+    <text x="108" y="618" font-size="21" fill="#0E1A14">nutrients; a grow light runs</text>
+    <text x="108" y="646" font-size="21" fill="#0E1A14">about 12–16 hours a day</text>
+
+    <path d="M320 662 L320 694" stroke="#0F6B4F" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="20" y="702" width="600" height="150" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="66" cy="748" r="26" fill="#0F6B4F"/>
+    <text x="66" y="757" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="108" y="746" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Drain back</text>
+    <text x="108" y="782" font-size="21" fill="#0E1A14">Unused solution returns to</text>
+    <text x="108" y="812" font-size="21" fill="#0E1A14">the reservoir (closed system);</text>
+    <text x="108" y="840" font-size="21" fill="#0E1A14">open systems don't reuse it</text>
+
+    <path d="M320 856 L320 888" stroke="#0F6B4F" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="20" y="896" width="600" height="150" rx="16" fill="#E7F2EA" stroke="#0F6B4F" stroke-width="2"/>
+    <circle cx="66" cy="942" r="26" fill="#0F6B4F"/>
+    <text x="66" y="951" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="108" y="940" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Check and refresh</text>
+    <text x="108" y="976" font-size="21" fill="#0E1A14">pH and EC daily; replace the</text>
+    <text x="108" y="1006" font-size="21" fill="#0E1A14">solution about every two weeks,</text>
+    <text x="108" y="1034" font-size="21" fill="#0E1A14">topping up with water between</text>
+
+    <path d="M620 970 Q636 600 620 196" fill="none" stroke="#0F6B4F" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+    <text x="20" y="1090" font-size="20" fill="#3F5248">Then back to step 1. A Kratky jar skips</text>
+    <text x="20" y="1116" font-size="20" fill="#3F5248">steps 2, 4 and 5: no pump, no top-ups.</text>
+  </g>
+</svg>
