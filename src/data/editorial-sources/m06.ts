@@ -3060,6 +3060,24 @@ export const m06EditorialSources = [
     sourceType: 'university-extension',
     locator: 'Web page read 2026-12-14 through a fetch tool (no author or date in the fetched text). Unit conversions: "1 dS/m = 1 mmho/cm"; "TDS (mg/L or ppm) = EC (dS/m) x 640 (EC from 0.1 to 5 dS/m)"; "TDS (mg/L or ppm) = EC (dS/m) x 800 (EC > 5 dS/m)"; "The ratio of TDS to EC of various salt solutions ranges from 550 to 700 ppm per dS/m, depending on the compositions of the solutes in the water." No meter-brand factors (500, 700) are named',
   },
+  {
+    id: 'ers-cea-growth-2024',
+    title: 'Growth in greenhouses: Controlled environment agriculture production, operations on the rise',
+    publisher: 'USDA Economic Research Service, Charts of Note (W. V. Davis and C. Weber), July 2024',
+    url: 'https://ers.usda.gov/data-products/charts-of-note/109422',
+    accessedDate: '2026-12-15',
+    sourceType: 'government',
+    locator: 'Chart of Note dated 7/2/2024, intro paragraph (read 2026-12-15 through a fetch tool): CEA includes "greenhouses, vertical agriculture, hydroponics, aquaponics, and other controlled production methods"; operations "increased by more than 100 percent from 1,476 operations in 2009 to 2,994 in 2019"; production up 56 percent to 7.86 million hundredweight; "Approximately 60 to 70 percent of the crops grown in CEA systems in 2009 and 2019 were tomatoes, lettuce, and cucumbers, with hydroponic systems being the most common method of cultivation." No sales value and no hydroponics-only count',
+  },
+  {
+    id: 'nass-chs-2024-table1',
+    title: '2024 Census of Horticultural Specialties, Table 1: Value of Horticultural Products by Type, 2024 and 2019',
+    publisher: 'USDA National Agricultural Statistics Service',
+    url: 'https://www.nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Census_of_Horticulture_Specialties/hortic_1_001_001.pdf',
+    accessedDate: '2026-12-15',
+    sourceType: 'government',
+    locator: 'Table 1, row "Food crops grown under protection" (read 2026-12-15 through a fetch tool): 2024: 3,731 operations, sales $1,011,167 thousand; 2019: 2,994 operations, sales $703,469 thousand (nominal dollars). No hydroponic line and no crop breakdown in the table',
+  },
 ] as const satisfies readonly M06EditorialSource[];
 
 export const m06EditorialSourceById = new Map(
