@@ -1,10 +1,10 @@
 ---
 title: "Air Pump for DWC Hydroponics: Sizing, Stones & Oxygen"
-description: "Run a DWC air pump 24 hours for 7–10 ppm oxygen (4 minimum) in 65–75 °F water. Stones per bucket, sizing rules, check valves, outages and fixes."
+description: "DWC needs an air pump running 24 hours for 7–10 ppm oxygen (4 min) in 65–75 °F water; Kratky, NFT and ebb and flow don't. Stones, sizing, check valves."
 route: "air-pump-for-dwc-hydroponics"
 publishDate: 2026-11-21
-updatedDate: 2026-11-21
-author: "Najeeb"
+updatedDate: 2026-12-16
+author: "HydroRigor Editorial"
 category: "equipment"
 tags: ["equipment", "air-pump", "dwc", "dissolved-oxygen", "air-stone"]
 sources:
@@ -23,6 +23,21 @@ sources:
     url: "https://extension.oregonstate.edu/catalog/pub/em-9455-hydro-hints-deep-water-culture"
     publisher: "Oregon State University Extension Service (M. Nelson, G. Langellotto, L. Nackley), May 2025"
     accessedDate: 2026-11-21
+  - id: "osu-hydro-hints-ebb-flow"
+    title: "Hydro hints: Ebb and flow (EM 9458)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9458-hydro-hints-ebb-flow"
+    publisher: "Oregon State University Extension Service (M. Nelson II, G. Langellotto, L. Nackley), 2025"
+    accessedDate: 2026-11-19
+  - id: "osu-hydro-hints-buckets"
+    title: "Hydro hints: Buckets (EM 9456)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets"
+    publisher: "Oregon State University Extension Service (M. Nelson II, G. Langellotto, L. Nackley), 2025"
+    accessedDate: 2026-11-20
+  - id: "purdue-hydroponics-opportunities-2016"
+    title: "Opportunities in Hydroponics"
+    url: "https://ag.purdue.edu/department/hla/extension/_docs/langenhoven_hydroponics_ivgs2016b.pdf"
+    publisher: "Purdue University (P. Langenhoven, Horticulture and Hydroponic Crops Specialist), Indiana Vegetable Growers slides"
+    accessedDate: 2026-11-09
   - id: "uky-hydroponic-lettuce"
     title: "Hydroponic Lettuce Production in Controlled Environments (CCD-CP-63)"
     url: "https://ccd.uky.edu/sites/default/files/2026-02/ccd-cp-63_hydrolettuce-updated_accessible.pdf"
@@ -85,7 +100,7 @@ draft: false
 
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-**A DWC air pump has one job: keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Run it **24 hours a day**, feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
+**In hydroponics, an air pump is needed only where the roots sit in still water: deep water culture (DWC) buckets, totes and raft tanks** (Oregon State). Its one job there is to **keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Kratky, NFT, ebb and flow and drip-fed media get their oxygen another way and need no air pump. In DWC, run it **24 hours a day**, feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
 
 No university or extension source we found gives an air-per-gallon rule for hydroponics, and the "per gallon" figures on shop pages could not be traced to one. Below are the real setups sources describe, one fish-tank rule of thumb with its limits, and how to check your pump.
 
@@ -125,7 +140,27 @@ ppm and mg/L are the same unit for dissolved oxygen, so the two are used interch
 
 In DWC the roots hang in the nutrient solution all the time. Roots breathe, and still water runs short of oxygen. Oregon State puts it plainly: with minimal water movement and low air exchange, **DWC systems require effective aeration**, through air pumps and air stones or, in larger setups, ozone injection. South Dakota State explains the mechanism: the pump makes bubbles, which increase the water's surface exposure and agitation and let more oxygen dissolve. Without enough oxygen, it warns, submerged roots can suffer **root rot**, growth slows and plants become more prone to disease.
 
-Not every water culture system needs one. Kratky leaves about **1 inch of air space** between the lid and a falling water level and uses **no pumps or electricity** (UF/IFAS HS1488); NFT gets oxygen from the thin moving film and uses a water pump instead (see our [water pump guide](/equipment/hydroponic-water-pumps/)). If you want to skip the air pump altogether, start with the [Kratky method](/systems/kratky-hydroponics/). The [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the rest of the equipment for a first Kratky bucket or DWC tub.
+## Which hydroponic systems need an air pump?
+
+Only the ones that keep roots under still water. Every other common system gets air to the roots through a gap, a thin film or the growing media, and most of them use a water pump instead.
+
+| System | Air pump? | Where the roots get oxygen | Source |
+| --- | --- | --- | --- |
+| [Deep water culture](/systems/deep-water-culture-hydroponics/) | Yes, running all the time | Bubbles from air stones; the water barely moves, so DWC "requires effective aeration" | Oregon State EM 9455 |
+| [Kratky](/systems/kratky-hydroponics/) | No pump at all | About 1 inch of air opens between the lid and the falling water | UF/IFAS HS1488 |
+| [NFT](/systems/nft-hydroponic-system/) | No; a water pump moves the solution | A shallow film recirculated past bare roots in a dark channel | Purdue (Langenhoven, 2016) |
+| [Ebb and flow](/systems/ebb-and-flow-hydroponics/) | No; a water pump on a timer floods the tray | Draining pulls air into the growing media | Oregon State EM 9458 |
+| [Dutch buckets](/systems/dutch-bucket-hydroponics/) and other [drip-fed media](/systems/drip-hydroponic-system/) | No; a water pump feeds the drippers | Porous media such as perlite plus drip supply oxygen without extra aeration equipment | Oregon State EM 9456 |
+
+So if a guide or kit tells you to add an air pump, check where the roots sit. Roots hanging in a tank of solution need one; roots in media or in a moving film do not. Our [types of hydroponic systems guide](/systems/types-of-hydroponic-systems/) compares all of them, and if you want to skip the pump altogether, start with the [Kratky method](/systems/kratky-hydroponics/). The [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the rest of the equipment for a first Kratky bucket or DWC tub.
+
+![Decision card: does it need an air pump? Deep water culture, yes, run it 24 hours because roots sit in still water. Kratky, no pump at all, an air gap opens as the level falls. NFT, no, a water pump moves a thin film past the roots. Ebb and flow, no, a water pump on a timer, and draining pulls air into the media. Dutch buckets and drip, no, porous media and drip supply air.](/images/guides/which-hydroponic-systems-need-an-air-pump.svg)
+
+*Only deep water culture needs an air pump. DWC: Oregon State EM 9455. Kratky: UF/IFAS HS1488. NFT: Purdue (Langenhoven, 2016). Ebb and flow: Oregon State EM 9458. Dutch buckets and drip: Oregon State EM 9456.*
+
+### Air pump or water pump?
+
+They do different jobs, and a DWC system needs only the first. An **air pump** pushes air down a tube to an air stone, and the bubbles add oxygen and stir the water (South Dakota State). A **water pump** moves the nutrient solution itself: it keeps the NFT film flowing, floods an ebb and flow tray, or feeds drippers. Some larger systems use both, but none of the sources here asks for an air stone in an NFT, ebb and flow or bucket system. For sizing a water pump, see our [water pump guide](/equipment/hydroponic-water-pumps/).
 
 ![Cross-section of a DWC air system: the air pump sits outside the tank on a shelf above the water line, airline tubing runs through a check valve over the rim to an air stone on the tank floor, bubbles rise under net cups in an opaque lid. Target 7 to 10 ppm oxygen, never below 4, with water at 65 to 75 °F.](/images/guides/dwc-air-pump-setup.svg)
 
@@ -167,7 +202,7 @@ That means a bigger pump does not fix a hot reservoir. At 90 °F, even perfect a
 
 *Oxygen falls as water warms. The 45 °F and 90 °F bars are saturation values from UF/IFAS FA27; the 68 °F bar is the air-stone figure Qin and Ferrarezi (2025) cite. Target band from Virginia Tech SPES-466.*
 
-Practical ways to keep it cool: a larger volume of water, which Oregon State says acts as a thermal buffer against temperature swings, and a cooler room for the tank. Our [reservoir size guide](/equipment/hydroponic-reservoir-size/) covers volume.
+Practical ways to keep it cool: a larger volume of water, which Oregon State says acts as a thermal buffer against temperature swings, and a cooler room for the tank. Our [reservoir size guide](/equipment/hydroponic-reservoir-size/) covers volume, and the [reservoir temperature guide](/nutrients-water/hydroponic-reservoir-temperature/) covers cooling a warm tank.
 
 ## How big an air pump? What the sources actually give
 
@@ -236,6 +271,14 @@ South Dakota State notes that some growers add diluted hydrogen peroxide, which 
 For nutrient-side causes of poor roots, see the [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/); South Dakota State suggests changing the solution every one to two weeks in small systems.
 
 ## Frequently asked questions
+
+### Does every hydroponic system need an air pump?
+
+No. Only systems with roots in still water, mainly deep water culture, need one (Oregon State EM 9455). Kratky uses no pump; NFT, ebb and flow and drip-fed buckets use a water pump, and their roots get air from the film, the draining media or the porous media (Purdue; Oregon State EM 9458 and EM 9456).
+
+### Is an air pump the same as a water pump?
+
+No. An air pump pushes air through an air stone to oxygenate still water, as in DWC. A water pump moves the nutrient solution, as in NFT, ebb and flow and drip systems.
 
 ### What size air pump do I need for DWC?
 

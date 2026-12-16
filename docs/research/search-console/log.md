@@ -38,6 +38,7 @@ Figures are copied from Search Console (web search, last 28 days unless noted); 
 
 | Shipped | Page | Change | Check after |
 | --- | --- | --- | --- |
+| 2026-12-16 | /equipment/air-pump-for-dwc-hydroponics/ | Strengthening pass (title kept; which-systems-need-an-air-pump answer first, system table and decision diagram, air vs water pump section, 2 new FAQs, 6 new internal links); before: 13 impressions, position 57.8 (Nov 17–Dec 14) | 2026-12-30 |
 | 2026-12-16 | /problems/hydroponic-strawberries-not-fruiting/ | 1 new internal link (strawberry yield guide, pollination section; was 2 inbound from the strawberries and light schedule guides); before: 1 impression, position 1.0 (Nov 17–Dec 14) | 2026-12-30 |
 | 2026-12-15 | /systems/what-is-hydroponics/ | Strengthening pass (title kept; what-is and how-it-works answer first, five-step loop diagram, hydroponic crops section with EC chart, hydroponic farming section with USDA counts, 3 new FAQs, 6 new internal links); before: 53 impressions, position 68.7 (Nov 12–Dec 9) | 2026-12-29 |
 | 2026-12-15 | /nutrients-water/organic-hydroponic-nutrients/ | Strengthening pass (title kept; definition and 9–36% yield gap first, types of organic nutrients, DWC trial correction, yield-gap conflict table, system-ranking diagram, pre-mineralizing section, 8 new internal links); before: 36 impressions, position 72.0 (Nov 12–Dec 9) | 2026-12-29 |
