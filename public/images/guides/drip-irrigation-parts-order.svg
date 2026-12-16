@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1010" width="640" height="1010" role="img" aria-labelledby="t d">
+  <title id="t">Parts of a hydroponic drip irrigation system, in order</title>
+  <desc id="d">The parts of a hydroponic drip system in the order the solution flows. 1, reservoir and pump, with a screen on the pump intake. 2, filter, 150 to 200 mesh. 3, supply line, split into zones if flow is uneven. 4, emitters on stakes, openings at least 0.05 inch; pressure-compensating emitters stay even from 10 to 30 psi. 5, pots, bags or slabs of media. 6, drain, 10 to 20 percent of each run, back to the tank or to waste. 7, timer that sets runs in minutes and seconds. A garden drip kit fed from a spigot adds a backflow preventer and a pressure regulator, often 30 psi, before the filter.</desc>
+  <rect width="640" height="1010" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Drip parts, in order</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Follow the solution from the tank</text>
+
+    <rect x="20" y="112" width="600" height="88" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="156" r="22" fill="#1F6E8C"/>
+    <text x="51" y="164" font-size="22" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="96" y="148" font-size="22" font-weight="700" fill="#0E1A14">Reservoir and pump</text>
+    <text x="96" y="180" font-size="20" fill="#3F5248">Screen on the pump intake</text>
+    <path d="M320 200 L320 222" stroke="#1F6E8C" stroke-width="4"/>
+    <path d="M310 214 L320 228 L330 214 Z" fill="#1F6E8C"/>
+
+    <rect x="20" y="230" width="600" height="88" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="274" r="22" fill="#1F6E8C"/>
+    <text x="51" y="282" font-size="22" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="96" y="266" font-size="22" font-weight="700" fill="#0E1A14">Filter</text>
+    <text x="96" y="298" font-size="20" fill="#3F5248">150–200 mesh; clean when flow drops</text>
+    <path d="M320 318 L320 340" stroke="#1F6E8C" stroke-width="4"/>
+    <path d="M310 332 L320 346 L330 332 Z" fill="#1F6E8C"/>
+
+    <rect x="20" y="348" width="600" height="88" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="392" r="22" fill="#1F6E8C"/>
+    <text x="51" y="400" font-size="22" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="96" y="384" font-size="22" font-weight="700" fill="#0E1A14">Supply line</text>
+    <text x="96" y="416" font-size="20" fill="#3F5248">Split into zones if flow is uneven</text>
+    <path d="M320 436 L320 458" stroke="#1F6E8C" stroke-width="4"/>
+    <path d="M310 450 L320 464 L330 450 Z" fill="#1F6E8C"/>
+
+    <rect x="20" y="466" width="600" height="88" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="510" r="22" fill="#1F6E8C"/>
+    <text x="51" y="518" font-size="22" font-weight="800" fill="#FFFFFF">4</text>
+    <text x="96" y="502" font-size="22" font-weight="700" fill="#0E1A14">Emitters on stakes</text>
+    <text x="96" y="534" font-size="20" fill="#3F5248">0.05 in+ opening; PC: 10–30 psi</text>
+    <path d="M320 554 L320 576" stroke="#1F6E8C" stroke-width="4"/>
+    <path d="M310 568 L320 582 L330 568 Z" fill="#1F6E8C"/>
+
+    <rect x="20" y="584" width="600" height="88" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="628" r="22" fill="#1F6E8C"/>
+    <text x="51" y="636" font-size="22" font-weight="800" fill="#FFFFFF">5</text>
+    <text x="96" y="620" font-size="22" font-weight="700" fill="#0E1A14">Pots, bags or slabs</text>
+    <text x="96" y="652" font-size="20" fill="#3F5248">Perlite, coir or rockwool</text>
+    <path d="M320 672 L320 694" stroke="#1F6E8C" stroke-width="4"/>
+    <path d="M310 686 L320 700 L330 686 Z" fill="#1F6E8C"/>
+
+    <rect x="20" y="702" width="600" height="88" rx="14" fill="#A8D5BA"/>
+    <circle cx="58" cy="746" r="22" fill="#1F6E8C"/>
+    <text x="51" y="754" font-size="22" font-weight="800" fill="#FFFFFF">6</text>
+    <text x="96" y="738" font-size="22" font-weight="700" fill="#0E1A14">Drain: 10–20% per run</text>
+    <text x="96" y="770" font-size="20" fill="#0E1A14">Back to the tank, or to waste</text>
+
+    <rect x="20" y="810" width="600" height="72" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <circle cx="58" cy="846" r="22" fill="#1F6E8C"/>
+    <text x="51" y="854" font-size="22" font-weight="800" fill="#FFFFFF">7</text>
+    <text x="96" y="854" font-size="22" font-weight="700" fill="#0E1A14">Timer: minutes and seconds</text>
+
+    <rect x="20" y="900" width="600" height="76" rx="14" fill="#F3DFA0"/>
+    <text x="40" y="932" font-size="20" font-weight="700" fill="#0E1A14">Garden kit on a spigot adds:</text>
+    <text x="40" y="962" font-size="20" fill="#0E1A14">backflow preventer + 30 psi regulator</text>
+    <text x="20" y="1000" font-size="20" fill="#3F5248">UF/IFAS; Oklahoma State; WSU; Clemson</text>
+  </g>
+</svg>

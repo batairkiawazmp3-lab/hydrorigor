@@ -158,7 +158,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     primaryIntent: 'informational',
     primaryTopic: 'drip hydroponic system',
     metricStatus: 'NOT_MEASURED',
-    sourceIds: ['ifas-water-nutrient-management-hs1274', 'ifas-greenhouse-irrigation-cv264', 'ifas-perlite-tomato-cucumber-hs169', 'aafc-rockwool-tomato-irrigation-2008', 'okstate-drip-irrigation-systems', 'okstate-hydroponics-hla6442', 'mu-hydroponic-farming', 'uky-irrigation-hydroponic-ccd-sp20', 'vt-system-crop-comparisons', 'osu-hydro-hints-buckets', 'ohio-state-tomato-nutrient-solution', 'osu-ph-ec-guide', 'tennessee-fruiting-crops', 'aces-greenhouse-tomato-anr2955', 'purdue-supplemental-light-lettuce'],
+    sourceIds: ['ifas-water-nutrient-management-hs1274', 'ifas-greenhouse-irrigation-cv264', 'ifas-perlite-tomato-cucumber-hs169', 'aafc-rockwool-tomato-irrigation-2008', 'okstate-drip-irrigation-systems', 'wsu-drip-irrigation-yard-garden-fs030e', 'clemson-hgic-1814-filters-regulators', 'illinois-drip-irrigation-home-garden-2025', 'okstate-hydroponics-hla6442', 'mu-hydroponic-farming', 'uky-irrigation-hydroponic-ccd-sp20', 'vt-system-crop-comparisons', 'osu-hydro-hints-buckets', 'ohio-state-tomato-nutrient-solution', 'osu-ph-ec-guide', 'tennessee-fruiting-crops', 'aces-greenhouse-tomato-anr2955', 'purdue-supplemental-light-lettuce'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
   {
