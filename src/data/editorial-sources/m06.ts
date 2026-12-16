@@ -3132,6 +3132,24 @@ export const m06EditorialSources = [
     sourceType: 'government',
     locator: 'Table 1, row "Food crops grown under protection" (read 2026-12-15 through a fetch tool): 2024: 3,731 operations, sales $1,011,167 thousand; 2019: 2,994 operations, sales $703,469 thousand (nominal dollars). No hydroponic line and no crop breakdown in the table',
   },
+  {
+    id: 'aafc-aeration-system-components',
+    title: 'Components and installation of an aeration system',
+    publisher: 'Agriculture and Agri-Food Canada (fact sheet, issued 2014-07-18, modified 2020-01-24)',
+    url: 'https://agriculture.canada.ca/en/components-and-installation-aeration-system',
+    accessedDate: '2026-12-16',
+    sourceType: 'government',
+    locator: 'Web page read 2026-12-16 through a fetch tool; written for farm dugouts (ponds), not tanks. Diffusers: "A diffuser dramatically increases the effectiveness of any aeration system"; oxygen levels in dugouts aerated with a diffuser are twice as high as without one; "Diffusers produce small bubbles which increase diffusion of oxygen from the air into the water"; "The smaller the bubbles, the more efficient they are at both oxygen diffusion and circulating the water"; three types (air stones, linear diffusers, membrane diffusers); air stones the most readily available, "The size of the air stone must be matched to the volume of air being pumped"; linear diffusers the most efficient; membrane diffusers produce fine bubbles and have the lowest maintenance because the rubber stretches and self-cleans. Placement: diffuser on the bottom at the deepest point; aeration occurs only to the depth of the diffuser. Check valve: at least one in the air line; a spring-loaded check valve near the diffuser stops water coming up the line if the compressor stops; each valve adds back pressure (two 13.79 kPa valves add 27.58 kPa). Small diaphragm compressors, 100–200 W, should run continuously; about 1 cfm aerates a dugout up to five million litres',
+  },
+  {
+    id: 'arizona-azaqua-blowers-air-pumps',
+    title: 'Blowers, Air Pumps and Compressors',
+    publisher: 'University of Arizona College of Agriculture and Life Sciences, AZAqua aquaculture extension classroom page (no author or date shown)',
+    url: 'https://cales.arizona.edu/azaqua/extension/Classroom/Aeration.htm',
+    accessedDate: '2026-12-16',
+    sourceType: 'university-extension',
+    locator: 'Web page read 2026-12-16 through a fetch tool. Bubbles form only when air pressure overcomes the water pressure at the diffuser depth plus piping friction plus diffuser resistance; worked example: 36 in of water, 4 in H2O piping and 10 in H2O diffuser resistance "just prior to cleaning" need at least 50 in H2O, "about 2 psi"; key terms: "the higher the pressure in the system, the lower the flow - cfm - will be"; for deep water or a high-resistance diffuser use higher-pressure compressors. Blowers: large volumes at low pressure (under 4 psi); fractional-horsepower linear compressors fill the gap between aquarium air pumps and blowers (up to 4.8 cfm, down to 10 ft); compressors used in aquaculture should be oil-less. Diffuser (air stone) defined as an attachment that emits extremely fine bubbles, increasing bubble surface area and the air diffused into water. No oxygen-transfer figures, no check-valve advice',
+  },
 ] as const satisfies readonly M06EditorialSource[];
 
 export const m06EditorialSourceById = new Map(

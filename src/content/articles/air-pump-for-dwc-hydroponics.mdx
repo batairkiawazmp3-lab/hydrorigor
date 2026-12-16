@@ -1,6 +1,6 @@
 ---
 title: "Air Pump for DWC Hydroponics: Sizing, Stones & Oxygen"
-description: "DWC needs an air pump running 24 hours for 7–10 ppm oxygen (4 min) in 65–75 °F water; Kratky, NFT and ebb and flow don't. Stones, sizing, check valves."
+description: "Size a DWC air pump at about 0.4 L/min per gallon, run it 24/7 and hold 7–10 ppm oxygen (4 minimum). Kratky, NFT and ebb and flow need none."
 route: "air-pump-for-dwc-hydroponics"
 publishDate: 2026-11-21
 updatedDate: 2026-12-16
@@ -93,6 +93,21 @@ sources:
     url: "https://ask.ifas.ufl.edu/publication/HS1488"
     publisher: "UF/IFAS Extension (H. Eason)"
     accessedDate: 2026-11-06
+  - id: "langenfeld-bugbee-zero-discharge-2024"
+    title: "Sustainable Hydroponics Using Zero-discharge Nutrient Management and Automated pH Control"
+    url: "https://doi.org/10.21273/HORTSCI17975-24"
+    publisher: "HortScience 59(8):1202–1206 (N. J. Langenfeld and B. Bugbee, Utah State University), August 2024"
+    accessedDate: 2026-11-30
+  - id: "aafc-aeration-system-components"
+    title: "Components and installation of an aeration system"
+    url: "https://agriculture.canada.ca/en/components-and-installation-aeration-system"
+    publisher: "Agriculture and Agri-Food Canada (fact sheet, modified 2020)"
+    accessedDate: 2026-12-16
+  - id: "arizona-azaqua-blowers-air-pumps"
+    title: "Blowers, Air Pumps and Compressors"
+    url: "https://cales.arizona.edu/azaqua/extension/Classroom/Aeration.htm"
+    publisher: "University of Arizona College of Agriculture and Life Sciences, AZAqua extension"
+    accessedDate: 2026-12-16
 affiliateDisclosure: false
 commercialDestinationIds: []
 draft: false
@@ -100,19 +115,19 @@ draft: false
 
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-**In hydroponics, an air pump is needed only where the roots sit in still water: deep water culture (DWC) buckets, totes and raft tanks** (Oregon State). Its one job there is to **keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Kratky, NFT, ebb and flow and drip-fed media get their oxygen another way and need no air pump. In DWC, run it **24 hours a day**, feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
+**In hydroponics, an air pump is needed only where the roots sit in still water: deep water culture (DWC) buckets, totes and raft tanks** (Oregon State). Its one job there is to **keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Kratky, NFT, ebb and flow and drip-fed media get their oxygen another way and need no air pump. In DWC, run it **24 hours a day** and size it at **about 100 mL of air per minute for each liter of solution, roughly 0.4 L/min per gallon** (Utah State); feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
 
-No university or extension source we found gives an air-per-gallon rule for hydroponics, and the "per gallon" figures on shop pages could not be traced to one. Below are the real setups sources describe, one fish-tank rule of thumb with its limits, and how to check your pump.
+Only one peer-reviewed source we found prints an air-flow rate, and it comes from research tanks, so below we set it beside the real setups other sources describe, a fish-tank rule of thumb, and the way water depth cuts what a pump actually delivers.
 
 HydroRigor has not tested air pumps; every figure comes from a university, extension or peer-reviewed source listed at the end, and where we did arithmetic, we say so.
 
 <KeyTargets
   title="DWC air pumps: the key numbers"
-  source="Virginia Tech SPES-466, South Dakota State P-00337, UF/IFAS FA27 and the UF/IFAS Volusia County bucket guide"
+  source="Virginia Tech SPES-466, Utah State (HortScience 2024), South Dakota State P-00337 and the UF/IFAS Volusia County bucket guide"
   items={[
     { label: 'Dissolved oxygen', value: '7–10 ppm', note: '4 ppm minimum (Virginia Tech)' },
     { label: 'Water temperature', value: '65–75 °F', note: '18–24 °C (South Dakota State)' },
-    { label: 'Oxygen at 90 °F', value: '7.4 mg/L', note: 'the most saturated water can hold (UF/IFAS)' },
+    { label: 'Air flow', value: '0.4 L/min', note: 'per gallon; 100 mL/min per liter (Utah State)' },
     { label: 'Air stones', value: '1–2', note: 'per 5-gal bucket (UF/IFAS Volusia County)' },
   ]}
 />
@@ -125,12 +140,14 @@ HydroRigor has not tested air pumps; every figure comes from a university, exten
 | Dissolved oxygen, lettuce DWC | 6–8 ppm | University of Kentucky CCD-CP-63 |
 | Dissolved oxygen, general | Above 5–8 mg/L | South Dakota State P-00337 |
 | Growth slows below | About 3–4 mg/L | Qin and Ferrarezi 2025 (Georgia), citing earlier work |
+| Air flow | About 100 mL/min per liter (about 0.4 L/min per gallon) | Utah State (Langenfeld and Bugbee 2024) |
 | Solution temperature | 65–75 °F (18–24 °C) | South Dakota State P-00337 |
 | Solution temperature, lettuce | 65–80 °F | UF/IFAS HS1422 |
 | Oxygen held at saturation | 11.9 mg/L at 45 °F; 7.4 mg/L at 90 °F | UF/IFAS FA27 |
 | Air stones, 5-gal bucket | 1–2, aquarium pump | UF/IFAS Volusia County |
 | Air stones, 4 × 4 ft tray | Four 2-in (5.1 cm) stones in 50 gal (190 L) held 6.5–8 mg/L | Qin and Ferrarezi 2025 |
 | Pump run time | Continuous, 24 hours | Oregon State EM 9455; Qin and Ferrarezi 2025 |
+| Air stone | Smaller bubbles dissolve more oxygen; match stone size to air flow | Agriculture and Agri-Food Canada |
 | Backflow | Check valve in the airline | University of Illinois |
 | Outlet | Ground-fault (GFCI) outlet near water | University of Maine 2311 |
 
@@ -138,7 +155,7 @@ ppm and mg/L are the same unit for dissolved oxygen, so the two are used interch
 
 ## Why deep water culture needs an air pump
 
-In DWC the roots hang in the nutrient solution all the time. Roots breathe, and still water runs short of oxygen. Oregon State puts it plainly: with minimal water movement and low air exchange, **DWC systems require effective aeration**, through air pumps and air stones or, in larger setups, ozone injection. South Dakota State explains the mechanism: the pump makes bubbles, which increase the water's surface exposure and agitation and let more oxygen dissolve. Without enough oxygen, it warns, submerged roots can suffer **root rot**, growth slows and plants become more prone to disease.
+In DWC the roots hang in the nutrient solution all the time, and still water runs short of oxygen. With minimal water movement and low air exchange, **DWC systems require effective aeration** (Oregon State). The pump's bubbles increase the water's surface exposure and agitation so more oxygen dissolves; without enough, submerged roots can suffer **root rot**, growth slows and plants become more prone to disease (South Dakota State).
 
 ## Which hydroponic systems need an air pump?
 
@@ -152,7 +169,7 @@ Only the ones that keep roots under still water. Every other common system gets 
 | [Ebb and flow](/systems/ebb-and-flow-hydroponics/) | No; a water pump on a timer floods the tray | Draining pulls air into the growing media | Oregon State EM 9458 |
 | [Dutch buckets](/systems/dutch-bucket-hydroponics/) and other [drip-fed media](/systems/drip-hydroponic-system/) | No; a water pump feeds the drippers | Porous media such as perlite plus drip supply oxygen without extra aeration equipment | Oregon State EM 9456 |
 
-So if a guide or kit tells you to add an air pump, check where the roots sit. Roots hanging in a tank of solution need one; roots in media or in a moving film do not. Our [types of hydroponic systems guide](/systems/types-of-hydroponic-systems/) compares all of them, and if you want to skip the pump altogether, start with the [Kratky method](/systems/kratky-hydroponics/). The [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the rest of the equipment for a first Kratky bucket or DWC tub.
+Roots hanging in a tank of solution need an air pump; roots in media or a moving film do not. Our [types of hydroponic systems guide](/systems/types-of-hydroponic-systems/) compares them all, and the [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the kit for a first Kratky bucket or DWC tub.
 
 ![Decision card: does it need an air pump? Deep water culture, yes, run it 24 hours because roots sit in still water. Kratky, no pump at all, an air gap opens as the level falls. NFT, no, a water pump moves a thin film past the roots. Ebb and flow, no, a water pump on a timer, and draining pulls air into the media. Dutch buckets and drip, no, porous media and drip supply air.](/images/guides/which-hydroponic-systems-need-an-air-pump.svg)
 
@@ -160,7 +177,7 @@ So if a guide or kit tells you to add an air pump, check where the roots sit. Ro
 
 ### Air pump or water pump?
 
-They do different jobs, and a DWC system needs only the first. An **air pump** pushes air down a tube to an air stone, and the bubbles add oxygen and stir the water (South Dakota State). A **water pump** moves the nutrient solution itself: it keeps the NFT film flowing, floods an ebb and flow tray, or feeds drippers. Some larger systems use both, but none of the sources here asks for an air stone in an NFT, ebb and flow or bucket system. For sizing a water pump, see our [water pump guide](/equipment/hydroponic-water-pumps/).
+An **air pump** pushes air down a tube to an air stone, and the bubbles add oxygen and stir the water (South Dakota State). A **water pump** moves the solution itself: it keeps the NFT film flowing, floods an ebb and flow tray or feeds drippers. None of the sources here asks for an air stone in an NFT, ebb and flow or bucket system; for sizing a water pump, see our [water pump guide](/equipment/hydroponic-water-pumps/).
 
 ![Cross-section of a DWC air system: the air pump sits outside the tank on a shelf above the water line, airline tubing runs through a check valve over the rim to an air stone on the tank floor, bubbles rise under net cups in an opaque lid. Target 7 to 10 ppm oxygen, never below 4, with water at 65 to 75 °F.](/images/guides/dwc-air-pump-setup.svg)
 
@@ -179,70 +196,87 @@ The sources agree that more oxygen is better up to a point, but not on the numbe
 | UF/IFAS HS1422 | 5 mg/L | Lettuce, floating raft |
 | Qin and Ferrarezi 2025 | Below about 3–4 mg/L inhibits growth | Literature summary in a research paper |
 
-Our reading: the figures overlap at **6–8 ppm**, and Virginia Tech's **7–10 ppm with a 4 ppm floor** is the safest target because it is the highest and comes with a hard minimum. If you can only remember one number, remember 4: below it, you are inside the range where the research Qin and Ferrarezi summarize found root and shoot growth inhibited.
+Our reading: the figures overlap at **6–8 ppm**, and Virginia Tech's **7–10 ppm with a 4 ppm floor** is the safest target because it is the highest and has a hard minimum. Below 4 you are in the range where the research Qin and Ferrarezi summarize found growth inhibited.
 
 ### Does extra oxygen help? Only for some crops
 
-The best data on this comes from a 2025 University of Georgia greenhouse study (Qin and Ferrarezi, HortScience). Their control trays used a plain air pump feeding **four 2-inch (5.1 cm) air stones in each 50-gallon (190 L), 4 × 4 ft tray**, which held **6.5–8 mg/L**. Other trays were enriched with an oxygen generator to about 11, 16 and 20 mg/L.
+In a 2025 University of Georgia study (Qin and Ferrarezi, HortScience), control trays ran a plain air pump with **four 2-inch (5.1 cm) stones in each 50-gallon (190 L), 4 × 4 ft tray** and held **6.5–8 mg/L**; other trays were enriched with an oxygen generator to about 11, 16 and 20 mg/L.
 
 - **Arugula** responded strongly: one variety yielded **103% more at about 16 mg/L and 191% more at about 20 mg/L** than the air-pump control.
 - **Kale** showed **no significant difference**. The authors concluded that for kale "a standard air pump-based aeration would meet the root respiration demand."
-- Enrichment raised electricity use by about **143–145%**, and only one arugula treatment paid for itself.
-- They cite earlier work where **lettuce at 16.8 mg/L grew no better than at 8.4 mg/L** (Goto and colleagues, 1996).
+- Enrichment raised electricity use by about **143–145%**, and they cite earlier work where **lettuce at 16.8 mg/L grew no better than at 8.4 mg/L**.
 
-So for lettuce, kale and most home DWC crops, an ordinary air pump is enough. Pure-oxygen setups are a commercial experiment, not a home upgrade.
+So for lettuce, kale and most home DWC crops, an ordinary air pump is enough.
 
 ## Temperature: the limit your air pump can't beat
 
-Warm water holds less oxygen. UF/IFAS gives the endpoints: fully saturated water holds **11.9 mg/L at 45 °F (7 °C)** but only **7.4 mg/L at 90 °F (32 °C)**. Qin and Ferrarezi note that air-stone aeration keeps water near **9 mg/L at 68 °F (20 °C)**, citing Kurashina and colleagues (2019). An air pump can bring water up to saturation; it cannot push it above, which is why the Georgia team needed an oxygen generator to reach 15–20 mg/L.
-
-That means a bigger pump does not fix a hot reservoir. At 90 °F, even perfect aeration leaves you at the bottom of Virginia Tech's 7–10 ppm range. UF/IFAS calls this a double squeeze for fish: warm water holds less oxygen just as their need for it rises. Keep the solution at **65–75 °F (18–24 °C)** (South Dakota State); Ohio State's tighter target for leafy greens is **68–72 °F (20–22 °C)**, and UF/IFAS allows up to **80 °F** for lettuce.
+Warm water holds less oxygen. Fully saturated water holds **11.9 mg/L at 45 °F (7 °C)** but only **7.4 mg/L at 90 °F (32 °C)** (UF/IFAS), and air-stone aeration keeps water near **9 mg/L at 68 °F (20 °C)** (Qin and Ferrarezi, citing Kurashina and colleagues). An air pump brings water up to saturation but not above it, so a bigger pump does not fix a hot reservoir: at 90 °F, even perfect aeration leaves you at the bottom of Virginia Tech's range. Keep the solution at **65–75 °F (18–24 °C)** (South Dakota State); Ohio State's target for leafy greens is **68–72 °F (20–22 °C)**, and UF/IFAS allows up to **80 °F** for lettuce.
 
 ![Bar chart of dissolved oxygen: 11.9 mg/L at 45 °F, about 9 mg/L at 68 °F with air stones, 7.4 mg/L at 90 °F. A band marks the 7 to 10 ppm target and a dashed line the 4 ppm minimum. Aeration cannot push water above saturation, so keep it at 65 to 75 °F.](/images/guides/dwc-dissolved-oxygen-by-temperature.svg)
 
 *Oxygen falls as water warms. The 45 °F and 90 °F bars are saturation values from UF/IFAS FA27; the 68 °F bar is the air-stone figure Qin and Ferrarezi (2025) cite. Target band from Virginia Tech SPES-466.*
 
-Practical ways to keep it cool: a larger volume of water, which Oregon State says acts as a thermal buffer against temperature swings, and a cooler room for the tank. Our [reservoir size guide](/equipment/hydroponic-reservoir-size/) covers volume, and the [reservoir temperature guide](/nutrients-water/hydroponic-reservoir-temperature/) covers cooling a warm tank.
+A larger volume of water acts as a thermal buffer (Oregon State); see our [reservoir size](/equipment/hydroponic-reservoir-size/) and [reservoir temperature](/nutrients-water/hydroponic-reservoir-temperature/) guides.
 
-## How big an air pump? What the sources actually give
+## How big an air pump? About 0.4 L/min per gallon
 
-There is no sourced gallons-to-pump formula for hydroponics. Here is everything we found, from most to least relevant:
+The one peer-reviewed rate we found comes from Utah State University: research tanks aerated at **about 100 mL of air per minute per liter of solution** kept dissolved oxygen **near saturation, at 7–8 mg/L** (Langenfeld and Bugbee, HortScience 2024). By our arithmetic that is about **0.4 L/min per gallon**. It comes from a lab system, not a home test, so treat it as a sizing guide rather than a law.
 
-| Setup | Air supply | Result | Source |
-| --- | --- | --- | --- |
-| One 5-gal bucket, one plant | Aquarium pump, 1–2 air stones | Roots can stay submerged if well oxygenated | UF/IFAS Volusia County |
-| 50-gal (190 L), 4 × 4 ft tray | Four 2-in (5.1 cm) stones from one pump | 6.5–8 mg/L | Qin and Ferrarezi 2025 |
-| Fish tank (aquaponics) | 1 cfm per 300 gal, "simple rule of thumb" | Not measured | Sawyer presentation, Texas A&M-hosted |
+| Tank | Utah State rate | Fish-tank rule (1 cfm per 300 gal) |
+| --- | --- | --- |
+| 5 gal (19 L) bucket | 1.9 L/min | 0.47 L/min |
+| 10 gal (38 L) | 3.8 L/min | 0.94 L/min |
+| 20 gal (76 L) | 7.6 L/min | 1.9 L/min |
+| 30 gal (114 L) tote | 11.4 L/min | 2.8 L/min |
+| 50 gal (189 L) | 19 L/min | 4.7 L/min |
 
-Two notes on the last row. It is a rule for **fish tanks**, where the fish use oxygen too, and it comes from a grower's presentation hosted on Texas A&M's extension site, not from a university study. By our arithmetic it works out to about **0.5 L/min for a 5-gallon bucket** and about **4.7 L/min for a 50-gallon tank** (1 cfm is about 28.3 L/min). Treat it as a rough floor for comparing pumps, not a target.
+All figures in the table are our arithmetic (1 gallon is 3.785 L; 1 cfm is about 28.3 L/min). The fish-tank rule is a "simple rule of thumb" from a grower's aquaponics presentation hosted on Texas A&M's extension site, not a university study, and it gives about a quarter of Utah State's air. Read it as a floor.
 
-The Georgia tray gives a more useful home benchmark. By our arithmetic, four stones in 50 gallons is **one 2-inch stone per about 12 gallons, or per 4 square feet of tank floor**, and that held dissolved oxygen inside the 6–8 ppm range the sources overlap on. The paper printed its pump's rating, but we could not confirm the units, so we don't quote it.
+![Bar chart of air flow by tank size at Utah State's 0.4 L per minute per gallon: 1.9 L/min for 5 gallons, 3.8 for 10, 7.6 for 20, 11.4 for 30 and 19 for 50. The fish-tank rule gives 0.47, 0.94, 1.9, 2.8 and 4.7 L/min. Deeper water lowers a pump's real output.](/images/guides/dwc-air-flow-by-tank-size.svg)
+
+*Air flow per tank, our arithmetic from Utah State's 100 mL/min per liter (HortScience 2024) and the 1 cfm per 300 gallons fish-tank rule (Sawyer presentation).*
+
+A third benchmark sits in between. The Georgia trays ran **four 2-inch stones in 50 gallons**, which by our arithmetic is **one stone per about 12 gallons, or per 4 square feet of floor**, and held **6.5–8 mg/L**. The paper printed its pump's rating in units we could not confirm, so we don't quote it.
+
+### Depth cuts a pump's output
+
+A pump's box rating is not what reaches the stone. University of Arizona aquaculture extension explains that bubbles form only when the air pressure beats the water pressure at the stone's depth plus the resistance of the tubing and the stone, and that **the higher the pressure, the lower the flow**. Its worked example: **36 inches of water** plus tubing and a stone due for cleaning needs about **2 psi**. By our arithmetic each 28 inches (70 cm) of water adds about 1 psi, so a bucket is easy work, but a deep tote, a long airline and a clogged stone all eat into the air you paid for. Pick a pump rated above your target, not at it.
 
 ### How to choose a pump, step by step
 
-These steps combine the sources above. They are a planning method, not a tested HydroRigor build.
+A planning method from the sources above, not a tested HydroRigor build:
 
-1. **Count the air stones.** One or two per 5-gallon bucket (UF/IFAS Volusia County); for a larger tub or raft tank, spread stones so bubbles rise across the whole floor, roughly one 2-inch stone per 4 square feet as in the Georgia trays.
-2. **Give each stone its own outlet** or a manifold with a valve per line, so one clogged stone doesn't starve the others.
-3. **Check the pump's rated output against the stone count,** not just the tank size. A small single-outlet aquarium pump suits one bucket; several buckets or a raft tank need a multi-outlet pump.
-4. **Compare with the fish-tank floor.** If the pump gives less than about 1 cfm per 300 gallons (about 0.1 L/min per gallon by our arithmetic), it is undersized even by a rule written for fish.
-5. **Fit a check valve** in each line so water can't run back to the pump when it stops (University of Illinois).
-6. **Plug into a GFCI outlet** and avoid extension cords where you can (University of Maine).
-7. **Verify.** Even bubbles across the floor, white roots and no smell are the everyday checks; a dissolved oxygen meter, listed as optional by South Dakota State, gives the actual number.
+1. **Work out the air you need:** gallons × 0.4 = L/min (Utah State rate, our conversion). A 5-gallon bucket needs about 2 L/min.
+2. **Count the air stones.** One or two per 5-gallon bucket (UF/IFAS Volusia County); in a tub or raft tank, about one 2-inch stone per 4 square feet, as in the Georgia trays.
+3. **Give each stone its own outlet** or a manifold with a valve per line, so one clogged stone doesn't starve the others.
+4. **Check the rated output against your total,** with headroom for depth and tubing (University of Arizona). Several buckets or a raft tank need a multi-outlet pump.
+5. **Fit a check valve** in each line (University of Illinois) and **plug into a GFCI outlet** (University of Maine).
+6. **Verify.** Even bubbles, white roots and no smell are the everyday checks; a dissolved oxygen meter, optional in South Dakota State's list, gives the number.
+
+## Air stones: size, type and placement
+
+The stone matters as much as the pump. Agriculture and Agri-Food Canada, writing about pond aeration, reports oxygen levels **twice as high with a diffuser as without one**, and says **the smaller the bubbles, the more efficient they are** at dissolving oxygen and circulating the water. Its other points carry over to a tank:
+
+- **Match the stone to the air.** "The size of the air stone must be matched to the volume of air being pumped": a big pump on one tiny stone builds back pressure; a weak pump on a long stone bubbles from one end.
+- **Three types:** air stones are the most common; linear (bar) diffusers are the most efficient; membrane diffusers make fine bubbles and clean themselves as the rubber flexes, so they need the least upkeep.
+- **Put it at the bottom.** Aeration only reaches the depth of the diffuser, so place it on the floor under the roots.
+- **Check valve near the stone.** It stops water running up the line when the pump stops, though each valve adds a little back pressure.
+
+Stones clog: Arizona's example assumes a stone "just prior to cleaning" adds resistance. No source we read gives a cleaning or replacement interval, so watch the bubbles instead: when they turn uneven or weak, clean or replace the stone.
 
 ## Setting up the air line
 
-1. **Place the stone on the tank floor,** under the plants. Bubbles rise and mix the solution on the way up.
+1. **Place the stone on the tank floor,** under the plants (Agriculture and Agri-Food Canada). Bubbles rise and mix the solution on the way up.
 2. **Run the tubing over the rim** or through a small side hole. UF/IFAS Volusia County cuts a **1-inch hole** in the lid, beside the pot, for the air tube and topping up; our [DIY DWC bucket build](/systems/diy-hydroponic-system-for-beginners/) shows the full one-plant bucket.
 3. **Put the pump outside the tank,** on a shelf. If the pump sits below the water line, water can siphon back down the tube when it stops; the check valve is the backstop (University of Illinois).
 4. **Keep plugs and power strips above and away from any spill path,** and use a GFCI outlet wherever water is present (University of Maine).
 5. **Cover the tank.** Oregon State says to cover the water surface with opaque materials, which cuts evaporation and algae.
-6. **Leave it running all the time.** None of the sources describes a timer for DWC aeration; Oregon State calls aeration a requirement of the system, and the Georgia air-pump control ran continuously. Pond advice to aerate only at night (UF/IFAS FA27) is for ponds where algae make oxygen by day, not for a dark, covered tank.
+6. **Leave it running all the time.** None of the sources describes a timer for DWC aeration; Oregon State calls aeration a requirement, and the Georgia control ran continuously. Pond advice to aerate only at night (UF/IFAS FA27) is for ponds where algae make oxygen by day, not a dark, covered tank.
 7. **Check it as part of routine maintenance.** Oregon State lists aeration equipment alongside pH and nutrient checks; see our [deep water culture guide](/systems/deep-water-culture-hydroponics/) for the full schedule and the [pH and EC targets tool](/tools/ph-ec-targets/) for crop ranges.
 
 ## If the air pump stops
 
-DWC is more forgiving than NFT here. University of Missouri Extension says DWC plants **don't wilt immediately** if the air pump fails, because the roots are still in water. But no source we found gives a number of hours before damage, so we don't guess one.
+University of Missouri Extension says DWC plants **don't wilt immediately** if the air pump fails, because the roots are still in water, but no source we found gives a number of hours before damage.
 
 | What to do | Why | Source |
 | --- | --- | --- |
@@ -254,7 +288,7 @@ DWC is more forgiving than NFT here. University of Missouri Extension says DWC p
 
 ## Hydrogen peroxide instead of an air pump?
 
-South Dakota State notes that some growers add diluted hydrogen peroxide, which can raise oxygen and also disinfects. It gives **no dose**, nor does any other source we read, so we don't give one. It doesn't replace continuous aeration.
+South Dakota State notes that some growers add diluted hydrogen peroxide, which can raise oxygen and disinfect, but gives **no dose**, so we don't give one. It doesn't replace continuous aeration.
 
 ## Troubleshooting DWC aeration
 
@@ -262,7 +296,8 @@ South Dakota State notes that some growers add diluted hydrogen peroxide, which 
 | --- | --- | --- | --- |
 | Brown, slimy or smelly roots | Low oxygen, [root rot](/problems/hydroponic-root-rot/) | Check pump and stones; cool the water; change the solution | South Dakota State P-00337 |
 | Slow growth, healthy-looking tops | Oxygen running low | Add a stone or a bigger pump; keep water at 65–75 °F | South Dakota State P-00337 |
-| Few or uneven bubbles | Clogged stone or kinked tubing | Clean or replace the stone; straighten the line | Oregon State EM 9455 (check equipment) |
+| Few or uneven bubbles | Clogged stone or kinked tubing | Clean or replace the stone; straighten the line | Oregon State EM 9455; University of Arizona |
+| Pump hums, weak bubbles in a deep tank | Back pressure from depth, long tubing or a fine stone | Shorter line, lower-resistance stone or a pump rated for more pressure | University of Arizona |
 | Water in the airline, or a dead pump after an outage | No check valve | Fit a check valve; pump outside the tank | University of Illinois |
 | Roots fine in winter, rotting in summer | Warm water holds less oxygen | Bigger volume; cooler room | UF/IFAS FA27; Oregon State EM 9455 |
 | Algae in the tank | Light reaching the water | Opaque lid and walls | Oregon State EM 9455 |
@@ -282,7 +317,11 @@ No. An air pump pushes air through an air stone to oxygenate still water, as in 
 
 ### What size air pump do I need for DWC?
 
-No university source gives a per-gallon rule. Real setups: one or two air stones per 5-gallon bucket on an aquarium pump (UF/IFAS Volusia County), and four 2-inch stones per 50-gallon tray, which held 6.5–8 mg/L (Qin and Ferrarezi 2025). A fish-tank rule of 1 cfm per 300 gallons is a rough minimum.
+About 0.4 L/min per gallon: roughly 2 L/min for a 5-gallon bucket and 11 L/min for a 30-gallon tote, from Utah State's 100 mL/min per liter (our conversion). Buy a pump rated above that, because depth and tubing cut its output (University of Arizona). A fish-tank rule of 1 cfm per 300 gallons is a rough floor.
+
+### Are fine-bubble air stones better?
+
+Yes, within reason: smaller bubbles dissolve oxygen more efficiently (Agriculture and Agri-Food Canada), but finer stones resist air flow more, so match the stone to the pump.
 
 ### Should the air pump run 24/7?
 
@@ -291,10 +330,6 @@ Yes. DWC needs continuous aeration because the water barely moves (Oregon State)
 ### What dissolved oxygen level should DWC have?
 
 Aim for 7–10 ppm and never let it fall below 4 ppm (Virginia Tech). Kentucky gives 6–8 ppm for lettuce.
-
-### Can an air pump give too much oxygen?
-
-Not in practice: an air pump only brings water toward saturation. Going above it took an oxygen generator in the Georgia study, which helped arugula but not kale, at about 143–145% more electricity.
 
 ### Do I need an air pump for Kratky?
 
