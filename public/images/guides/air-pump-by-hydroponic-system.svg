@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1368" width="640" height="1368" role="img" aria-labelledby="t d">
+  <title id="t">Which systems need an air pump?</title>
+  <desc id="d">Deep water culture: yes, run 24 hours, air stones in the water (Oregon State EM 9455). Kratky: no, an air gap of about 1 inch above the falling water (UF/IFAS HS1488). NFT: no, a water pump keeps a thin moving film (Oregon State EM 9457). Ebb and flow: no, draining pulls air into the growing media (Oregon State EM 9458). Buckets with perlite and drip: no, porous media and drip supply oxygen (Oregon State EM 9456). Wick: no pump at all (University of Illinois).</desc>
+  <rect width="640" height="1368" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#0E1A14">Which systems need an air pump?</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="90" font-size="20" fill="#3F5248">Only deep water culture depends on one</text>
+    <text x="20" y="116" font-size="20" fill="#3F5248">(Oregon State, UF/IFAS, Illinois)</text>
+    <rect x="20" y="170" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="170" width="14" height="176" rx="7" fill="#0F6B4F"/>
+    <text x="54" y="212" font-size="24" font-weight="800" fill="#0E1A14">Deep water culture</text>
+    <text x="54" y="250" font-size="22" font-weight="800" fill="#0F6B4F">Yes, 24 hours</text>
+    <text x="54" y="284" font-size="21" fill="#3F5248">Air stones in the water</text>
+    <text x="54" y="316" font-size="20" fill="#5B6B62">Oregon State EM 9455</text>
+    <rect x="20" y="368" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="368" width="14" height="176" rx="7" fill="#7FB069"/>
+    <text x="54" y="410" font-size="24" font-weight="800" fill="#0E1A14">Kratky</text>
+    <text x="54" y="448" font-size="22" font-weight="800" fill="#0F6B4F">No</text>
+    <text x="54" y="482" font-size="21" fill="#3F5248">Air gap of about 1 in</text>
+    <text x="54" y="514" font-size="20" fill="#5B6B62">UF/IFAS HS1488</text>
+    <rect x="20" y="566" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="566" width="14" height="176" rx="7" fill="#3A7CA5"/>
+    <text x="54" y="608" font-size="24" font-weight="800" fill="#0E1A14">NFT</text>
+    <text x="54" y="646" font-size="22" font-weight="800" fill="#0F6B4F">No: a water pump</text>
+    <text x="54" y="680" font-size="21" fill="#3F5248">Thin moving film</text>
+    <text x="54" y="712" font-size="20" fill="#5B6B62">Oregon State EM 9457</text>
+    <rect x="20" y="764" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="764" width="14" height="176" rx="7" fill="#C8A96B"/>
+    <text x="54" y="806" font-size="24" font-weight="800" fill="#0E1A14">Ebb and flow</text>
+    <text x="54" y="844" font-size="22" font-weight="800" fill="#0F6B4F">No: a water pump</text>
+    <text x="54" y="878" font-size="21" fill="#3F5248">Draining pulls in air</text>
+    <text x="54" y="910" font-size="20" fill="#5B6B62">Oregon State EM 9458</text>
+    <rect x="20" y="962" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="962" width="14" height="176" rx="7" fill="#2E8B57"/>
+    <text x="54" y="1004" font-size="24" font-weight="800" fill="#0E1A14">Buckets with perlite</text>
+    <text x="54" y="1042" font-size="22" font-weight="800" fill="#0F6B4F">No</text>
+    <text x="54" y="1076" font-size="21" fill="#3F5248">Porous media and drip</text>
+    <text x="54" y="1108" font-size="20" fill="#5B6B62">Oregon State EM 9456</text>
+    <rect x="20" y="1160" width="600" height="176" rx="18" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="20" y="1160" width="14" height="176" rx="7" fill="#5B6B62"/>
+    <text x="54" y="1202" font-size="24" font-weight="800" fill="#0E1A14">Wick</text>
+    <text x="54" y="1240" font-size="22" font-weight="800" fill="#0F6B4F">No pump at all</text>
+    <text x="54" y="1274" font-size="21" fill="#3F5248">Capillary wick</text>
+    <text x="54" y="1306" font-size="20" fill="#5B6B62">University of Illinois</text>
+  </g>
+</svg>

@@ -3,8 +3,8 @@ title: "Air Pump for DWC Hydroponics: Sizing, Stones & Oxygen"
 description: "Run a DWC air pump 24 hours for 7–10 ppm oxygen (4 minimum) in 65–75 °F water. Stones per bucket, sizing rules, check valves, outages and fixes."
 route: "air-pump-for-dwc-hydroponics"
 publishDate: 2026-11-21
-updatedDate: 2026-11-21
-author: "Najeeb"
+updatedDate: 2026-12-16
+author: "HydroRigor Editorial"
 category: "equipment"
 tags: ["equipment", "air-pump", "dwc", "dissolved-oxygen", "air-stone"]
 sources:
@@ -18,6 +18,31 @@ sources:
     url: "https://extension.sdstate.edu/sites/default/files/2025-06/P-00337.pdf"
     publisher: "South Dakota State University Extension (V. Reints, K. Lang, R. Burrows), June 2025"
     accessedDate: 2026-11-21
+  - id: "osu-hydro-hints-nft"
+    title: "Hydro hints: Nutrient film technique (EM 9457)"
+    url: "https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EM9457.pdf"
+    publisher: "Oregon State University Extension Service"
+    accessedDate: 2026-11-06
+  - id: "osu-hydro-hints-ebb-flow"
+    title: "Hydro hints: Ebb and flow (EM 9458)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9458-hydro-hints-ebb-flow"
+    publisher: "Oregon State University Extension Service"
+    accessedDate: 2026-11-19
+  - id: "osu-hydro-hints-buckets"
+    title: "Hydro hints: Buckets (EM 9456)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets"
+    publisher: "Oregon State University Extension Service"
+    accessedDate: 2026-11-20
+  - id: "osu-hydro-hints-overview"
+    title: "Hydro hints: What is hydroponics? (EM 9453)"
+    url: "https://extension.oregonstate.edu/es/catalog/em-9453-hydro-hints-what-hydroponics"
+    publisher: "Oregon State University Extension Service"
+    accessedDate: 2026-11-18
+  - id: "illinois-hydroponics-handouts"
+    title: "Home Hydroponics (handouts)"
+    url: "https://extension.illinois.edu/sites/default/files/illinois_extension_hydroponics_handouts.pdf"
+    publisher: "University of Illinois Extension"
+    accessedDate: 2026-11-19
   - id: "osu-hydro-hints-dwc"
     title: "Hydro hints: Deep water culture (EM 9455)"
     url: "https://extension.oregonstate.edu/catalog/pub/em-9455-hydro-hints-deep-water-culture"
@@ -85,7 +110,7 @@ draft: false
 
 import KeyTargets from '../../components/content/KeyTargets.astro';
 
-**A DWC air pump has one job: keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Run it **24 hours a day**, feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
+**A DWC air pump has one job: keep the water around the roots at 7–10 ppm dissolved oxygen, never below 4 ppm** (Virginia Tech). Among hydroponic systems, deep water culture is the one that needs it: Kratky, NFT, ebb and flow and media-filled buckets get oxygen in other ways (Oregon State, UF/IFAS; see the table below). Run it **24 hours a day**, feed **one or two air stones in a 5-gallon bucket** (UF/IFAS), fit a **check valve** in the airline (University of Illinois) and keep the solution at **65–75 °F (18–24 °C)** (South Dakota State). Temperature matters as much as the pump: water at **90 °F (32 °C) holds only 7.4 mg/L of oxygen** even when fully saturated, against **11.9 mg/L at 45 °F (7 °C)** (UF/IFAS), and no air pump can push water past that ceiling.
 
 No university or extension source we found gives an air-per-gallon rule for hydroponics, and the "per gallon" figures on shop pages could not be traced to one. Below are the real setups sources describe, one fish-tank rule of thumb with its limits, and how to check your pump.
 
@@ -121,11 +146,32 @@ HydroRigor has not tested air pumps; every figure comes from a university, exten
 
 ppm and mg/L are the same unit for dissolved oxygen, so the two are used interchangeably here.
 
+## Does hydroponics need an air pump? By system
+
+An air pump matters wherever roots sit in still water with no air around them. Where water moves past the roots, drains away, or leaves an air gap, the sources describe no air pump at all.
+
+| System | Air pump? | How roots get oxygen | Source |
+| --- | --- | --- | --- |
+| Deep water culture | Yes, 24 hours | Air stones in the solution | Oregon State EM 9455 |
+| Kratky | No | About 1 in (2.5 cm) air gap above falling water | UF/IFAS HS1488 |
+| NFT | No; a water pump | Thin moving film; plants "can wilt quickly" if the pump stops | Oregon State EM 9457 |
+| Ebb and flow | No; a water pump on a timer | "Draining pulls air into the growing media" | Oregon State EM 9458 |
+| Buckets with perlite and drip | No | Porous media and drip "without extra aeration equipment" | Oregon State EM 9456 |
+| Wick | No pump of any kind | Capillary wick; keeps the medium "quite wet" | University of Illinois |
+
+Two cautions. First, "no air pump" does not mean "no oxygen problem": NFT and ebb and flow swap the air pump for a water pump, and that pump is now the oxygen supply, so it needs a timer you trust and a backup (Oregon State). Second, any reservoir loses oxygen as it warms; Oregon State's overview says to keep the solution cool and out of sunlight so it stays oxygenated. South Dakota State lists an air pump as optional equipment for small systems and "particularly beneficial" in DWC, so a stone in a recirculating reservoir is a reasonable extra, not a requirement.
+
+![Which hydroponic systems need an air pump: deep water culture yes, 24 hours, air stones in the water; Kratky no, an air gap of about 1 inch; NFT no, a water pump keeps a moving film; ebb and flow no, draining pulls air into the media; buckets with perlite no, porous media and drip; wick no pump at all.](/images/guides/air-pump-by-hydroponic-system.svg)
+
+*Only deep water culture depends on an air pump. From Oregon State EM 9455–9458, UF/IFAS HS1488 and University of Illinois Extension.*
+
+Guides for each: [Kratky](/systems/kratky-hydroponics/), [NFT](/systems/nft-hydroponic-system/), [ebb and flow](/systems/ebb-and-flow-hydroponics/), [Dutch buckets](/systems/dutch-bucket-hydroponics/), [wick](/systems/wick-hydroponics/), and [all system types compared](/systems/types-of-hydroponic-systems/).
+
 ## Why deep water culture needs an air pump
 
 In DWC the roots hang in the nutrient solution all the time. Roots breathe, and still water runs short of oxygen. Oregon State puts it plainly: with minimal water movement and low air exchange, **DWC systems require effective aeration**, through air pumps and air stones or, in larger setups, ozone injection. South Dakota State explains the mechanism: the pump makes bubbles, which increase the water's surface exposure and agitation and let more oxygen dissolve. Without enough oxygen, it warns, submerged roots can suffer **root rot**, growth slows and plants become more prone to disease.
 
-Not every water culture system needs one. Kratky leaves about **1 inch of air space** between the lid and a falling water level and uses **no pumps or electricity** (UF/IFAS HS1488); NFT gets oxygen from the thin moving film and uses a water pump instead (see our [water pump guide](/equipment/hydroponic-water-pumps/)). If you want to skip the air pump altogether, start with the [Kratky method](/systems/kratky-hydroponics/). The [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the rest of the equipment for a first Kratky bucket or DWC tub.
+Kratky, by contrast, leaves about **1 inch of air space** between the lid and a falling water level and uses **no pumps or electricity** (UF/IFAS HS1488); NFT uses a water pump instead (see our [water pump guide](/equipment/hydroponic-water-pumps/)). If you want to skip the air pump altogether, start with Kratky. The [beginner system guide](/best/hydroponic-systems-for-beginners/) lists the rest of the equipment for a first Kratky bucket or DWC tub.
 
 ![Cross-section of a DWC air system: the air pump sits outside the tank on a shelf above the water line, airline tubing runs through a check valve over the rim to an air stone on the tank floor, bubbles rise under net cups in an opaque lid. Target 7 to 10 ppm oxygen, never below 4, with water at 65 to 75 °F.](/images/guides/dwc-air-pump-setup.svg)
 
@@ -230,6 +276,7 @@ South Dakota State notes that some growers add diluted hydrogen peroxide, which 
 | Few or uneven bubbles | Clogged stone or kinked tubing | Clean or replace the stone; straighten the line | Oregon State EM 9455 (check equipment) |
 | Water in the airline, or a dead pump after an outage | No check valve | Fit a check valve; pump outside the tank | University of Illinois |
 | Roots fine in winter, rotting in summer | Warm water holds less oxygen | Bigger volume; cooler room | UF/IFAS FA27; Oregon State EM 9455 |
+| Air pump runs but NFT or ebb-and-flow roots still brown | The water pump or timer is the oxygen supply there | Check the water pump, timer and drainage first; see [hydroponic water pumps](/equipment/hydroponic-water-pumps/) | Oregon State EM 9457, EM 9458 |
 | Algae in the tank | Light reaching the water | Opaque lid and walls | Oregon State EM 9455 |
 | Tripped outlet | Water reached a plug | Dry everything; use a GFCI outlet | University of Maine 2311 |
 
@@ -252,6 +299,10 @@ Aim for 7–10 ppm and never let it fall below 4 ppm (Virginia Tech). Kentucky g
 ### Can an air pump give too much oxygen?
 
 Not in practice: an air pump only brings water toward saturation. Going above it took an oxygen generator in the Georgia study, which helped arugula but not kale, at about 143–145% more electricity.
+
+### Does every hydroponic system need an air pump?
+
+No. Only deep water culture depends on one. Kratky uses an air gap, NFT and ebb and flow use a water pump and drainage, and media-filled buckets get air through porous perlite (Oregon State, UF/IFAS). An air stone in any reservoir is optional (South Dakota State).
 
 ### Do I need an air pump for Kratky?
 
