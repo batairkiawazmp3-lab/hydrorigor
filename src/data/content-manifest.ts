@@ -206,7 +206,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     primaryIntent: 'informational',
     primaryTopic: 'air pump for dwc hydroponics',
     metricStatus: 'NOT_MEASURED',
-    sourceIds: ['vt-system-crop-comparisons', 'sdsu-small-scale-hydroponics-p00337', 'osu-hydro-hints-dwc', 'uky-hydroponic-lettuce', 'ifas-lettuce-small-systems', 'ohio-state-root-zone-leafy-greens-2019', 'uga-dissolved-oxygen-kale-arugula-2025', 'ifas-do-fish-production-fa27', 'ifas-volusia-dwc-bucket', 'illinois-hydroponics-at-home', 'mu-hydroponic-farming', 'tamu-aquaponics-presentation-sawyer', 'umaine-farm-electrical-safety-2311', 'ifas-kratky-set-and-forget', 'osu-hydro-hints-ebb-flow', 'osu-hydro-hints-buckets', 'purdue-hydroponics-opportunities-2016'],
+    sourceIds: ['vt-system-crop-comparisons', 'sdsu-small-scale-hydroponics-p00337', 'osu-hydro-hints-dwc', 'uky-hydroponic-lettuce', 'ifas-lettuce-small-systems', 'ohio-state-root-zone-leafy-greens-2019', 'uga-dissolved-oxygen-kale-arugula-2025', 'ifas-do-fish-production-fa27', 'ifas-volusia-dwc-bucket', 'illinois-hydroponics-at-home', 'mu-hydroponic-farming', 'tamu-aquaponics-presentation-sawyer', 'umaine-farm-electrical-safety-2311', 'ifas-kratky-set-and-forget', 'osu-hydro-hints-ebb-flow', 'osu-hydro-hints-buckets', 'purdue-hydroponics-opportunities-2016', 'langenfeld-bugbee-zero-discharge-2024', 'aafc-aeration-system-components', 'arizona-azaqua-blowers-air-pumps'],
     toolLinks: ['/tools/ph-ec-targets/'],
   },
   {
