@@ -221,6 +221,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-light-schedule': 'led-lettuce-seedlings',
   // Water pouring into a clear glass: fresh water going in, which is what a solution change is; no photo of a home reservoir being drained in the registry yet.
   'how-often-change-hydroponic-water': 'water-pour-glass',
+  // A gloved hand holding a digital meter probe: an EC or ppm meter is what this conversion guide is about; no photo of a meter display showing EC and ppm in the registry yet.
+  'ec-to-ppm': 'meter-probe',
   // Owner photo: Najeeb's basil in a glass Kratky jar, the setup this guide is about (queue item 44 asked for it).
   'mason-jar-hydroponics': 'basil-kratky-jar',
   // Leafy greens and herbs on shelves under LED grow lights: a home setup of the kind this guide sizes lights for; no photo of a single grow light fixture in the registry yet.
