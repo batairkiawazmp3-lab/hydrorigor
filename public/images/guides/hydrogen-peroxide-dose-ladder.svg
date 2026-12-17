@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1040" width="640" height="1040" role="img" aria-labelledby="t d">
+  <title id="t">Hydrogen peroxide doses from the sources, weakest to strongest</title>
+  <desc id="d">A ladder of hydrogen peroxide concentrations. With plants in the tank: about 9 mg/L, Oklahoma State Extension's rate of half a cup of 3% per 100 gallons for irrigation systems; about 10 to 14 mg/L, 50 to 70 mL of 3% per 40-gallon tank weekly, which did not control algae in an Oklahoma State trial; 37.5 mg/L every three days, which stunted or killed lettuce on conventional fertilizer in a Cornell trial but helped lettuce on fish-emulsion fertilizer; 75 mg/L, at which lettuce died or was severely stunted. With no plants in the water: 0.3 percent, a spinach seed soak for 18 hours (University of Georgia), and 0.5 percent, which NASA found disinfected empty hydroponic systems when rinsed out before planting.</desc>
+  <rect width="640" height="1040" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Peroxide doses in the sources</text>
+  <text x="20" y="90" font-family="Inter, Arial, sans-serif" font-size="20" fill="#3F5248">mg/L of peroxide, weakest at the top</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="138" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">With plants in the tank</text>
+    <rect x="20" y="156" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <text x="44" y="198" font-size="26" font-weight="800" fill="#0F6B4F">About 9 mg/L</text>
+    <text x="44" y="232" font-size="21" fill="#0E1A14">½ cup of 3% per 100 gal (378 L)</text>
+    <text x="44" y="262" font-size="20" fill="#3F5248">Oklahoma State Extension rate</text>
+    <rect x="20" y="292" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#E9C46A" stroke-width="3"/>
+    <text x="44" y="334" font-size="26" font-weight="800" fill="#8A5A00">About 10–14 mg/L</text>
+    <text x="44" y="368" font-size="21" fill="#0E1A14">50–70 mL of 3% per 40 gal, weekly</text>
+    <text x="44" y="398" font-size="20" fill="#3F5248">No algae control (Oklahoma State trial)</text>
+    <rect x="20" y="428" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+    <text x="44" y="470" font-size="26" font-weight="800" fill="#C2410C">37.5 mg/L every 3 days</text>
+    <text x="44" y="504" font-size="21" fill="#0E1A14">Stunted or killed lettuce on regular feed</text>
+    <text x="44" y="534" font-size="20" fill="#3F5248">Helped lettuce on fish emulsion (Cornell)</text>
+    <rect x="20" y="564" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#9B1C1C" stroke-width="3"/>
+    <text x="44" y="606" font-size="26" font-weight="800" fill="#9B1C1C">75 mg/L every 3 days</text>
+    <text x="44" y="640" font-size="21" fill="#0E1A14">Lettuce died or was badly stunted</text>
+    <text x="44" y="670" font-size="20" fill="#3F5248">Cornell trial, 4 L DWC buckets</text>
+    <line x1="20" y1="720" x2="620" y2="720" stroke="#3F5248" stroke-width="2" stroke-dasharray="10 8"/>
+    <text x="20" y="770" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#3F5248">No plants in the water</text>
+    <rect x="20" y="788" width="600" height="110" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="830" font-size="26" font-weight="800" fill="#0E1A14">0.3% (3,000 mg/L)</text>
+    <text x="44" y="866" font-size="21" fill="#0E1A14">Spinach seed soak, 18 hours (UGA)</text>
+    <rect x="20" y="914" width="600" height="110" rx="14" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="956" font-size="26" font-weight="800" fill="#0E1A14">0.5% (5,000 mg/L)</text>
+    <text x="44" y="992" font-size="21" fill="#0E1A14">Empty-system clean, then rinse (NASA)</text>
+  </g>
+</svg>

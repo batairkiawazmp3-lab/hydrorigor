@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 104,
+    collection: 'articles',
+    category: 'nutrients',
+    title: 'Hydrogen Peroxide in Hydroponics: Dose, Uses & Risks',
+    route: 'hydrogen-peroxide-hydroponics',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydrogen peroxide hydroponics',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 210,
+    seoDifficulty: 24,
+    sourceIds: ['lau-mattson-h2o2-organic-lettuce-2021', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'eicher-sodo-h2o2-microgreens-lettuce-2019', 'goossen-williams-h2o2-orchid-dips-2021', 'nasa-barta-h2o2-disinfect-hydroponics-2000', 'vallance-soilless-microorganisms-2011', 'okstate-algae-control-greenhouse', 'csu-planttalk-root-disease-hydroponics', 'egro-root-disease-hydroponics-2022', 'wur-disinfection-hydroponics-info-sheet-6', 'uky-greenhouse-surface-sanitizing-ppfs-gh-07', 'umn-small-scale-hydroponics', 'isu-clean-disinfect-containers', 'sdsu-small-scale-hydroponics-p00337', 'uga-greenhouse-spinach-c1304', 'ifas-do-fish-production-fa27', 'vt-system-crop-comparisons', 'cornell-cea-spinach-2005', 'cdc-atsdr-toxfaqs-hydrogen-peroxide', 'poison-control-hydrogen-peroxide'],
+    toolLinks: ['/tools/ph-ec-targets/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
