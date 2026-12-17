@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Blueberry root-zone pH targets by source</title>
+  <desc id="d">Range chart of blueberry pH targets. UF/IFAS HS1476, container runoff: 4.5 to 5.5. Oregon State EM 8918, highbush: 4.5 to 5.5. Oregon State, rabbiteye: 4.2 to 5.0. Wisconsin Extension, containers: 4.5 to 5.0. UF/IFAS Gardening Solutions: 4.0 to 5.5. University of Arizona CEAC short course: 4.5 to 5.5. Nunez 2022, substrate: 5.5 to 6.5. For comparison, most hydroponic plants prefer 5.5 to 6.5 (Illinois Extension). Six of seven blueberry sources overlap at 4.5 to 5.0.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Blueberry pH: what sources say</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="86" font-size="20" fill="#3F5248">Root-zone pH target, by source</text>
+    <rect x="150" y="104" width="90" height="608" fill="#DDEFE3"/>
+    <text x="20" y="134" font-size="20" font-weight="700" fill="#0E1A14">UF/IFAS HS1476 (runoff)</text>
+    <rect x="150" y="144" width="180" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="338" y="164" font-size="20" fill="#0E1A14">4.5–5.5</text>
+    <text x="20" y="208" font-size="20" font-weight="700" fill="#0E1A14">Oregon State, highbush</text>
+    <rect x="150" y="218" width="180" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="338" y="238" font-size="20" fill="#0E1A14">4.5–5.5</text>
+    <text x="20" y="282" font-size="20" font-weight="700" fill="#0E1A14">Oregon State, rabbiteye</text>
+    <rect x="96" y="292" width="144" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="248" y="312" font-size="20" fill="#0E1A14">4.2–5.0</text>
+    <text x="20" y="356" font-size="20" font-weight="700" fill="#0E1A14">Wisconsin, containers</text>
+    <rect x="150" y="366" width="90" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="248" y="386" font-size="20" fill="#0E1A14">4.5–5.0</text>
+    <text x="20" y="430" font-size="20" font-weight="700" fill="#0E1A14">UF/IFAS Gardening Solutions</text>
+    <rect x="60" y="440" width="270" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="338" y="460" font-size="20" fill="#0E1A14">4.0–5.5</text>
+    <text x="20" y="504" font-size="20" font-weight="700" fill="#0E1A14">Arizona CEAC short course</text>
+    <rect x="150" y="514" width="180" height="26" rx="6" fill="#0F6B4F"/>
+    <text x="338" y="534" font-size="20" fill="#0E1A14">4.5–5.5</text>
+    <text x="20" y="578" font-size="20" font-weight="700" fill="#C2410C">Nunez 2022 (substrate)</text>
+    <rect x="330" y="588" width="180" height="26" rx="6" fill="#C2410C"/>
+    <text x="518" y="608" font-size="20" fill="#0E1A14">5.5–6.5</text>
+    <text x="20" y="652" font-size="20" font-weight="700" fill="#3F5248">Most hydroponic crops</text>
+    <rect x="330" y="662" width="180" height="26" rx="6" fill="#8A9A91"/>
+    <text x="518" y="682" font-size="20" fill="#0E1A14">5.5–6.5</text>
+    <path d="M60 724 L600 724" stroke="#0E1A14" stroke-width="2"/>
+    <path d="M60 724 L60 732 M150 724 L150 732 M240 724 L240 732 M330 724 L330 732 M420 724 L420 732 M510 724 L510 732 M600 724 L600 732" stroke="#0E1A14" stroke-width="2"/>
+    <text x="42" y="758" font-size="20" fill="#3F5248">4.0</text>
+    <text x="222" y="758" font-size="20" fill="#3F5248">5.0</text>
+    <text x="402" y="758" font-size="20" fill="#3F5248">6.0</text>
+    <text x="582" y="758" font-size="20" fill="#3F5248">7.0</text>
+    <text x="20" y="808" font-size="21" fill="#0E1A14">Shaded: 4.5–5.0, where six of the seven</text>
+    <text x="20" y="836" font-size="21" fill="#0E1A14">blueberry ranges overlap.</text>
+  </g>
+</svg>

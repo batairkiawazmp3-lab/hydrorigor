@@ -256,7 +256,7 @@ the keyword figures before writing; never invent numbers.
         strength, when it helps and when it harms roots or beneficial microbes, and how it compares with
         cooler water and water changes, from extension or peer-reviewed sources. Links: root rot, algae,
         reservoir temperature, water changes.
-47. [ ] New guide: hydroponic blueberries, proposed route `/crops/hydroponic-blueberries/`. "hydroponic
+47. [x] New guide: hydroponic blueberries, published 2026-12-17 at `/crops/hydroponic-blueberries/` ("Hydroponic Blueberries: pH, EC, Media & Container Setup"; plan ID 105; PR held for the owner's go-ahead; share image, pin and Pinterest CSV still to make, no Playwright Chromium here). Was: proposed route `/crops/hydroponic-blueberries/`. "hydroponic
         blueberries" (320 / 22). Low pH needs, media and container systems. Links: strawberries, pH too low,
         Dutch buckets, rockwool vs coco coir.
 48. [ ] New guide: hydroponic potatoes, proposed route `/crops/hydroponic-potatoes/`. "hydroponic potatoes"

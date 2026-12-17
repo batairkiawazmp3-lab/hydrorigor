@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 105,
+    collection: 'articles',
+    category: 'crops',
+    title: 'Hydroponic Blueberries: pH, EC, Media & Container Setup',
+    route: 'hydroponic-blueberries',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic blueberries',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 320,
+    seoDifficulty: 22,
+    sourceIds: ['ifas-blueberry-containers-hs1476', 'nunez-scg-blueberry-substrates-2022', 'schreiber-nunez-caco3-blueberry-2021', 'ifas-lake-perlite-blueberry-2020', 'osu-blueberry-nutrient-em8918', 'ifas-shb-nutrition-hs1356', 'wisc-blueberries-containers', 'umd-blueberries-containers', 'ifas-gardening-solutions-blueberries', 'ua-ceac-berries-cea', 'aung-blueberry-artificial-light-2014', 'cheon-duke-hydroponic-2021', 'anwar-blueberry-nh4-no3-2024', 'nunez-blueberry-rhizosphere-2015', 'illinois-good-growing-hydroponics-2026', 'hutchinson-strawberry-systems-2025'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
