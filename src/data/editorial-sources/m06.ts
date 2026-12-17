@@ -3194,6 +3194,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'manufacturer',
     locator: 'Knowledge-base article read 2026-12-17 through a fetch tool. TDS "is related to EC" but they are "not the same thing"; conductivity is used to estimate TDS, in mg/L (ppm) or g/L (ppt); TDS = factor x EC at 25 °C (EC25); factor 0.5 for strong ionic solutions and 0.7 for weak ionic solutions such as fertilizers; basic meters automatically use a factor of 0.50 and some meters let the user enter a custom factor; the estimate assumes the dissolved solids are mostly ionic; example: 100 µS/cm reads 50 ppm at a factor of 0.5',
+  },
+  {
     id: 'cornell-cce-kratky-jars-2019',
     title: 'Kratky Hydroponic Gardening (Master Gardener project report)',
     publisher: 'Cornell Cooperative Extension, Master Gardener Volunteer Program 2018–2019 (S. S. Neumann), February 4, 2019',

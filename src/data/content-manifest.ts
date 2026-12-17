@@ -669,6 +669,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['bluelab-conductivity-scales', 'hanna-tds-ec-relationship', 'ucanr-salinity-unit-conversion', 'arizona-ceac-fertigation-ch10', 'ndsu-ec-tds-meters-wq1923', 'mettler-toledo-conductivity-guide-2013', 'purdue-ec-measurements-ho286', 'osu-ph-ec-guide', 'mu-nutrient-solutions', 'umass-soluble-salts-ec', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
     id: 102,
     collection: 'articles',
     category: 'systems',
