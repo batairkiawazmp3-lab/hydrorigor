@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1060" width="640" height="1060" role="img" aria-labelledby="t2 d2">
+  <title id="t2">How high to hang a grow light over hydroponic plants</title>
+  <desc id="d2">University of Minnesota starting distances: 4 to 6 inches (10 to 15 centimeters) above seedlings, raised as they grow, and 6 to 12 inches (15 to 30 centimeters) above hydroponic lettuce and herbs. Moving a light closer raises the light intensity at the leaves but spreads it less evenly. Michigan State advises keeping intensity within 20 percent across the growing area.</desc>
+  <rect width="640" height="1060" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">How high to hang the light</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Starting distances, lamp to leaf tops</text>
+    <rect x="45" y="140" width="240" height="30" rx="8" fill="#0E1A14"/>
+    <rect x="55" y="170" width="220" height="10" fill="#FACC15"/>
+    <line x1="165" y1="188" x2="165" y2="282" stroke="#B91C1C" stroke-width="4"/>
+    <polygon points="155,198 165,182 175,198" fill="#B91C1C"/>
+    <polygon points="155,272 165,288 175,272" fill="#B91C1C"/>
+    <text x="181" y="229" font-size="24" font-weight="800" fill="#B91C1C">4–6 in</text>
+    <text x="181" y="257" font-size="20" fill="#B91C1C">10–15 cm</text>
+    <ellipse cx="95" cy="310" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="91" y="328" width="8" height="30" fill="#15803D"/>
+    <ellipse cx="165" cy="310" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="161" y="328" width="8" height="30" fill="#15803D"/>
+    <ellipse cx="235" cy="310" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="231" y="328" width="8" height="30" fill="#15803D"/>
+    <rect x="45" y="358" width="240" height="24" rx="4" fill="#CBD5E1"/>
+    <text x="165" y="416" font-size="22" font-weight="800" fill="#0E1A14" text-anchor="middle">Seedlings</text>
+    <rect x="355" y="140" width="240" height="30" rx="8" fill="#0E1A14"/>
+    <rect x="365" y="170" width="220" height="10" fill="#FACC15"/>
+    <line x1="475" y1="188" x2="475" y2="382" stroke="#B91C1C" stroke-width="4"/>
+    <polygon points="465,198 475,182 485,198" fill="#B91C1C"/>
+    <polygon points="465,372 475,388 485,372" fill="#B91C1C"/>
+    <text x="491" y="279" font-size="24" font-weight="800" fill="#B91C1C">6–12 in</text>
+    <text x="491" y="307" font-size="20" fill="#B91C1C">15–30 cm</text>
+    <ellipse cx="405" cy="410" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="401" y="428" width="8" height="30" fill="#15803D"/>
+    <ellipse cx="475" cy="410" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="471" y="428" width="8" height="30" fill="#15803D"/>
+    <ellipse cx="545" cy="410" rx="30" ry="20" fill="#16A34A"/>
+    <rect x="541" y="428" width="8" height="30" fill="#15803D"/>
+    <rect x="355" y="458" width="240" height="24" rx="4" fill="#CBD5E1"/>
+    <text x="475" y="516" font-size="22" font-weight="800" fill="#0E1A14" text-anchor="middle">Lettuce, herbs</text>
+    <rect x="20" y="640" width="600" height="150" rx="12" fill="#0F766E"/>
+    <text x="40" y="684" font-size="24" font-weight="800" fill="#FFFFFF">Closer: brighter, less even</text>
+    <text x="40" y="722" font-size="20" fill="#FFFFFF">PPFD rises as the lamp comes down</text>
+    <text x="40" y="756" font-size="20" fill="#FFFFFF">and the center gets more than the edges</text>
+    <rect x="20" y="812" width="600" height="150" rx="12" fill="#D7EFE7"/>
+    <text x="40" y="856" font-size="24" font-weight="800" fill="#0B4F48">Check, then adjust</text>
+    <text x="40" y="894" font-size="20" fill="#0B4F48">Use the maker's PPFD map or a meter;</text>
+    <text x="40" y="928" font-size="20" fill="#0B4F48">aim for edges within 20% of center</text>
+    <text x="20" y="1024" font-size="20" fill="#3F5248">Sources: U. of Minnesota; Virginia Tech; MSU</text>
+  </g>
+</svg>
