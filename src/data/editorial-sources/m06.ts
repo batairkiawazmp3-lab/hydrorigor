@@ -3266,6 +3266,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'university-research',
     locator: 'PDF read 2026-12-17 through a fetch tool. Hydroponic trial, Emerald southern highbush and V. arboreum, nitrate-only N (1.0 mM KNO3), solutions started at pH 5.5 unbuffered after day 14 and changed weekly. Results/Fig. 1: solution pH rose gradually, about 0.07 units per week, at both iron levels; Abstract: "Neither FL09-502 nor Emerald acidified the rhizosphere in either the nutrient solution or in a gel-based assay". Iron concentrations in the fetched text had unclear units and are not used',
+  },
+  {
     id: 'eicher-sodo-h2o2-microgreens-lettuce-2019',
     title: 'Characterizing the Phytotoxic Effects of Hydrogen Peroxide on Common Microgreen Species and Lettuce Cultivars',
     publisher: 'HortTechnology 29(3):283–289 (M. Eicher-Sodo, R. Gordon and Y. Zheng), 2019, doi:10.21273/HORTTECH04255-18',
