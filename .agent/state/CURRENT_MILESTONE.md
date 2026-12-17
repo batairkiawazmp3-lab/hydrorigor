@@ -232,7 +232,8 @@ plan ID: add its row to `docs/research/PHASE2_CONTENT_PLAN.md` (next free ID fro
 manifest and plan test bounds in `tests/content-manifest.test.mjs` in the same PR, as item 31 did. Re-check
 the keyword figures before writing; never invent numbers.
 
-43. [ ] New guide, plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
+43. [x] Done 2026-12-17: `/best/hydroponic-grow-light/`, "Grow Lights for Hydroponics: PPFD, Watts, Height & Cost"
+        (how-to-choose guide, no named products; plan row 65 updated). Was: New guide, plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
         hydroponics, proposed route `/best/hydroponic-grow-light/`. "grow lights for hydroponics" (1,300 / 28),
         "hydroponic grow lights" (880 / 31), "led grow lights for hydroponics" (320 / 28). Cover light type,
         PPFD and DLI targets, wattage, hanging distance and cost to run; hand hours and DLI by crop to the

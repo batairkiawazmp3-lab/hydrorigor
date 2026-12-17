@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 65,
+    collection: 'articles',
+    category: 'best',
+    title: 'Grow Lights for Hydroponics: PPFD, Watts, Height & Cost',
+    route: 'hydroponic-grow-light',
+    primaryIntent: 'commercial research',
+    primaryTopic: 'grow lights for hydroponics',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 1300,
+    seoDifficulty: 28,
+    sourceIds: ['mizzou-understanding-grow-lights-g6987', 'okstate-led-grow-lights-hla6450', 'kusuma-led-efficacy-2020', 'runkle-led-efficacy-2018', 'runkle-led-efficacy-2020', 'umn-lighting-indoor-plants', 'isu-how-much-supplemental-light', 'isu-supplemental-light-considerations', 'vt-dli-spes-720', 'msu-urban-ag-supplemental-lighting-2018', 'eia-residential-price-sept-2026'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

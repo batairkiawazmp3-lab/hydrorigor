@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1180" width="640" height="1180" role="img" aria-labelledby="t2 d2">
+  <title id="t2">How to size a grow light in five steps</title>
+  <desc id="d2">Step 1, pick the crop daily light integral, 12 to 17 for greens. Step 2, PPFD equals DLI divided by hours times 0.0036, so 208 to 295 micromoles at 16 hours. Step 3, PPF equals PPFD times area divided by 0.8; a 2 by 2 foot area at 300 needs about 139 micromoles per second. Step 4, watts equal PPF divided by efficacy; 139 divided by 2.5 is about 56 watts. Step 5, 56 watts for 16 hours for 30 days is 26.9 kilowatt hours, about 4.88 dollars a month at 18.17 cents per kilowatt hour.</desc>
+  <rect width="640" height="1180" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Size a grow light in 5 steps</text>
+    <text x="20" y="88" font-size="22" fill="#3F5248">Worked for lettuce on a 2×2 ft shelf</text>
+    <rect x="20" y="110" width="600" height="170" rx="14" fill="#0F766E"/>
+    <text x="44" y="158" font-size="26" font-weight="800" fill="#FFFFFF">1  Pick the crop's DLI</text>
+    <text x="44" y="206" font-size="22" fill="#FFFFFF">Greens: 12–17 mol/m²/day</text>
+    <text x="44" y="248" font-size="22" font-weight="800" fill="#FDE7C7">Virginia Tech SPES-720</text>
+    <polygon points="306,286 334,286 320,310" fill="#3F5248"/>
+    <rect x="20" y="316" width="600" height="170" rx="14" fill="#0B4F48"/>
+    <text x="44" y="364" font-size="26" font-weight="800" fill="#FFFFFF">2  DLI → PPFD at the leaves</text>
+    <text x="44" y="412" font-size="22" fill="#FFFFFF">PPFD = DLI ÷ (hours × 0.0036)</text>
+    <text x="44" y="454" font-size="22" font-weight="800" fill="#FDE7C7">16 h: greens 208–295 µmol/m²/s</text>
+    <polygon points="306,492 334,492 320,516" fill="#3F5248"/>
+    <rect x="20" y="522" width="600" height="170" rx="14" fill="#0F766E"/>
+    <text x="44" y="570" font-size="26" font-weight="800" fill="#FFFFFF">3  PPFD → light output (PPF)</text>
+    <text x="44" y="618" font-size="22" fill="#FFFFFF">PPF = PPFD × area ÷ 0.8</text>
+    <text x="44" y="660" font-size="22" font-weight="800" fill="#FDE7C7">2×2 ft at 300: about 139 µmol/s</text>
+    <polygon points="306,698 334,698 320,722" fill="#3F5248"/>
+    <rect x="20" y="728" width="600" height="170" rx="14" fill="#0B4F48"/>
+    <text x="44" y="776" font-size="26" font-weight="800" fill="#FFFFFF">4  PPF → watts</text>
+    <text x="44" y="824" font-size="22" fill="#FFFFFF">Watts = PPF ÷ efficacy</text>
+    <text x="44" y="866" font-size="22" font-weight="800" fill="#FDE7C7">139 ÷ 2.5 µmol/J = about 56 W</text>
+    <polygon points="306,904 334,904 320,928" fill="#3F5248"/>
+    <rect x="20" y="934" width="600" height="170" rx="14" fill="#0F766E"/>
+    <text x="44" y="982" font-size="26" font-weight="800" fill="#FFFFFF">5  Watts → running cost</text>
+    <text x="44" y="1030" font-size="22" fill="#FFFFFF">56 W × 16 h × 30 days = 26.9 kWh</text>
+    <text x="44" y="1072" font-size="22" font-weight="800" fill="#FDE7C7">At 18.17¢/kWh: about $4.88/month</text>
+  </g>
+</svg>
