@@ -251,7 +251,7 @@ the keyword figures before writing; never invent numbers.
         Explain the 500 and 700 scales, a conversion table, and which scale a meter uses. Distinct from the
         pH and EC targets tool (targets by crop), which this links to. Links: nutrient solution, EC too high,
         EC too low, lettuce pH and EC, pH and EC targets tool.
-46. [x] `/nutrients-water/hydrogen-peroxide-hydroponics/` — new guide published 2026-12-17 ("Hydrogen Peroxide in Hydroponics: Dose, Uses & Risks"; PR held for the owner's go-ahead; share image, pin and Pinterest row still to make, see handoff). Was: new guide: hydrogen peroxide in hydroponics, proposed route
+46. [x] `/nutrients-water/hydrogen-peroxide-hydroponics/` — new guide published 2026-12-17 ("Hydrogen Peroxide in Hydroponics: Dose, Uses & Risks"; approved by the owner, byline Najeeb; share image, pin and Pinterest row still to make, see handoff). Was: new guide: hydrogen peroxide in hydroponics, proposed route
         `/nutrients-water/hydrogen-peroxide-hydroponics/`. "hydrogen peroxide hydroponics" (210 / 24). Dose by
         strength, when it helps and when it harms roots or beneficial microbes, and how it compares with
         cooler water and water changes, from extension or peer-reviewed sources. Links: root rot, algae,

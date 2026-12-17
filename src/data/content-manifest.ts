@@ -667,6 +667,8 @@ export const phase2ContentItems: readonly ContentItem[] = [
     volume: 210,
     seoDifficulty: 24,
     sourceIds: ['lau-mattson-h2o2-organic-lettuce-2021', 'hendrickson-dunn-h2o2-ebb-flow-2022', 'eicher-sodo-h2o2-microgreens-lettuce-2019', 'goossen-williams-h2o2-orchid-dips-2021', 'nasa-barta-h2o2-disinfect-hydroponics-2000', 'vallance-soilless-microorganisms-2011', 'okstate-algae-control-greenhouse', 'csu-planttalk-root-disease-hydroponics', 'egro-root-disease-hydroponics-2022', 'wur-disinfection-hydroponics-info-sheet-6', 'uky-greenhouse-surface-sanitizing-ppfs-gh-07', 'umn-small-scale-hydroponics', 'isu-clean-disinfect-containers', 'sdsu-small-scale-hydroponics-p00337', 'uga-greenhouse-spinach-c1304', 'ifas-do-fish-production-fa27', 'vt-system-crop-comparisons', 'cornell-cea-spinach-2005', 'cdc-atsdr-toxfaqs-hydrogen-peroxide', 'poison-control-hydrogen-peroxide'],
+  },
+  {
     id: 103,
     collection: 'articles',
     category: 'nutrients',

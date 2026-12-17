@@ -3221,6 +3221,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'industry-technical',
     locator: 'Web page read 2026-12-17 through a fetch tool. Small exposures to household (3%) peroxide usually cause only mild irritation; "Higher concentrations can cause burns"; "Despite its name, \'food-grade\' hydrogen peroxide is not food and can cause serious internal burns if swallowed"; people who swallowed concentrated peroxide have suffered severe injuries and some died; gas embolism mostly after large ingestions. No concentration given for food grade',
+  },
+  {
     id: 'ndsu-ec-tds-meters-wq1923',
     title: 'Using Electrical Conductivity and Total Dissolved Solids Meters to Field Test Water Quality (WQ1923)',
     publisher: 'NDSU Extension (L. Prasad and M. Meehan; originally M. Meehan and T. Scherer), revised January 2024',
