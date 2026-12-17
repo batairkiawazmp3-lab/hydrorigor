@@ -669,6 +669,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['tibbitts-cao-wheeler-potato-celss-1994', 'hill-root-tuber-crops-celss-1992', 'wheeler-potato-photoperiod-2019', 'ritter-aeroponic-hydroponic-minitubers-2001', 'caliskan-aeroponic-density-minitubers-2021', 'mateus-rodriguez-aeroponics-latin-america-2013', 'novella-andriolo-potato-ec-2008', 'rajendran-hydroponic-potato-review-2024', 'tamu-potato-masabni', 'umd-potatoes', 'osu-hydro-hints-buckets', 'osu-hydro-hints-ebb-flow', 'okstate-hydroponics-hla6442'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
     id: 105,
     collection: 'articles',
     category: 'crops',

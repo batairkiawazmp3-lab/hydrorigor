@@ -3239,6 +3239,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'university-extension',
     locator: 'Web page read 2026-12-17. Planting potato facts: soil at least 45 F; seed pieces 1 1/2 to 2 oz (1 1/2-inch cubes) with 1 to 3 buds, cut side down 3-5 in deep; spacing 8-12 in in the row, 24-36 in between rows, 9 in for new potatoes, up to 20 in for large storage potatoes; days to maturity 90-120; "Purchase certified seed stock. Supermarket potatoes can be infected with diseases without exhibiting any symptoms"; store-bought potatoes "may be symptomless disease carriers". Soil above 80 F "will inhibit tuber development". Containers work but potato "towers" don\'t usually work. Green areas "associated with solanine, a bitter, toxic glycoalkaloid"; cut them out; keep stored tubers out of light. New potatoes 6 to 8 weeks after planting, usually once plants have flowered. Cure at 50-60 F with high humidity for 10-14 days, store at 40-50 F and about 90% humidity',
+  },
+  {
     id: 'ifas-blueberry-containers-hs1476',
     title: 'Introduction to Southern Highbush Blueberry Cultivation in Containers (HS1476)',
     publisher: 'UF/IFAS Extension (G. H. Nunez, M. Zapien and D. A. Phillips)',
