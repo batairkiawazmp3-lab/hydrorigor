@@ -223,6 +223,54 @@ and the handoff named `/equipment/air-pump-for-dwc-hydroponics/` as the next pag
 
 42. [x] `/equipment/air-pump-for-dwc-hydroponics/` — strengthening pass done 2026-12-16 (title kept, description updated; first sentence now answers "air pump in hydroponics": only systems with roots in still water (DWC buckets, totes, rafts) need one; new "Which hydroponic systems need an air pump?" section with a system table (DWC Oregon State EM 9455; Kratky UF/IFAS HS1488; NFT Purdue 2016; ebb and flow Oregon State EM 9458; Dutch buckets and drip Oregon State EM 9456) and a decision diagram `which-hydroponic-systems-need-an-air-pump.svg`; "Air pump or water pump?" subsection; two new FAQs; three registered sources added to the page; 6 new internal links (NFT, ebb and flow, Dutch buckets, drip, types of systems, reservoir temperature)). Search Console (Nov 17–Dec 14, checked 2026-12-16): 13 impressions at 57.8; queries "air pump in hydroponics" 3 at 77.0, "dwc air pump" 2 at 53.0 (page not confirmed per query). No new figures. Next empty-queue candidates (10–29 impressions, never strengthened): `/systems/deep-water-culture-hydroponics/` waits for item 32; `/equipment/hydroponic-water-pumps/` (10 at 57.9). Follow-up the same day (Wednesday afternoon scheduled run, which had started item 42 before #209 opened and merged its unique parts on top): the page said no source gives an air-per-gallon rate, but Utah State (Langenfeld and Bugbee 2024, already used in the DWC guide) gives about 100 mL/min per liter; new sizing section with a tank-size table and chart (`dwc-air-flow-by-tank-size.svg`, 0.4 L/min per gallon vs the fish-tank rule), depth and back pressure (University of Arizona AZAqua, new source), "Air stones: size, type and placement" (Agriculture and Agri-Food Canada, new source), air-flow KeyTargets item and quick-answer rows, a fine-bubble FAQ, a back-pressure troubleshooting row, inbound links from the Kratky and ebb-and-flow guides; prose tightened to about 2,500 words.
 
+Added 2026-12-17 at the owner's request ("Add all 8", in reply to a shortlist of new articles). The
+2026-12-11 "improve before publishing" hold covered items 34–37, which are done. Figures: Ubersuggest, US,
+2026-12-17, monthly volume / SEO difficulty; none of these topics has a HydroRigor page yet. Take them top to
+bottom, one per run, before going back to strengthening passes. Search Console showed 37 pages not indexed on
+2026-12-11, so new URLs may take a while to be indexed. Except item 43 (plan ID 65), each is a new
+plan ID: add its row to `docs/research/PHASE2_CONTENT_PLAN.md` (next free ID from 102) and raise the
+manifest and plan test bounds in `tests/content-manifest.test.mjs` in the same PR, as item 31 did. Re-check
+the keyword figures before writing; never invent numbers.
+
+43. [ ] New guide, plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
+        hydroponics, proposed route `/best/hydroponic-grow-light/`. "grow lights for hydroponics" (1,300 / 28),
+        "hydroponic grow lights" (880 / 31), "led grow lights for hydroponics" (320 / 28). Cover light type,
+        PPFD and DLI targets, wattage, hanging distance and cost to run; hand hours and DLI by crop to the
+        light schedule guide. No named products until an affiliate programme is approved. Links: light
+        schedule, lettuce, microgreens, tomatoes, herbs.
+44. [ ] New guide: mason jar hydroponics, proposed route `/systems/mason-jar-hydroponics/`. "mason jar
+        hydroponics" (390 / 28), "mason jar hydroponics diy" (40 / 30). The Kratky guide has no jar section:
+        jar size, net pot fit, blocking light, water level and air gap, which herbs fit. Use the owner's
+        `basil-kratky-jar` photo. Links: Kratky, basil, best herbs, net pots, algae.
+45. [ ] New guide: EC to ppm conversion chart, proposed route `/nutrients-water/ec-to-ppm/`. "ec to ppm"
+        (110 / 13), "ec to ppm chart" (70 / 12), "ec to ppm conversion" (70 / 12), "convert ec to ppm"
+        (50 / 12), "hydroponic ppm chart" (50 / 22); Search Console already shows "hydroponics tds levels".
+        Explain the 500 and 700 scales, a conversion table, and which scale a meter uses. Distinct from the
+        pH and EC targets tool (targets by crop), which this links to. Links: nutrient solution, EC too high,
+        EC too low, lettuce pH and EC, pH and EC targets tool.
+46. [ ] New guide: hydrogen peroxide in hydroponics, proposed route
+        `/nutrients-water/hydrogen-peroxide-hydroponics/`. "hydrogen peroxide hydroponics" (210 / 24). Dose by
+        strength, when it helps and when it harms roots or beneficial microbes, and how it compares with
+        cooler water and water changes, from extension or peer-reviewed sources. Links: root rot, algae,
+        reservoir temperature, water changes.
+47. [ ] New guide: hydroponic blueberries, proposed route `/crops/hydroponic-blueberries/`. "hydroponic
+        blueberries" (320 / 22). Low pH needs, media and container systems. Links: strawberries, pH too low,
+        Dutch buckets, rockwool vs coco coir.
+48. [ ] New guide: hydroponic potatoes, proposed route `/crops/hydroponic-potatoes/`. "hydroponic potatoes"
+        (390 / 25), "growing hydroponic potatoes" (50 / 14). Say plainly which systems work for tubers and
+        which do not. Links: Dutch buckets, ebb and flow, growing media, aeroponics vs hydroponics.
+49. [ ] New guide: hydroponic garlic, proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"
+        (210 / 30), "hydroponic garlic growing" (90 / 30). Greens from cloves vs full bulbs. Links: green
+        onions, Kratky, best herbs.
+50. [ ] New guide: hydroponic rosemary, proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
+        (210 / 13). The best-herbs guide found no extension EC or pH target for rosemary: check sources first,
+        and if none can be found, show the shared herb range and say so rather than inventing a target.
+        Links: best herbs, mint (cuttings), light schedule, basil.
+
+Reserve for later (same data): hydroponic bok choy (170 / 29), hydroponic arugula (170 / 29). Strawberry pH
+("strawberry ph" 260 / 29, mostly soil intent) belongs in the strawberries guide at item 32's 2027-01-01 check,
+not a new page.
+
 Added 2026-11-29 by the afternoon content run: the queue was empty, so it took the first unblocked plan
 item the handoff named (Stage 5, plan order). The monthly SEO review (2026-12-01) may reorder the rest.
 
