@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">How strong is your bottle? 3% versus 35% hydrogen peroxide</title>
+  <desc id="d">Household 3% hydrogen peroxide holds about 30 mg of peroxide per mL, so 1 mL per liter gives about 30 mg/L and 1 teaspoon per gallon gives about 39 mg/L, already above the 37.5 mg/L that stunted lettuce in a Cornell trial. A 35% concentrate is about 12 times stronger: 1 mL per liter gives roughly 350 mg/L. To make the 0.5% solution NASA used to clean empty systems, mix 1 part 3% with 5 parts water, or 1 part 35% with about 69 parts water. These conversions are HydroRigor arithmetic from Cornell's figure of 1.25 mL of 3% per liter equals 37.5 mg/L.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Check the bottle's strength</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="20" y="84" width="600" height="360" rx="16" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <text x="44" y="130" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0F6B4F">3% household</text>
+    <text x="44" y="186" font-size="22" font-weight="700" fill="#0E1A14">1 mL per liter</text>
+    <text x="400" y="186" font-size="22" fill="#0E1A14">≈ 30 mg/L</text>
+    <text x="44" y="240" font-size="22" font-weight="700" fill="#0E1A14">1 tsp per gallon</text>
+    <text x="400" y="240" font-size="22" fill="#C2410C">≈ 39 mg/L</text>
+    <text x="44" y="294" font-size="22" font-weight="700" fill="#0E1A14">½ cup per 100 gal</text>
+    <text x="400" y="294" font-size="22" fill="#0E1A14">≈ 9 mg/L</text>
+    <text x="44" y="348" font-size="22" font-weight="700" fill="#0E1A14">0.5% cleaning mix</text>
+    <text x="400" y="348" font-size="22" fill="#0E1A14">1 + 5 water</text>
+    <text x="44" y="410" font-size="20" fill="#3F5248">1 tsp/gal already passes 37.5 mg/L</text>
+    <rect x="20" y="468" width="600" height="300" rx="16" fill="#FFFFFF" stroke="#9B1C1C" stroke-width="3"/>
+    <text x="44" y="514" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#9B1C1C">35% concentrate</text>
+    <text x="44" y="566" font-size="22" font-weight="700" fill="#0E1A14">About 12× stronger</text>
+    <text x="44" y="620" font-size="22" font-weight="700" fill="#0E1A14">1 mL per liter</text>
+    <text x="400" y="620" font-size="22" fill="#9B1C1C">≈ 350 mg/L</text>
+    <text x="44" y="674" font-size="22" font-weight="700" fill="#0E1A14">0.5% cleaning mix</text>
+    <text x="400" y="674" font-size="22" fill="#0E1A14">1 + 69 water</text>
+    <text x="44" y="730" font-size="20" fill="#3F5248">Burns skin; gloves and goggles</text>
+    <text x="20" y="820" font-size="20" fill="#3F5248">Our arithmetic from Cornell:</text>
+    <text x="20" y="852" font-size="20" fill="#3F5248">1.25 mL of 3% per liter = 37.5 mg/L</text>
+  </g>
+</svg>
