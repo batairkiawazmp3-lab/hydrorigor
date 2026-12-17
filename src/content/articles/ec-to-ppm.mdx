@@ -1,0 +1,284 @@
+---
+title: "EC to ppm: Conversion Chart for the 500 and 700 Scales"
+description: "EC to ppm: multiply EC (mS/cm) by 500 or 700, whichever scale your meter uses; 640 is the extension average. EC 1.5 = 750, 960 or 1,050 ppm. Full chart."
+route: "ec-to-ppm"
+publishDate: 2026-12-17
+updatedDate: 2026-12-17
+author: "Najeeb"
+category: "nutrients"
+tags: ["ec", "ppm", "tds", "nutrient-solution", "meters"]
+sources:
+  - id: "bluelab-conductivity-scales"
+    title: "What are the different conductivity scales? What do they mean?"
+    url: "https://support.bluelab.com/what-are-the-different-conductivity-scales-what-do-they-mean"
+    publisher: "Bluelab (meter manufacturer), support article"
+    accessedDate: 2026-12-17
+  - id: "hanna-tds-ec-relationship"
+    title: "What is the relationship between TDS and EC?"
+    url: "https://knowledge.hannainst.com/en/knowledge/ec-tds-what-is-the-relationship-between-tds-and-ec"
+    publisher: "Hanna Instruments (meter manufacturer), Knowledge Base"
+    accessedDate: 2026-12-17
+  - id: "ucanr-salinity-unit-conversion"
+    title: "Salinity measurement and unit conversion"
+    url: "https://ucanr.edu/sites/Salinity/Salinity_Management/Salinity_Basics/Salinity_measurement_and_unit_conversions"
+    publisher: "University of California Agriculture and Natural Resources (UC ANR), Salinity Management"
+    accessedDate: 2026-12-14
+  - id: "arizona-ceac-fertigation-ch10"
+    title: "Fertigation Systems and Nutrient Solutions (Chapter 10)"
+    url: "https://www.ceac.arizona.edu/sites/default/files/Ch10.pdf"
+    publisher: "University of Arizona Controlled Environment Agriculture Center"
+    accessedDate: 2026-12-15
+  - id: "ndsu-ec-tds-meters-wq1923"
+    title: "Using Electrical Conductivity and Total Dissolved Solids Meters to Field Test Water Quality (WQ1923)"
+    url: "https://ndsu.edu/agriculture/sites/default/files/2025-01/WQ1923%20Using%20Electrical%20Conductivity%20-%20Water%20Quality.pdf"
+    publisher: "NDSU Extension (Prasad and Meehan), revised January 2024"
+    accessedDate: 2026-12-17
+  - id: "mettler-toledo-conductivity-guide-2013"
+    title: "Conductivity Guide: A Guide to Conductivity Measurement, Theory and Practice of Conductivity Applications"
+    url: "https://www.tau.ac.il/~chemlaba/Files/conductivity_guide_EN%20(2).pdf"
+    publisher: "Mettler-Toledo AG (laboratory instrument maker), 2013"
+    accessedDate: 2026-12-17
+  - id: "purdue-ec-measurements-ho286"
+    title: "Details of Electrical Conductivity Measurements in Greenhouse Production (HO-286-W)"
+    url: "https://www.extension.purdue.edu/extmedia/HO/HO-286-w.pdf"
+    publisher: "Purdue Extension (K. Nemali), March 2018"
+    accessedDate: 2026-12-17
+  - id: "osu-ph-ec-guide"
+    title: "Electrical Conductivity and pH Guide for Hydroponics (HLA-6722)"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-16
+  - id: "mu-nutrient-solutions"
+    title: "Hydroponic Nutrient Solutions (G6984)"
+    url: "https://extension.missouri.edu/publications/g6984"
+    publisher: "University of Missouri Extension"
+    accessedDate: 2026-12-01
+  - id: "umass-soluble-salts-ec"
+    title: "Soluble Salts (Electrical Conductivity, EC) for Greenhouse Crops"
+    url: "https://www.umass.edu/agriculture-food-environment/greenhouse-floriculture/fact-sheets/soluble-salts-electrical-conductivity-ec-for-greenhouse-crops"
+    publisher: "UMass Extension Greenhouse Crops and Floriculture Program"
+    accessedDate: 2026-12-01
+  - id: "msu-calibrate-ph-ec"
+    title: "Calibrate your pH and EC meter in your greenhouse"
+    url: "https://www.canr.msu.edu/news/calibrate_your_ph_and_ec_meter_in_your_greenhouse"
+    publisher: "Michigan State University Extension (H. Wollaeger), 2016"
+    accessedDate: 2026-11-07
+  - id: "purdue-inhouse-ph-ec"
+    title: "In-House pH and Electrical Conductivity Measurements in Soilless Substrates (OFA Bulletin 917)"
+    url: "https://www.canr.msu.edu/uploads/resources/pdfs/ofa_ph_and_ec.pdf"
+    publisher: "Purdue University (Camberato and Lopez), 2009"
+    accessedDate: 2026-11-07
+  - id: "ifas-kratky-set-and-forget"
+    title: "\"Set It and Forget It\" Hydroponic Lettuce (HS1488)"
+    url: "https://ask.ifas.ufl.edu/publication/HS1488"
+    publisher: "UF/IFAS Extension (H. Eason)"
+    accessedDate: 2026-11-06
+affiliateDisclosure: false
+commercialDestinationIds: []
+draft: false
+---
+
+import KeyTargets from '../../components/content/KeyTargets.astro';
+
+**To convert EC to ppm, multiply the EC in mS/cm by your meter's conversion factor: 500 on the "500 scale" (also called NaCl or TDS) or 700 on the "700 scale" (KCl).** So EC 1.0 reads 500 or 700 ppm, and EC 1.5 reads 750 or 1,050 ppm, from the same solution. To go back, divide: ppm ÷ 500 or ppm ÷ 700 gives EC. University sources use a third number, **640**, because the real ratio of dissolved salts to EC in mixed solutions runs from about 550 to 700 (UC ANR). A ppm reading on a meter is always EC multiplied by an assumed factor; it is an estimate, not a weighed amount of nutrients.
+
+The scale names come from meter makers (Bluelab, Hanna Instruments); the 640 factor, units and crop targets come from UC ANR, University of Arizona, NDSU, Purdue, Missouri and Oklahoma State Extension. No meter was tested for this guide. The ppm figures in the tables are our arithmetic (EC × factor).
+
+<KeyTargets
+  title="EC to ppm: the key numbers"
+  source="Bluelab; Hanna Instruments; UC ANR; Oklahoma State Extension"
+  items={[
+    { label: '500 scale', value: 'EC × 500', note: 'NaCl or "TDS" meters' },
+    { label: '700 scale', value: 'EC × 700', note: 'KCl meters' },
+    { label: 'Extension factor', value: 'EC × 640', note: 'real solutions 550–700' },
+    { label: 'Check standard', value: '1.41 mS/cm', note: '1,413 µS/cm' },
+  ]}
+/>
+
+## Quick answer: EC and ppm
+
+| Question | Answer | Source |
+| --- | --- | --- |
+| 500 scale | ppm = EC × 500; based on sodium chloride (NaCl), also called TDS | Bluelab |
+| 700 scale | ppm = EC × 700; based on potassium chloride (KCl) | Bluelab |
+| Extension factor | EC × 640 (EC 0.1–5 dS/m); real solutions 550–700 per dS/m | UC ANR; University of Arizona CEAC |
+| Default on basic meters | 0.5 (the 500 scale); some meters accept a custom factor | Hanna Instruments |
+| Factor for fertilizer solutions | 0.7 for weak ionic solutions such as fertilizers | Hanna Instruments |
+| Units | 1 mS/cm = 1 dS/m = 1,000 µS/cm = 1 mmho/cm | Purdue HO-286; NDSU WQ1923; UMass |
+| Reference temperature | 25 °C (77 °F); conductivity of drinking water changes about 2% per °C | Mettler-Toledo; Hanna Instruments |
+| Check standard | 1.41 mS/cm (about 1,413 µS/cm) | Oklahoma State HLA-6722; Michigan State |
+| Source water | EC 0.2–0.8 dS/m, ideally below 1 | University of Missouri G6984 |
+| Lettuce target | EC 1.2–1.8: 600–900 ppm (500) or 840–1,260 (700) | Oklahoma State HLA-6722; our conversion |
+
+## EC to ppm conversion chart
+
+Find your EC in the first column and read across to the scale your meter uses. The 640 column matches the factor UC ANR gives and the one our [pH and EC targets tool](/tools/ph-ec-targets/) uses.
+
+| EC (mS/cm) | µS/cm | 500 scale | 640 factor | 700 scale |
+| --- | --- | --- | --- | --- |
+| 0.2 | 200 | 100 | 128 | 140 |
+| 0.4 | 400 | 200 | 256 | 280 |
+| 0.5 | 500 | 250 | 320 | 350 |
+| 0.6 | 600 | 300 | 384 | 420 |
+| 0.8 | 800 | 400 | 512 | 560 |
+| 1.0 | 1,000 | 500 | 640 | 700 |
+| 1.2 | 1,200 | 600 | 768 | 840 |
+| 1.4 | 1,400 | 700 | 896 | 980 |
+| 1.5 | 1,500 | 750 | 960 | 1,050 |
+| 1.6 | 1,600 | 800 | 1,024 | 1,120 |
+| 1.8 | 1,800 | 900 | 1,152 | 1,260 |
+| 2.0 | 2,000 | 1,000 | 1,280 | 1,400 |
+| 2.2 | 2,200 | 1,100 | 1,408 | 1,540 |
+| 2.5 | 2,500 | 1,250 | 1,600 | 1,750 |
+| 3.0 | 3,000 | 1,500 | 1,920 | 2,100 |
+| 3.5 | 3,500 | 1,750 | 2,240 | 2,450 |
+| 4.0 | 4,000 | 2,000 | 2,560 | 2,800 |
+
+The formulas are simple:
+
+- **EC to ppm:** ppm = EC (mS/cm) × factor. EC 1.2 on a 700 meter: 1.2 × 700 = 840 ppm.
+- **ppm to EC:** EC = ppm ÷ factor. 1,000 ppm on a 500 meter: 1,000 ÷ 500 = EC 2.0.
+- **µS/cm to ppm:** multiply µS/cm by 0.5 or 0.7. Hanna's example: 100 µS/cm reads 50 ppm at 0.5.
+- **500 scale to 700 scale:** multiply by 1.4 (700 ÷ 500). 900 ppm on a 500 meter is 1,260 on a 700 meter.
+
+![EC 1.5 mS/cm reads 750 ppm on a 500-scale meter, 960 ppm with a 640 factor and 1,050 ppm on a 700-scale meter. In a 1.41 mS/cm calibration standard, a 500-scale meter reads about 705 ppm, a 640 meter about 900 and a 700-scale meter about 990.](/images/guides/ec-to-ppm-three-scales.svg)
+
+*One EC, three ppm numbers. The 1.41 test in the lower panel is how to find out which scale an unlabeled meter uses (our arithmetic on the 1.41 mS/cm standard from Oklahoma State and Michigan State).*
+
+### ppm to EC: the reverse chart
+
+If a label or forum post gives ppm, divide by the scale it was written in. If you don't know the scale, the answers below show how far apart they can be.
+
+| ppm | EC if 500 scale | EC if 640 | EC if 700 scale |
+| --- | --- | --- | --- |
+| 400 | 0.80 | 0.63 | 0.57 |
+| 600 | 1.20 | 0.94 | 0.86 |
+| 800 | 1.60 | 1.25 | 1.14 |
+| 1,000 | 2.00 | 1.56 | 1.43 |
+| 1,200 | 2.40 | 1.88 | 1.71 |
+| 1,500 | 3.00 | 2.34 | 2.14 |
+
+## What the 500 and 700 scales are
+
+An EC meter measures how well the solution carries an electric current. Dissolved fertilizer salts break into charged ions, so more fertilizer means higher EC (Purdue HO-286; University of Missouri). A "ppm" or "TDS" meter measures exactly the same thing, then multiplies the EC by a fixed number. NDSU Extension puts it plainly: "The meter calculates an estimate of TDS by multiplying the EC reading with a conversion factor."
+
+Meter makers use different numbers:
+
+- **500 scale (NaCl, TDS).** Bluelab says it "is based on measuring the NaCl or sodium chloride content of a solution" and is "also referred to as TDS." Hanna says basic meters use a factor of 0.50 automatically.
+- **700 scale (KCl).** Bluelab says it "is based on measuring the KCl or potassium chloride content." Hanna recommends 0.7 for weak ionic solutions such as fertilizers.
+- **640.** Not a meter scale but the factor UC ANR gives for converting EC to dissolved solids between 0.1 and 5 dS/m, and the one the University of Arizona's hydroponics course uses (1 mS/cm = 640 ppm). Bluelab adds that a US book "could be the 650 or 500 scale," a UK one the 700 scale, and an Australian one "any of the 3."
+
+Bluelab's advice is the core of this page: "It is very important to match the scale on your meter to the scale being referred to in the book."
+
+### Which factor is "right"? The sources disagree
+
+None of them is exact, because the true ratio depends on which salts are dissolved. Sodium chloride gives 0.49 ppm per µS/cm, calcium sulfate 0.74 and sodium bicarbonate 0.91 (Mettler-Toledo, Table 8).
+
+| What the source measured | ppm per µS/cm (× 1,000 for mS/cm) | Source |
+| --- | --- | --- |
+| Pure sodium chloride | 0.49 | Mettler-Toledo |
+| Pure potassium chloride at 1,413 µS/cm | 0.527 | Mettler-Toledo appendix |
+| Natural water | 0.55–0.70 | Mettler-Toledo |
+| Mixed salt solutions | 0.55–0.70 (550–700 per dS/m) | UC ANR |
+| Natural water, by EC | 0.50 at 100 µS/cm, 0.65 at 1,000, 0.72 at 2,000, 0.77 at 4,000 | NDSU WQ1923 |
+| Fertilizer solutions | 0.7 | Hanna Instruments |
+
+Two things stand out. First, the "700 = KCl" label does not match the chemistry: in Mettler-Toledo's table, pure potassium chloride at 1,413 µS/cm works out to 744.7 ppm, a factor of about 0.53, not 0.7. Our reading is that 500 and 700 are best treated as meter conventions, not as measurements of any one salt. Second, NDSU shows the factor rising as EC rises, while a meter applies one fixed number at every reading. Mettler-Toledo puts the error a TDS factor adds at typically under 15%.
+
+![TDS factors by salt: sodium chloride 0.49, sodium sulfate 0.67, calcium sulfate 0.74, sodium bicarbonate 0.91; natural water 0.55 to 0.70. Dashed lines mark the 0.5 and 0.7 factors that 500-scale and 700-scale meters assume.](/images/guides/tds-factor-by-salt.svg)
+
+*Why a ppm reading is an estimate: each salt carries current differently (Mettler-Toledo conductivity guide, Table 8). A nutrient solution is a mix, so no fixed factor fits it exactly.*
+
+**What we recommend from this:** set your meter to read EC in mS/cm if it can, and use ppm only when a label or person uses it. Extension crop targets are published as EC, so reading EC removes the guess about the factor.
+
+## Which scale does your meter use?
+
+1. **Look at the display and the manual.** Many meters print the scale beside the unit or offer it as a setting ("ppm 500," "ppm 700," "TDS," "NaCl," "KCl"). A meter that only says "TDS" with no factor is most likely 0.5: Hanna says basic meters use 0.50 automatically.
+2. **Check for a factor setting.** Hanna notes some meters let you enter a custom factor. If yours does, write down what it is set to.
+3. **Do the 1.41 test.** Buy the EC calibration standard of 1.41 mS/cm that Oklahoma State and Michigan State recommend (about 1,413 µS/cm). Pour a little into a clean cup, never dipping the probe in the bottle (Purdue HO-286; Michigan State). A 500-scale meter should read about 705 ppm, a 640 meter about 900 and a 700-scale meter about 990 (our arithmetic). Mettler-Toledo's table gives 702.1 ppm for this conductivity on a sodium chloride basis, which is the 500 scale.
+4. **Write the scale on the meter** with a marker.
+
+If the 1.41 test gives a number nowhere near those three, the meter needs calibrating, not a new chart. Purdue says the measured EC should be within 5 percent of the calibration solution's value.
+
+## Crop targets in ppm (hydroponic ppm chart)
+
+Extension sources publish targets as EC. Here are Oklahoma State's HLA-6722 ranges converted to both meter scales. For more crops, the [pH and EC targets tool](/tools/ph-ec-targets/) lists 25 with sources.
+
+| Crop | EC (mS/cm) | ppm, 500 scale | ppm, 700 scale |
+| --- | --- | --- | --- |
+| Lettuce | 1.2–1.8 | 600–900 | 840–1,260 |
+| Basil | 1.0–1.6 | 500–800 | 700–1,120 |
+| Peppers | 0.8–1.8 | 400–900 | 560–1,260 |
+| Cucumber | 1.7–2.0 | 850–1,000 | 1,190–1,400 |
+| Strawberry | 1.8–2.2 | 900–1,100 | 1,260–1,540 |
+| Spinach | 1.8–2.3 | 900–1,150 | 1,260–1,610 |
+| Tomato | 2.0–4.0 | 1,000–2,000 | 1,400–2,800 |
+
+UF/IFAS's Kratky lettuce bucket uses EC about 1,250 µS/cm (1.25 mS/cm), which is 625 ppm on a 500 meter, 800 with the 640 factor and 875 on a 700 meter. So when a page on this site gives a [Kratky](/systems/kratky-hydroponics/) or beginner target as "about 800 ppm," it is using the 640 factor; on your meter that could read 625 or 875. For lettuce in detail, see [lettuce pH and EC](/nutrients-water/hydroponic-lettuce-ph-ec/); for tomatoes, [tomato pH and EC](/nutrients-water/hydroponic-tomato-ph-ec/).
+
+![Oklahoma State EC targets on the 500 and 700 scales: lettuce 600–900 and 840–1,260 ppm; basil 500–800 and 700–1,120; strawberry 900–1,100 and 1,260–1,540; tomato 1,000–2,000 and 1,400–2,800.](/images/guides/ec-to-ppm-crop-ranges.svg)
+
+*The same targets on two meters. A 700-scale reading is always 40% higher than a 500-scale reading of the same tank (EC ranges from Oklahoma State HLA-6722; ppm is our conversion).*
+
+## Why meter ppm is not ppm of nutrients
+
+Recipes and fertilizer labels also use ppm, but for single elements: "150 ppm nitrogen" means 150 mg of nitrogen per liter (UC ANR writes the same unit as mg/L or ppm). A TDS meter cannot see nitrogen: University of Missouri notes that EC "does not confirm that each nutrient is at the target concentration."
+
+Purdue's HO-286 shows the gap with numbers. In its worked example, one fertilizer mixed to **100 ppm nitrogen** had an EC of **0.59 dS/m**. A 500-scale meter would show that as about 295 ppm and a 700-scale meter as about 413 ppm (our arithmetic), yet the nitrogen is 100 ppm in both cases. Purdue instead works out nitrogen from EC (ppm N = 100 × (solution EC − source water EC) ÷ the fertilizer's EC at 100 ppm N), which works only for a freshly mixed solution of a known fertilizer.
+
+Your tap water also counts. University of Missouri wants source water at EC 0.2–0.8 dS/m (100–400 ppm on a 500 meter, our conversion), ideally below 1. Purdue subtracts the source water's EC in its formula; do the same when you judge how much fertilizer a reading represents. The [nutrient solution guide](/nutrients-water/hydroponic-nutrient-solution/) covers water quality and change intervals.
+
+## Units, temperature and calibration
+
+**Units.** Purdue HO-286: "one mS/cm = 1 dS/m = 1,000 µS/cm." UMass and NDSU add mmho/cm, which equals mS/cm. So EC 1.5 mS/cm is 1.5 dS/m, 1,500 µS/cm or 1.5 mmho/cm. Some meters also show CF (conductivity factor). None of the sources we read gives a CF conversion we could check, so this page gives none; read EC instead.
+
+**Temperature.** Conductivity rises with temperature, so meters report it at a reference temperature, "usually 25 °C" (77 °F) per Mettler-Toledo; Hanna's formula uses EC at 25 °C. Mettler-Toledo lists a temperature coefficient of 2.0% per °C for drinking water, so an uncorrected reading of cool or warm solution can be several percent off. Purdue's OFA bulletin calls automatic temperature compensation "desirable."
+
+**Calibration.** Purdue: "an EC sensor is only as good as its calibration"; calibrate before measuring on any day you test, and expect the reading to land within 5% of the standard. Michigan State notes the meter and the standard's packet may use different units (1.41 mS/cm vs 1,413 µS/cm). Our [pH meter guide](/best/hydroponic-ph-meter/) covers combined pH and EC meters.
+
+## Step by step: convert and adjust a reservoir
+
+1. **Find your meter's scale** using the steps above, and set it to EC if it allows.
+2. **Read your source water** first and note its EC or ppm.
+3. **Mix the nutrient** to the label rate (see [how to mix hydroponic nutrients](/nutrients-water/how-to-mix-hydroponic-nutrients/) or the [nutrient mixing calculator](/tools/nutrient-mixing-calculator/)), stir, and let the reading settle; Oklahoma State notes this may take a couple of minutes.
+4. **Convert the target** for your crop into your meter's scale with the charts above.
+5. **Compare and adjust.** Oklahoma State: dilute with water if EC is high, add concentrate if it is low. Our guides on [EC too high](/problems/hydroponic-ec-too-high/) and [EC too low](/problems/hydroponic-ec-too-low/) give amounts and causes.
+6. **Re-read at the same time each day.** Oklahoma State checks pH and EC daily at the same time.
+
+## Troubleshooting
+
+| Problem | Likely cause | Fix | Source |
+| --- | --- | --- | --- |
+| Reading is 40% higher than a chart says | Meter on the 700 scale, chart on the 500 scale | Divide by 1.4, or convert both to EC | Bluelab; our arithmetic |
+| Reading is about 30% lower than a chart says | Meter on the 500 scale, chart on the 700 scale | Multiply by 1.4 | Bluelab; our arithmetic |
+| Two meters disagree on the same tank | Different factors, or one needs calibrating | Do the 1.41 test on both | Oklahoma State; Purdue HO-286 |
+| 1.41 standard reads far from 705, 900 or 990 | Meter out of calibration or standard expired | Recalibrate with fresh standard | Purdue HO-286; Michigan State |
+| ppm seems high before adding nutrients | Hard or salty source water | Test the source water; aim below EC 1 | University of Missouri |
+| Readings drift between morning and evening | Solution temperature changing | Use a meter with temperature compensation | Mettler-Toledo; Purdue OFA 917 |
+| Meter ppm doesn't match the recipe's ppm | Recipe ppm is per element, meter ppm is total salts | Compare EC, not ppm | Purdue HO-286; University of Missouri |
+
+## Frequently asked questions
+
+### What is EC 1.5 in ppm?
+
+750 ppm on a 500-scale meter, 960 with the 640 factor and 1,050 on a 700-scale meter. It is the same solution in all three cases.
+
+### How do I convert ppm to EC?
+
+Divide ppm by your meter's factor: 1,000 ppm is EC 2.0 on a 500 scale or about 1.43 on a 700 scale.
+
+### Is TDS the same as ppm?
+
+On a hydroponic meter, yes: TDS is shown in ppm (mg/L) and is EC multiplied by a factor. Bluelab says the 500 scale "is also referred to as TDS." Hanna adds that TDS and EC are related but "not the same thing."
+
+### Is the 500 or the 700 scale more accurate?
+
+Neither. Measured ratios for real solutions run about 0.55–0.70 (UC ANR; Mettler-Toledo), so in our reading 500 tends to read low and 700 sits at the top of that range for mixed salts. Read EC and the question goes away.
+
+### What ppm should hydroponic lettuce be?
+
+About 600–900 ppm on a 500 meter or 840–1,260 on a 700 meter, from Oklahoma State's EC 1.2–1.8.
+
+### Why does my ppm reading differ from my nutrient's ppm label?
+
+The label gives each element on its own, such as nitrogen; the meter estimates all dissolved salts. Purdue's example: 100 ppm nitrogen read as EC 0.59 dS/m, about 295 ppm on a 500 meter.
