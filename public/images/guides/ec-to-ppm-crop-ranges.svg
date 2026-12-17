@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Crop EC targets converted to ppm on the 500 and 700 scales</title>
+  <desc id="d">Oklahoma State HLA-6722 EC targets converted to ppm. Lettuce EC 1.2–1.8 is 600–900 ppm on a 500 scale and 840–1,260 on a 700 scale. Basil EC 1.0–1.6 is 500–800 and 700–1,120. Strawberry EC 1.8–2.2 is 900–1,100 and 1,260–1,540. Tomato EC 2.0–4.0 is 1,000–2,000 and 1,400–2,800. The 700-scale numbers are always 40 percent higher for the same solution.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Crop targets in ppm</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="20" y="78" width="600" height="800" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <rect x="40" y="96" width="22" height="22" rx="4" fill="#0F6B4F"/>
+    <text x="72" y="115" font-size="20" fill="#0E1A14">500 scale</text>
+    <rect x="200" y="96" width="22" height="22" rx="4" fill="#E9C46A"/>
+    <text x="232" y="115" font-size="20" fill="#0E1A14">700 scale</text>
+    <text x="110" y="160" font-size="20" fill="#3F5248" text-anchor="middle">0</text>
+    <text x="210" y="160" font-size="20" fill="#3F5248" text-anchor="middle">1,000</text>
+    <text x="310" y="160" font-size="20" fill="#3F5248" text-anchor="middle">2,000</text>
+    <text x="410" y="160" font-size="20" fill="#3F5248" text-anchor="middle">3,000</text>
+    <line x1="110" y1="170" x2="110" y2="850" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="210" y1="170" x2="210" y2="850" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="310" y1="170" x2="310" y2="850" stroke="#CFE3D6" stroke-width="2"/>
+    <line x1="410" y1="170" x2="410" y2="850" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="40" y="210" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Lettuce, EC 1.2–1.8</text>
+    <text x="40" y="252" font-size="20" fill="#0E1A14">500</text>
+    <rect x="170" y="232" width="30" height="28" rx="6" fill="#0F6B4F"/>
+    <text x="430" y="254" font-size="20" fill="#0E1A14">600–900</text>
+    <text x="40" y="296" font-size="20" fill="#0E1A14">700</text>
+    <rect x="194" y="276" width="42" height="28" rx="6" fill="#E9C46A"/>
+    <text x="430" y="298" font-size="20" fill="#0E1A14">840–1,260</text>
+    <text x="40" y="370" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Basil, EC 1.0–1.6</text>
+    <text x="40" y="412" font-size="20" fill="#0E1A14">500</text>
+    <rect x="160" y="392" width="30" height="28" rx="6" fill="#0F6B4F"/>
+    <text x="430" y="414" font-size="20" fill="#0E1A14">500–800</text>
+    <text x="40" y="456" font-size="20" fill="#0E1A14">700</text>
+    <rect x="180" y="436" width="42" height="28" rx="6" fill="#E9C46A"/>
+    <text x="430" y="458" font-size="20" fill="#0E1A14">700–1,120</text>
+    <text x="40" y="530" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Strawberry, EC 1.8–2.2</text>
+    <text x="40" y="572" font-size="20" fill="#0E1A14">500</text>
+    <rect x="200" y="552" width="20" height="28" rx="6" fill="#0F6B4F"/>
+    <text x="430" y="574" font-size="20" fill="#0E1A14">900–1,100</text>
+    <text x="40" y="616" font-size="20" fill="#0E1A14">700</text>
+    <rect x="236" y="596" width="28" height="28" rx="6" fill="#E9C46A"/>
+    <text x="430" y="618" font-size="20" fill="#0E1A14">1,260–1,540</text>
+    <text x="40" y="690" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Tomato, EC 2.0–4.0</text>
+    <text x="40" y="732" font-size="20" fill="#0E1A14">500</text>
+    <rect x="210" y="712" width="100" height="28" rx="6" fill="#0F6B4F"/>
+    <text x="430" y="734" font-size="20" fill="#0E1A14">1,000–2,000</text>
+    <text x="40" y="776" font-size="20" fill="#0E1A14">700</text>
+    <rect x="250" y="756" width="140" height="28" rx="6" fill="#E9C46A"/>
+    <text x="430" y="778" font-size="20" fill="#0E1A14">1,400–2,800</text>
+    <text x="40" y="836" font-size="20" fill="#3F5248">ppm; EC from Oklahoma State</text>
+  </g>
+</svg>
