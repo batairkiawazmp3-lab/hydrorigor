@@ -245,7 +245,7 @@ the keyword figures before writing; never invent numbers.
         hydroponics" (390 / 28), "mason jar hydroponics diy" (40 / 30). The Kratky guide has no jar section:
         jar size, net pot fit, blocking light, water level and air gap, which herbs fit. Use the owner's
         `basil-kratky-jar` photo. Links: Kratky, basil, best herbs, net pots, algae.
-45. [ ] New guide: EC to ppm conversion chart, proposed route `/nutrients-water/ec-to-ppm/`. "ec to ppm"
+45. [x] New guide: EC to ppm conversion chart, published 2026-12-17 at `/nutrients-water/ec-to-ppm/` ("EC to ppm: Conversion Chart for the 500 and 700 Scales"; plan ID 103). Was: proposed route `/nutrients-water/ec-to-ppm/`. "ec to ppm"
         (110 / 13), "ec to ppm chart" (70 / 12), "ec to ppm conversion" (70 / 12), "convert ec to ppm"
         (50 / 12), "hydroponic ppm chart" (50 / 22); Search Console already shows "hydroponics tds levels".
         Explain the 500 and 700 scales, a conversion table, and which scale a meter uses. Distinct from the

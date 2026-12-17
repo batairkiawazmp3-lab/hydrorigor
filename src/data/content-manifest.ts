@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 103,
+    collection: 'articles',
+    category: 'nutrients',
+    title: 'EC to ppm: Conversion Chart for the 500 and 700 Scales',
+    route: 'ec-to-ppm',
+    primaryIntent: 'informational',
+    primaryTopic: 'ec to ppm',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 110,
+    seoDifficulty: 13,
+    sourceIds: ['bluelab-conductivity-scales', 'hanna-tds-ec-relationship', 'ucanr-salinity-unit-conversion', 'arizona-ceac-fertigation-ch10', 'ndsu-ec-tds-meters-wq1923', 'mettler-toledo-conductivity-guide-2013', 'purdue-ec-measurements-ho286', 'osu-ph-ec-guide', 'mu-nutrient-solutions', 'umass-soluble-salts-ec', 'msu-calibrate-ph-ec', 'purdue-inhouse-ph-ec', 'ifas-kratky-set-and-forget'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

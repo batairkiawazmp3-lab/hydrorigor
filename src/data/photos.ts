@@ -221,6 +221,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-light-schedule': 'led-lettuce-seedlings',
   // Water pouring into a clear glass: fresh water going in, which is what a solution change is; no photo of a home reservoir being drained in the registry yet.
   'how-often-change-hydroponic-water': 'water-pour-glass',
+  // A gloved hand holding a digital meter probe: an EC or ppm meter is what this conversion guide is about; no photo of a meter display showing EC and ppm in the registry yet.
+  'ec-to-ppm': 'meter-probe',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
