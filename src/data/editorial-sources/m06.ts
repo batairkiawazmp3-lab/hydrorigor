@@ -3293,6 +3293,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'university-research',
     locator: 'PDF read 2026-12-17 through a fetch tool. Review with no trial of its own. Table 4 (credited to Naznin et al. 2009, not traced to a garlic trial): EC 1.5 dS/m at days 1–14 rising to 1.7, 1.8, 2.0, 2.2, 2.4 and 2.5 from day 90; pH 5–6 early. Text: "Garlic does well with a pH of at least 6.0-6.5"; states a substrate is needed "to reliably develop a bulb" in hydroponics, with no trial cited; no hydroponic garlic yield, bulb weight or days to harvest reported',
+  },
+  {
     id: 'tibbitts-cao-wheeler-potato-celss-1994',
     title: 'Growth of Potatoes for CELSS (NASA Contractor Report 177646)',
     publisher: 'University of Wisconsin-Madison for NASA Ames Research Center (T. W. Tibbitts, W. Cao and R. M. Wheeler), August 1994',
