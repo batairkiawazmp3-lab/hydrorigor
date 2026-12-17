@@ -3203,6 +3203,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'university-research',
     locator: 'Abstract read 2026-12-17 through a fetch tool (full text not read). Four soilless systems side by side in one protected environment: deep water culture (floating), Kratky, NFT and sub-irrigation; basil Italian Genovese and Dark Opal on the same nutrient solution; floating/DWC gave the highest yield, "21% higher yields than the second highest yielding system, NFT"; Kratky and DWC were most efficient, "41% less nutrient solution use than the second most nutrient solution efficient systems, NFT and sub-irrigation"; phenolics and antioxidant activity varied little. No container volumes, plant counts or absolute yields in the abstract; year from the Acta Horticulturae volume 1377 (2023)',
+  },
+  {
     id: 'kusuma-led-efficacy-2020',
     title: 'From physics to fixtures to food: current and potential LED efficacy',
     publisher: 'Horticulture Research (P. Kusuma, P. M. Pattison and B. Bugbee), 2020, doi:10.1038/s41438-020-0283-7',

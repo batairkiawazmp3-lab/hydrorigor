@@ -668,6 +668,8 @@ export const phase2ContentItems: readonly ContentItem[] = [
     seoDifficulty: 28,
     sourceIds: ['cornell-cce-kratky-jars-2019', 'ndsu-dakota-gardener-kratky-2025', 'psu-simple-hydroponics', 'unl-food-canning-jars-lids', 'ndsu-jar-it-right-fn2027', 'blunk-basil-soilless-systems-2023', 'kratky-suspended-pot-2004', 'ctahr-kratky-vc1', 'ifas-kratky-set-and-forget', 'unl-lunchbox-hydroponics', 'ucanr-kratky-starter-kits', 'umn-small-scale-hydroponics', 'osu-ph-ec-guide', 'walters-basil-dli-temperature-2023', 'nist-hb44-appendix-c-2026'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
+  {
     id: 65,
     collection: 'articles',
     category: 'best',
