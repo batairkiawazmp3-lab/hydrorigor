@@ -259,7 +259,7 @@ the keyword figures before writing; never invent numbers.
 47. [ ] New guide: hydroponic blueberries, proposed route `/crops/hydroponic-blueberries/`. "hydroponic
         blueberries" (320 / 22). Low pH needs, media and container systems. Links: strawberries, pH too low,
         Dutch buckets, rockwool vs coco coir.
-48. [ ] New guide: hydroponic potatoes, proposed route `/crops/hydroponic-potatoes/`. "hydroponic potatoes"
+48. [x] New guide: hydroponic potatoes, published 2026-12-17 at `/crops/hydroponic-potatoes/` ("Hydroponic Potatoes: Systems That Work, pH, EC & Harvest"; plan ID 106; share image, pin and Pinterest row still to generate, see the handoff). Was: proposed route `/crops/hydroponic-potatoes/`. "hydroponic potatoes"
         (390 / 25), "growing hydroponic potatoes" (50 / 14). Say plainly which systems work for tubers and
         which do not. Links: Dutch buckets, ebb and flow, growing media, aeroponics vs hydroponics.
 49. [ ] New guide: hydroponic garlic, proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"

@@ -1,0 +1,279 @@
+---
+title: "Hydroponic Potatoes: Systems That Work, pH, EC & Harvest"
+description: "Potatoes need a dark, moist tuber zone: aeroponics, NFT with media and media buckets work; DWC is risky. pH 5.5–6.0, EC 1.0–2.1, roots 60–65 °F."
+route: "hydroponic-potatoes"
+publishDate: 2026-12-17
+updatedDate: 2026-12-17
+author: "HydroRigor Editorial"
+category: "crops"
+tags: ["potatoes", "tubers", "crop-guide"]
+sources:
+  - id: "tibbitts-cao-wheeler-potato-celss-1994"
+    title: "Growth of Potatoes for CELSS (NASA Contractor Report 177646)"
+    url: "https://ntrs.nasa.gov/api/citations/19950005536/downloads/19950005536.pdf"
+    publisher: "University of Wisconsin-Madison for NASA Ames Research Center (T. W. Tibbitts, W. Cao and R. M. Wheeler), 1994"
+    accessedDate: 2026-12-17
+  - id: "hill-root-tuber-crops-celss-1992"
+    title: "Growing root, tuber and nut crops hydroponically for CELSS"
+    url: "https://ntrs.nasa.gov/citations/19920038360"
+    publisher: "Advances in Space Research 12(5) (W. A. Hill, D. G. Mortley, R. M. Wheeler, T. W. Tibbitts and others), 1992"
+    accessedDate: 2026-12-17
+  - id: "wheeler-potato-photoperiod-2019"
+    title: "Potatoes as a Crop for Space Life Support: Effect of CO2, Irradiance, and Photoperiod on Leaf Photosynthesis and Stomatal Conductance"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6930890"
+    publisher: "Frontiers in Plant Science 10:1632 (R. M. Wheeler, A. H. Fitzpatrick and T. W. Tibbitts), 2019"
+    accessedDate: 2026-12-17
+  - id: "ritter-aeroponic-hydroponic-minitubers-2001"
+    title: "Comparison of hydroponic and aeroponic cultivation systems for the production of potato minitubers"
+    url: "https://link.springer.com/doi/10.1007/BF02410099"
+    publisher: "Potato Research 44:127–135 (E. Ritter, B. Angulo, P. Riga, C. Herrán, J. Relloso and M. San Jose, NEIKER), 2001"
+    accessedDate: 2026-12-17
+  - id: "caliskan-aeroponic-density-minitubers-2021"
+    title: "Comparison of Aeroponics and Conventional Potato Mini Tuber Production Systems at Different Plant Densities"
+    url: "https://link.springer.com/content/pdf/10.1007/s11540-020-09463-z.pdf"
+    publisher: "Potato Research 64:41–53 (M. E. Çalışkan and others), 2021"
+    accessedDate: 2026-12-17
+  - id: "mateus-rodriguez-aeroponics-latin-america-2013"
+    title: "Technical and Economic Analysis of Aeroponics and other Systems for Potato Mini-Tuber Production in Latin America"
+    url: "https://www.alice.cnptia.embrapa.br/bitstream/doc/965271/1/ArioneTechnicalandEconomicAnalysisofAeroponicsandother.pdf"
+    publisher: "American Journal of Potato Research 90:357–368 (J. R. Mateus-Rodriguez and others; International Potato Center, INIAP, Embrapa), 2013"
+    accessedDate: 2026-12-17
+  - id: "novella-andriolo-potato-ec-2008"
+    title: "Concentration of nutrient solution in the hydroponic production of potato minitubers"
+    url: "https://scielo.br/j/cr/a/ypVBBbPFk4j3HNn5gJhM9ms/?lang=en"
+    publisher: "Ciência Rural (M. B. Novella, J. L. Andriolo, D. A. Bisognin, C. M. Cogo and M. G. Bandinelli, Universidade Federal de Santa Maria), 2008"
+    accessedDate: 2026-12-17
+  - id: "rajendran-hydroponic-potato-review-2024"
+    title: "Hydroponics: Exploring innovative sustainable technologies and applications across crop production, with Emphasis on potato mini-tuber cultivation"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10907780"
+    publisher: "Heliyon 10(5):e26823 (S. Rajendran, T. Domalachenpa, H. Arora, P. Li, A. Sharma and G. Rajauria), 2024"
+    accessedDate: 2026-12-17
+  - id: "tamu-potato-masabni"
+    title: "Potato"
+    url: "https://aggie-horticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/potato.pdf"
+    publisher: "Texas A&M AgriLife Extension Service (J. Masabni)"
+    accessedDate: 2026-12-17
+  - id: "umd-potatoes"
+    title: "Potatoes"
+    url: "https://extension.umd.edu/resource/potatoes"
+    publisher: "University of Maryland Extension, updated 2026"
+    accessedDate: 2026-12-17
+  - id: "osu-hydro-hints-buckets"
+    title: "Hydro hints: Buckets (EM 9456)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9456-hydro-hints-buckets"
+    publisher: "Oregon State University Extension Service, 2025"
+    accessedDate: 2026-11-20
+  - id: "osu-hydro-hints-ebb-flow"
+    title: "Hydro hints: Ebb and flow (EM 9458)"
+    url: "https://extension.oregonstate.edu/catalog/pub/em-9458-hydro-hints-ebb-flow"
+    publisher: "Oregon State University Extension Service, 2025"
+    accessedDate: 2026-11-19
+  - id: "okstate-hydroponics-hla6442"
+    title: "Hydroponics (HLA-6442)"
+    url: "https://pods.okstate.edu/fact-sheets/HLA-6442pod.pdf"
+    publisher: "Oklahoma State University Extension"
+    accessedDate: 2026-11-06
+affiliateDisclosure: false
+commercialDestinationIds: []
+draft: false
+---
+
+import KeyTargets from '../../components/content/KeyTargets.astro';
+
+**Hydroponic potatoes** grow well only where the tubers have somewhere dark and moist to form. **Aeroponics, NFT with a shallow layer of media, ebb and flow in sand, and media-filled buckets** all produced tubers in published trials. **Deep water culture and Kratky are risky**: in NASA-funded solution culture, stolons that grew above the water died back, and tubers did not start until roots and stolons filled the whole container. Keep the solution at **pH 5.5–6.0** and **EC 1.0–2.1**, keep the root zone near **60–65 °F (16–18 °C)**, and block all light from the tubers. Expect new potatoes in 6–8 weeks and full-size tubers in 90–120 days.
+
+Most hydroponic potato research grows **minitubers**, small seed potatoes made from disease-free plantlets, not table potatoes. The figures below come from those trials, a NASA life-support program and two extension services. HydroRigor has not grown potatoes for this guide. Where a number is missing or the sources disagree, this page says so.
+
+<KeyTargets
+  title="Hydroponic potatoes: the key numbers"
+  source="Tibbitts 1994 (NASA); Novella 2008; Calori via Rajendran 2024; Texas A&M AgriLife; University of Maryland Extension"
+  items={[
+    { label: 'Root-zone temperature', value: '60–65 °F', note: '16–18 °C; tubers slow above 68 °F' },
+    { label: 'Solution pH', value: '5.5–6.0', note: 'trial set points' },
+    { label: 'EC', value: '1.0–2.1', note: 'mS/cm (dS/m)' },
+    { label: 'Days to harvest', value: '90–120', note: 'new potatoes at 6–8 weeks' },
+  ]}
+/>
+
+## Quick answer: hydroponic potato numbers
+
+| Question | Answer | Source |
+| --- | --- | --- |
+| Systems that produced tubers | Aeroponics, NFT with 2–4 cm (about ¾–1½ in) of media, ebb and flow in sand, substrate beds and buckets | Mateus-Rodriguez 2013; Tibbitts 1994; Novella 2008 |
+| Risky systems | Deep water culture and Kratky: stolons above the solution died back | Tibbitts 1994 |
+| Root-zone temperature | Optimum mean 60–65 °F (16–18 °C); tuber formation falls above 68 °F (20 °C) | Texas A&M AgriLife |
+| No tubers above | 80 °F (27 °C) per Maryland; 85 °F (29 °C) per Texas A&M | University of Maryland; Texas A&M AgriLife |
+| Solution pH | 5.5 in NASA NFT trays; 6.0 in sand beds | Tibbitts 1994; Novella 2008 |
+| EC | 1.1 in NFT; about 1.0 best in sand; best below 2.1 ('Agata') and 1.7 ('Asterix') | Tibbitts 1994; Novella 2008; Calori, in Rajendran 2024 |
+| Light | 470 µmol/m²/s for 12 hours in NFT trials | Tibbitts 1994 |
+| Spacing | 25 plants/m² gave the most tubers per plant in aeroponics | Çalışkan 2021 |
+| Tubers per plant | About 45 (aeroponics, Peru); 6–8 (substrate beds); 5.9 (sand beds) | Mateus-Rodriguez 2013; Novella 2008 |
+| Days to harvest | New potatoes 6–8 weeks; mature tubers 90–120 days | University of Maryland; Texas A&M AgriLife |
+| Starting material | Certified seed potatoes, 1½–2 oz pieces with 1–3 buds | University of Maryland |
+| Green tubers | Light turns tubers green; the green parts hold solanine, so cut them out | University of Maryland |
+
+## Why potatoes are different from other hydroponic crops
+
+A potato plant makes its crop on **stolons**, underground side stems that grow out from the base of the stem. When conditions are right, the tip of each stolon swells into a tuber. Everything that matters in a hydroponic potato system follows from what a stolon needs.
+
+The NASA-funded program at the University of Wisconsin-Madison (Tibbitts, Cao and Wheeler, 1994) spent years growing potatoes without soil for space life support. Its main findings for home growers:
+
+- **Stolons must stay dark** and in contact with the nutrient supply. The report's summary says exactly this.
+- **Stolons in air die back.** In solution culture, stolons that grew above the solution "developed necrotic tips and stopped elongation." In NFT trays without media, stolon tips that touched neither media nor solution often died over the last 0.5–1.0 cm (about ¼–⅜ in); the authors put this down to calcium shortage.
+- **Open water delays tubers.** In solution culture, "there was no initiation of tubers until the container was completely filled with roots and stolons."
+- **A thin layer of media fixed most of it.** Media held the stolons below the surface, in contact with the solution, and stopped them lifting the root mat off the film.
+
+![Cross-section of a potato plant in an NFT tray. The leaves grow above an opaque cover. Under it, in darkness, stolons run sideways through a 2 to 4 cm layer of gravel, calcined clay or sphagnum and swell into tubers. A thin nutrient film runs underneath on a tray sloped 3 to 5 degrees, at pH 5.5 and EC 1.1. Light on a tuber turns it green and a dry stolon tip dies back.](/images/guides/potato-tuber-zone-cross-section.svg)
+
+*The tuber zone in the NASA-funded NFT design (Tibbitts, Cao and Wheeler, 1994). The dark, moist layer of media is what makes NFT work for potatoes.*
+
+Light matters for a second reason. The University of Maryland Extension warns that tubers exposed to light turn green, and the green areas are "associated with solanine, a bitter, toxic glycoalkaloid." Cut green parts out before eating. In a hydroponic system the cover over the tuber zone does the job that hilling soil does in a garden.
+
+## Which hydroponic systems work for potatoes
+
+![Seven systems rated for potato tubers. Works: aeroponics, about 45 minitubers per plant in Peru and 19.9 per plant at 25 plants per square meter; NFT with shallow media, 213 g tuber dry weight per plant against 83 g without; ebb and flow in sand, about 5.9 minitubers per plant at 49 days; media buckets, 6 to 8 per plant with larger tubers. Mixed: wick box, 8.71 per plant with eight wicks. Risky: deep water culture and Kratky, where stolons above the water died back and tubers began only when roots filled the container.](/images/guides/hydroponic-potato-systems-for-tubers.svg)
+
+*Tuber counts and weights from Mateus-Rodriguez 2013, Çalışkan 2021, Tibbitts 1994, Novella 2008 and the Rajendran 2024 review. The trials used different varieties, so compare systems within a study, not across studies.*
+
+| System | Tubers? | What the trials found | Source |
+| --- | --- | --- | --- |
+| Aeroponics | Yes, the most | About 45 minitubers per plant in Peru; almost 70% more yield per plant and over 2.5 times more tubers than hydroponic beds, but tubers 33% lighter | Mateus-Rodriguez 2013; Ritter 2001 |
+| NFT with media | Yes | 213 g tuber dry weight per plant with media vs 83 g in bare NFT at 66 days | Tibbitts 1994 |
+| Ebb and flow (sand) | Yes | About 5.9 minitubers per plant, 590 per m², at 49 days | Novella 2008 |
+| Media beds and buckets | Yes | 6–8 minitubers per plant; larger tubers than aeroponics | Mateus-Rodriguez 2013; Çalışkan 2021 |
+| Wick box | Some | 8.71 minitubers per plant with eight horizontal wicks per box | Kim, in Rajendran 2024 |
+| Deep water culture, Kratky | Risky | Stolons above the solution died back; tubers only once the container filled | Tibbitts 1994 |
+
+### Aeroponics: the most tubers, the smallest ones
+
+Aeroponics sprays the roots and stolons with nutrient mist inside a dark box, so stolons hang in moist air with room to swell. Seed programs in Latin America use it to multiply seed potatoes. In Peru it gave about **45 minitubers per plant** at 25 plants/m², against the **6–8** commonly reported for conventional substrate beds (Mateus-Rodriguez and others, 2013). In Turkey it gave **5.9–9.3 kg/m²**, about twice the conventional system (Çalışkan and others, 2021).
+
+The catch is size and time. In a Spanish comparison, aeroponic plants made more than 2.5 times as many tubers, but each was **33% lighter** on average, and the crop cycle ran about **seven months** after transplanting, so hydroponic beds fitted two crops into a year to aeroponics' one (Ritter and others, 2001). Aeroponics also needs a timer running short cycles every few minutes (Oklahoma State HLA-6442), and the Rajendran review stresses that misting has to be tuned because bare roots "dry rapidly." No source we read gives a misting cycle for potatoes. Our guide to [aeroponics vs hydroponics](/systems/aeroponics-vs-hydroponics/) covers timing and nozzles.
+
+**Our reading:** choose aeroponics if you want many small seed potatoes and can trust your power and timer. For a few meals of potatoes, a media system is simpler and gives bigger tubers.
+
+### NFT with a layer of media
+
+Plain [NFT](/systems/nft-hydroponic-system/) is built for lettuce, and bare channels let potato stolons dry out. The NASA-funded trays solved that with **2–4 cm (about ¾–1½ in) of arcillite (calcined clay), quartz gravel or sphagnum** over the film. The trays were 35–50 cm (14–20 in) wide, 50–100 cm (20–39 in) long, sloped 3–5°, with 4–5 cm (about 2 in) sides and opaque polyethylene covers. With media, tuber dry weight reached **213 g per plant at 66 days**, against **83 g** in bare NFT and 165 g in pots (Tibbitts, 1994). The report's summary calls nutrient film the system that gave the best potato growth and yields.
+
+One wrinkle: that 66-day comparison used only 1 cm of arcillite, while the summary recommends 2–3 cm. The report does not reconcile the two, so treat 2–4 cm as the working range.
+
+### Ebb and flow and Dutch buckets
+
+Both keep the stolons in media, which is what potatoes need. A Brazilian team grew minitubers in a closed, modified [ebb and flow](/systems/ebb-and-flow-hydroponics/) bed of sand 15 cm (6 in) deep, planted 10 × 10 cm (4 × 4 in) apart, and harvested about **5.9 minitubers per plant** at **49 days** (Novella and others, 2008). Oregon State notes that deeper media allow longer flood cycles for larger crops.
+
+[Dutch buckets](/systems/dutch-bucket-hydroponics/) give each plant its own pot of perlite or coir; Oregon State calls them best for large plants and says porous media plus drip supply oxygen without extra equipment. No source we read tested potatoes in Dutch buckets specifically. **Our reading:** they are the closest home match to the substrate beds that grew 6–8 larger tubers per plant, and the easiest way to grow full-size potatoes hydroponically. See [hydroponic growing media](/equipment/hydroponic-growing-media/) for perlite, coir and gravel.
+
+### Deep water culture and Kratky: where the sources conflict
+
+The NASA-funded report found that open solution culture delayed tubers until the container was packed with roots and stolons, and that stolons above the water died. That is a poor match for a [DWC bucket](/systems/deep-water-culture-hydroponics/) or a [Kratky](/systems/kratky-hydroponics/) jar, where the stolons have nowhere dark and moist to go but the water itself or the air gap.
+
+Other trials disagree. The Rajendran review lists a deep-water trial that gave **63.8 minitubers per plant**, "the highest number of small tubers," and a comparison by Factor and colleagues where a deep-flow channel (41.6 per plant) beat NFT (39.5) but trailed aeroponics (49.3). Those were flowing commercial channels, not still buckets, and the review's own text and table disagree on whether deep-water tubers were light or heavy. **Our reading:** a still DWC bucket is the riskiest home choice; if you try it, cover the top completely and expect small tubers.
+
+## Light and temperature
+
+### Temperature: keep the root zone cool
+
+Heat is the most common reason a healthy-looking potato plant makes few tubers. Texas A&M AgriLife gives an optimum mean of **60–65 °F (16–18 °C)**, with warm days of 75–85 °F and cool nights of 50–60 °F, and says tuber formation decreases above **68 °F (20 °C)** in the soil and stops above **85 °F (29 °C)**. The University of Maryland puts the cutoff lower: soil above **80 °F (27 °C)** "will inhibit tuber development." The NASA-funded trials held air at a constant 16–18 °C.
+
+![Temperature scale for potato tubers. Above 85 °F, 29 °C, no tubers form (Texas A&M). Above 80 °F, 27 °C, tubers are inhibited (Maryland). Above 68 °F, 20 °C, tuber formation falls (Texas A&M). 60 to 65 °F, 16 to 18 °C, is the optimum mean, and NASA-funded trials ran at 16 to 18 °C. Below 45 °F, 7 °C, it is too cold to plant (Maryland).](/images/guides/potato-tuber-temperature-scale.svg)
+
+*Root-zone temperature and tuber formation, from Texas A&M AgriLife, the University of Maryland Extension and Tibbitts 1994.*
+
+A review of minituber work cites 16–19 °C (61–66 °F) as best for early growth and 18–22 °C (64–72 °F) for tuber filling (Broćić and others, in Rajendran 2024), slightly warmer than Texas A&M's 68 °F. **Our reading:** aim for 60–65 °F and treat 68 °F as the warning line. A reservoir sitting in a warm room will run hot; our [reservoir temperature guide](/nutrients-water/hydroponic-reservoir-temperature/) explains how to cool it.
+
+### Light and day length
+
+The NASA-funded NFT trials used **470 µmol/m²/s for 12 hours** a day, which works out to about 20 mol/m²/day (our arithmetic). The sources split on longer days:
+
+- **Continuous light can raise yields.** Hill and colleagues (1992) report that continuous light gave the highest potato yields at 16 °C in NASA's controlled environments.
+- **Continuous light can also cut tubers.** In the Wisconsin NFT trays, tuber weight under 24-hour light was "about 20%" of that in pots. Wheeler and colleagues (2019) note that "most potatoes tuberize better under short photoperiods" and that continuous light suppressed tuber initiation.
+
+**Our reading:** use a 12-hour day. It is what the NFT trials that produced good tubers used, and it avoids the case where long days keep the plant leafy. Our [hydroponic light schedule guide](/equipment/hydroponic-light-schedule/) explains how hours and intensity add up.
+
+## Feeding: pH, EC and water changes
+
+The trials ran the solution slightly acidic: **pH 5.5** in the NASA NFT trays and **pH 6.0** in the Brazilian sand beds, corrected whenever it drifted 0.2 units. Field guides give higher soil ranges (Texas A&M lists 6.0–7.8 for soil), but those are for soil, not solution.
+
+EC is lower than many growers expect:
+
+| Trial | EC that worked best | System | Source |
+| --- | --- | --- | --- |
+| NASA-funded, Wisconsin | 1.1 ± 0.1 (set point) | NFT with media | Tibbitts 1994 |
+| Santa Maria, Brazil | About 1.0, out of 1.0–5.8 tested | Ebb and flow in sand | Novella 2008 |
+| Calori and others | Below 2.1 ('Agata'), below 1.7 ('Asterix'), out of 1–4 | Hydroponic minitubers | Rajendran 2024 |
+
+In the Brazilian trial, plants grown from tissue-culture plantlets put on the most tuber dry mass near 3.0, but plants grown from minitubers did best at 1.0, and the authors recommended about 1.0 for both. **Our reading:** start near 1.0–1.5 and stay under 2.1. Mix with our [nutrient mixing calculator](/tools/nutrient-mixing-calculator/) and compare other crops in the [pH and EC target reference](/tools/ph-ec-targets/), which has no potato row.
+
+Latin American aeroponic programs changed the water about every 15 days (Mateus-Rodriguez, 2013). Our guide on [how often to change hydroponic water](/nutrients-water/how-often-change-hydroponic-water/) covers the general schedule.
+
+## Spacing and how many tubers to expect
+
+Crowding cuts tubers per plant. In aeroponic boxes, plants at **25 per m²** averaged **19.9 tubers each**, against **13.2** at 200 per m², though the denser planting made more tubers per square meter overall (Çalışkan, 2021). Twenty-five plants per m² is one plant per 20 × 20 cm (8 × 8 in) square, our arithmetic. For full-size potatoes in containers, Maryland's garden spacing is 8–12 in (20–30 cm) in the row, up to 20 in (50 cm) for large storage potatoes.
+
+Yields vary widely. The Rajendran review says "a competent aeroponics system may produce 100 tubers per plant," while sand beds gave 5.9. The NASA program reports dry-weight yields up to **4,685 g/m²** in controlled-environment hydroponics (Hill, 1992), and potatoes strongly induced to tuberize can put as much as 70–80% of their dry weight into tubers (Wheeler, 2019). No source gives a fresh yield for a home system, so this guide gives none.
+
+## Step-by-step: grow potatoes in a media bucket or tray
+
+1. **Start with clean seed.** Buy certified seed potatoes. Maryland warns that supermarket potatoes "can be infected with diseases without exhibiting any symptoms." Cut 1½–2 oz pieces (about 1½-inch cubes) with 1–3 buds each.
+2. **Pick a system with a tuber zone.** A [Dutch bucket](/systems/dutch-bucket-hydroponics/), an ebb and flow tray or an NFT tray with 2–4 cm of media. Use opaque containers and covers.
+3. **Fill with media** such as perlite, coir, gravel or sand. Fine media hold stolons in contact with moisture.
+4. **Plant and cover.** Set the seed piece cut side down and cover it; Maryland plants 3–5 in (8–13 cm) deep in soil. In a tray, cover the media with an opaque sheet with a hole for the stem.
+5. **Mix the solution** to pH 5.5–6.0 and EC about 1.0–1.5.
+6. **Set light and temperature.** Give 12 hours of light and keep the root zone near 60–65 °F (16–18 °C), under 68 °F.
+7. **Keep stolons covered.** Check weekly that no tuber shows at the surface; add media or close gaps in the cover.
+8. **Change the solution** about every two weeks, and check pH and EC between changes.
+9. **Harvest.** Take new potatoes 6–8 weeks after planting, usually once the plants have flowered; harvest mature tubers at 90–120 days. Texas A&M kills the vines 10–14 days before harvest to set the skin.
+10. **Cure and store.** Maryland cures tubers at 50–60 °F (10–16 °C) with high humidity for 10–14 days, then stores them at 40–50 °F (4–10 °C) in the dark.
+
+## Where the sources differ
+
+| Topic | One view | Another view | What to do |
+| --- | --- | --- | --- |
+| Open solution (DWC) | Tubers delayed; stolons above water died (Tibbitts 1994) | Deep-water channels made many small tubers (Rajendran 2024) | Prefer media or aeroponics; if you try DWC, cover it fully |
+| Heat limit | Tubers fall above 68 °F, none above 85 °F (Texas A&M) | Inhibited above 80 °F (Maryland); 18–22 °C best for filling (Broćić) | Aim for 60–65 °F; treat 68 °F as the warning line |
+| Day length | Continuous light gave the highest yields at 16 °C (Hill 1992) | 24-hour light cut NFT tubers to about 20% of pots (Tibbitts 1994) | Use 12 hours |
+| EC | About 1.0 (Novella 2008); 1.1 (Tibbitts 1994) | Below 2.1 or 1.7 by variety (Calori) | Start at 1.0–1.5; stay under 2.1 |
+| Media depth in NFT | 2–3 cm (report summary) | 1 cm in the 66-day trial (same report) | Use 2–4 cm |
+
+## Troubleshooting hydroponic potatoes
+
+| Problem | Likely cause | What to do | Source |
+| --- | --- | --- | --- |
+| Big leafy plant, no tubers | Root zone too warm | Cool the root zone below 68 °F | Texas A&M; University of Maryland |
+| Few tubers under long days | Continuous light suppresses tuber initiation | Cut to a 12-hour day | Tibbitts 1994; Wheeler 2019 |
+| Stolon tips brown and dead | Stolons in air, out of contact with media or solution | Add 2–4 cm of media; keep the zone dark and moist | Tibbitts 1994 |
+| Green tubers | Light reaching the tuber zone | Close gaps in the cover; cut out green parts | University of Maryland |
+| Many tiny tubers | Aeroponics makes more, lighter tubers | Use a media system for fewer, bigger tubers | Ritter 2001; Çalışkan 2021 |
+| Plants rot or wilt from the base | Disease carried in on the seed | Use certified seed, not store potatoes; check the roots | University of Maryland |
+| Tubers sprout or rot in storage | Storage too warm | Store at 40–50 °F with about 90% humidity | University of Maryland |
+
+For brown, slimy roots, see [hydroponic root rot](/problems/hydroponic-root-rot/). For the full family of designs, see [types of hydroponic systems](/systems/types-of-hydroponic-systems/).
+
+## Frequently asked questions
+
+### Can you grow potatoes hydroponically?
+
+Yes. Seed programs grow potato minitubers in aeroponics and hydroponic beds, and NASA-funded research grew potatoes in NFT trays. The tubers need a dark, moist zone of media or mist; open water is a poor fit.
+
+### What is the best hydroponic system for potatoes?
+
+For the most tubers, aeroponics: about 45 per plant in Peru (Mateus-Rodriguez, 2013). For fewer, larger tubers with less to go wrong, a media system such as Dutch buckets, ebb and flow or NFT with 2–4 cm of media.
+
+### Can you grow potatoes in deep water culture or Kratky?
+
+It is risky. Stolons above the solution died back in NASA-funded trials, and tubers did not start until the container filled with roots (Tibbitts, 1994). Flowing deep-water channels in other trials still made many small tubers.
+
+### What pH and EC do hydroponic potatoes need?
+
+pH 5.5–6.0 and EC 1.0–2.1. The NASA NFT trials used pH 5.5 and EC 1.1; a Brazilian sand-bed trial found EC about 1.0 best.
+
+### How long do hydroponic potatoes take?
+
+New potatoes in 6–8 weeks, mature tubers in 90–120 days (University of Maryland). Brazilian minitubers were harvested at 49 days and NASA NFT plants at 54–66 days.
+
+### Can I plant potatoes from the grocery store?
+
+Maryland advises against it: store potatoes "may be symptomless disease carriers." Use certified seed potatoes, especially in a recirculating system where one sick plant can spread disease.
+
+*Figures in this guide come from the university, extension and journal sources listed below. HydroRigor has not grown potatoes for this guide; statements marked "our reading" are our interpretation of those sources.*
