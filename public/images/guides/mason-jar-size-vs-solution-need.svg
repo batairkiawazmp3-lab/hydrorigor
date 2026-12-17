@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1000" width="640" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Mason jar sizes compared with how much solution a lettuce plant drinks</title>
+  <desc id="d">Bar chart on a scale of 0 to 4 liters. Half-pint jar 8 fl oz, 237 mL. Pint jar 16 fl oz, 473 mL. Pint-and-a-half jar 24 fl oz, 710 mL. Quart jar 32 fl oz, 946 mL. Half-gallon jar 64 fl oz, 1.89 L. Below them, a 200-gram lettuce plant in Kratky's bottle trial used about 3 to 4 liters over the crop. Even a full half-gallon jar holds about half of that, so jars suit small herbs and short crops, and lettuce does best in about 1 gallon.</desc>
+  <rect width="640" height="1000" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Jar size vs what a plant drinks</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">Full jar volume, scale 0 to 4 L (about 1 gal)</text>
+    <rect x="20" y="108" width="600" height="760" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <path d="M60 140 L60 820" stroke="#CFE3D6" stroke-width="2"/>
+    <path d="M190 140 L190 820" stroke="#E5E7EB" stroke-width="2"/>
+    <path d="M320 140 L320 820" stroke="#E5E7EB" stroke-width="2"/>
+    <path d="M450 140 L450 820" stroke="#E5E7EB" stroke-width="2"/>
+    <path d="M580 140 L580 820" stroke="#E5E7EB" stroke-width="2"/>
+    <text x="44" y="164" font-size="21" font-weight="700" fill="#0E1A14">Half-pint, 8 fl oz</text>
+    <rect x="60" y="176" width="31" height="30" rx="4" fill="#2E8B63"/>
+    <text x="102" y="199" font-size="20" fill="#3F5248">237 mL</text>
+    <text x="44" y="250" font-size="21" font-weight="700" fill="#0E1A14">Pint, 16 fl oz</text>
+    <rect x="60" y="262" width="62" height="30" rx="4" fill="#2E8B63"/>
+    <text x="134" y="285" font-size="20" fill="#3F5248">473 mL</text>
+    <text x="44" y="336" font-size="21" font-weight="700" fill="#0E1A14">Pint-and-a-half, 24 fl oz</text>
+    <rect x="60" y="348" width="92" height="30" rx="4" fill="#2E8B63"/>
+    <text x="164" y="371" font-size="20" fill="#3F5248">710 mL</text>
+    <text x="44" y="422" font-size="21" font-weight="700" fill="#0E1A14">Quart, 32 fl oz</text>
+    <rect x="60" y="434" width="123" height="30" rx="4" fill="#0F6B4F"/>
+    <text x="194" y="457" font-size="20" fill="#3F5248">946 mL</text>
+    <text x="44" y="508" font-size="21" font-weight="700" fill="#0E1A14">Half-gallon, 64 fl oz</text>
+    <rect x="60" y="520" width="246" height="30" rx="4" fill="#0F6B4F"/>
+    <text x="318" y="543" font-size="20" fill="#3F5248">1.89 L</text>
+    <path d="M44 590 L596 590" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="630" font-size="21" font-weight="700" fill="#C2410C">One 200 g lettuce drinks</text>
+    <rect x="450" y="642" width="130" height="30" rx="4" fill="#C2410C"/>
+    <rect x="60" y="642" width="390" height="30" rx="4" fill="#FED7AA"/>
+    <text x="70" y="665" font-size="20" fill="#7C2D12">3 to 4 L over the crop</text>
+    <text x="44" y="716" font-size="21" font-weight="700" fill="#0E1A14">Best lettuce in the Cornell</text>
+    <text x="44" y="742" font-size="21" font-weight="700" fill="#0E1A14">jar trial: 1-gallon tubs</text>
+    <rect x="60" y="756" width="492" height="30" rx="4" fill="#9CA3AF"/>
+    <text x="70" y="779" font-size="20" fill="#FFFFFF">3.79 L</text>
+    <text x="54" y="844" font-size="20" fill="#3F5248">0</text>
+    <text x="176" y="844" font-size="20" fill="#3F5248">1 L</text>
+    <text x="306" y="844" font-size="20" fill="#3F5248">2 L</text>
+    <text x="436" y="844" font-size="20" fill="#3F5248">3 L</text>
+    <text x="560" y="844" font-size="20" fill="#3F5248">4 L</text>
+    <rect x="20" y="892" width="600" height="88" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="930" font-size="21" fill="#0E1A14">A quart jar holds a quarter to a third</text>
+    <text x="44" y="960" font-size="21" fill="#0E1A14">of a lettuce plant's water.</text>
+  </g>
+</svg>

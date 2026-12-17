@@ -241,7 +241,7 @@ the keyword figures before writing; never invent numbers.
         PPFD and DLI targets, wattage, hanging distance and cost to run; hand hours and DLI by crop to the
         light schedule guide. No named products until an affiliate programme is approved. Links: light
         schedule, lettuce, microgreens, tomatoes, herbs.
-44. [ ] New guide: mason jar hydroponics, proposed route `/systems/mason-jar-hydroponics/`. "mason jar
+44. [x] New guide: mason jar hydroponics, published 2026-12-17 at `/systems/mason-jar-hydroponics/` ("Mason Jar Hydroponics: Jar Size, Net Pots & Herbs"; plan ID 102; PR held for the owner's go-ahead). Was: proposed route `/systems/mason-jar-hydroponics/`. "mason jar
         hydroponics" (390 / 28), "mason jar hydroponics diy" (40 / 30). The Kratky guide has no jar section:
         jar size, net pot fit, blocking light, water level and air gap, which herbs fit. Use the owner's
         `basil-kratky-jar` photo. Links: Kratky, basil, best herbs, net pots, algae.

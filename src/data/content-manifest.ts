@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 102,
+    collection: 'articles',
+    category: 'systems',
+    title: 'Mason Jar Hydroponics: Jar Size, Net Pots & Herbs',
+    route: 'mason-jar-hydroponics',
+    primaryIntent: 'informational',
+    primaryTopic: 'mason jar hydroponics',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 390,
+    seoDifficulty: 28,
+    sourceIds: ['cornell-cce-kratky-jars-2019', 'ndsu-dakota-gardener-kratky-2025', 'psu-simple-hydroponics', 'unl-food-canning-jars-lids', 'ndsu-jar-it-right-fn2027', 'blunk-basil-soilless-systems-2023', 'kratky-suspended-pot-2004', 'ctahr-kratky-vc1', 'ifas-kratky-set-and-forget', 'unl-lunchbox-hydroponics', 'ucanr-kratky-starter-kits', 'umn-small-scale-hydroponics', 'osu-ph-ec-guide', 'walters-basil-dli-temperature-2023', 'nist-hb44-appendix-c-2026'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

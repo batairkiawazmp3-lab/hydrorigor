@@ -221,6 +221,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-light-schedule': 'led-lettuce-seedlings',
   // Water pouring into a clear glass: fresh water going in, which is what a solution change is; no photo of a home reservoir being drained in the registry yet.
   'how-often-change-hydroponic-water': 'water-pour-glass',
+  // Owner photo: Najeeb's basil in a glass Kratky jar, the setup this guide is about (queue item 44 asked for it).
+  'mason-jar-hydroponics': 'basil-kratky-jar',
 };
 
 /** Banner photo for each section landing, keyed by section id. */
