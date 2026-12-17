@@ -233,7 +233,7 @@ the manifest test and content validator bounds are raised to 108.
 Done (2026-12-17): at the owner's request ("Now do these all") items 43–50 were written, one pull request
 each, and published after he reviewed and approved them ("I reviewed and approved"); bylines are Najeeb.
 Their share images and pins were drawn with a sharp stand-in (no Chromium in that run): re-render them with
-`npm run images:share` on a machine with Chromium. Re-check
+`npm run images:share` on a machine with Chromium (done 2026-12-17 in the item 51 PR). Re-check
 the keyword figures before writing; never invent numbers.
 
 43. [x] New guide, published 2026-12-17 at `/best/hydroponic-grow-light/` ("Grow Lights for Hydroponics: PPFD, Efficacy, Height & Cost"; plan ID 65; approved by the owner, byline Najeeb; share image and pin drawn with a stand-in, re-render with Chromium). Was: plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
@@ -271,7 +271,9 @@ the keyword figures before writing; never invent numbers.
         and if none can be found, show the shared herb range and say so rather than inventing a target.
         Links: best herbs, mint (cuttings), light schedule, basil.
 
-Reserve for later (same data): hydroponic bok choy (170 / 29), hydroponic arugula (170 / 29). Strawberry pH
+51. [x] New guide: hydroponic bok choy, published 2026-12-17 at `/crops/hydroponic-bok-choy/` ("Hydroponic Bok Choy: pH, EC, Spacing, Light & Harvest"; plan ID 109; Thursday afternoon scheduled run, taken from the reserve below because no other item was open; byline HydroRigor Editorial, awaiting owner review). "hydroponic bok choy" (170 / 29, same shortlist data). Direct answer: pH 5.5–6.5, EC 1.5–2.0 (Singapore Food Agency 2.0–2.5 shown as a conflict), 64–68 °F, about 6 in apart, baby heads 32–35 days from sowing. Eight new sources (Singapore Food Agency x2, Wageningen 2025 photoperiod trial, UF/IFAS HS1337, University of Guam FPP-07, Ontario OMAFRA, Tennessee W 844-B, SARE Northeast manual); three diagrams.
+
+Reserve for later (same data): hydroponic arugula (170 / 29); bok choy shipped as item 51. Strawberry pH
 ("strawberry ph" 260 / 29, mostly soil intent) belongs in the strawberries guide at item 32's 2027-01-01 check,
 not a new page.
 

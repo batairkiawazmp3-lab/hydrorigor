@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Solution EC for bok choy, by source</title>
+  <desc id="d">Seedlings, Tennessee: EC 0.5 to 1.0. Leafy crops, Tennessee: 1.5 to 2.0. Pak choi, Oklahoma State: 1.5 to 2.0. Wageningen trial: 2.3. Asian brassicas, Singapore Food Agency: 2.0 to 2.5. Shaded band marks our pick of 1.5 to 2.0.</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Bok choy EC by source</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Solution EC in mS/cm</text>
+    <rect x="280" y="130" width="80" height="560" fill="#CFE5D8"/>
+    <text x="40" y="160" font-size="24" font-weight="800" fill="#0E1A14">Seedlings, Tennessee</text>
+    <rect x="120" y="176" width="80" height="34" rx="6" fill="#4FA27D"/>
+    <text x="212" y="202" font-size="22" font-weight="800" fill="#0E1A14">0.5–1.0</text>
+    <text x="40" y="264" font-size="24" font-weight="800" fill="#0E1A14">Leafy crops, Tennessee</text>
+    <rect x="280" y="280" width="80" height="34" rx="6" fill="#2E8B63"/>
+    <text x="372" y="306" font-size="22" font-weight="800" fill="#0E1A14">1.5–2.0</text>
+    <text x="40" y="368" font-size="24" font-weight="800" fill="#0E1A14">Pak choi, Oklahoma State</text>
+    <rect x="280" y="384" width="80" height="34" rx="6" fill="#2E8B63"/>
+    <text x="372" y="410" font-size="22" font-weight="800" fill="#0E1A14">1.5–2.0</text>
+    <text x="40" y="472" font-size="24" font-weight="800" fill="#0E1A14">Wageningen trial</text>
+    <rect x="404" y="488" width="8" height="34" rx="3" fill="#1F5E7A"/>
+    <text x="424" y="514" font-size="22" font-weight="800" fill="#0E1A14">2.3</text>
+    <text x="40" y="576" font-size="24" font-weight="800" fill="#0E1A14">Asian brassicas, SFA</text>
+    <rect x="360" y="592" width="80" height="34" rx="6" fill="#8A6D1F"/>
+    <text x="452" y="618" font-size="22" font-weight="800" fill="#0E1A14">2.0–2.5</text>
+    <line x1="40" y1="700" x2="580" y2="700" stroke="#3F5248" stroke-width="2"/>
+    <text x="34" y="732" font-size="20" fill="#3F5248">0</text>
+    <text x="194" y="732" font-size="20" fill="#3F5248">1</text>
+    <text x="354" y="732" font-size="20" fill="#3F5248">2</text>
+    <text x="514" y="732" font-size="20" fill="#3F5248">3</text>
+    <text x="20" y="800" font-size="20" fill="#3F5248">Shaded band: our pick, EC 1.5–2.0</text>
+    <text x="20" y="834" font-size="20" fill="#3F5248">Go toward 2.3–2.5 only in strong light</text>
+  </g>
+</svg>
