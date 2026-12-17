@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Potato tuber formation by root-zone temperature</title>
+  <desc id="d">A temperature scale. Texas A and M AgriLife gives an optimum mean of 60 to 65 °F (about 16 to 18 °C); NASA-funded hydroponic trials held 16 to 18 °C. Tuber formation decreases above 68 °F (20 °C) according to Texas A and M. University of Maryland says soil above 80 °F (27 °C) inhibits tuber development, and Texas A and M says no tubers form above 85 °F (29 °C).</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Heat stops tubers</text>
+  <text x="20" y="90" font-family="Inter, Arial, sans-serif" font-size="20" fill="#3F5248">Root-zone temperature and tuber formation</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="40" y="130" width="80" height="140" fill="#C2410C"/>
+    <rect x="40" y="270" width="80" height="120" fill="#E07B39"/>
+    <rect x="40" y="390" width="80" height="150" fill="#E9C46A"/>
+    <rect x="40" y="540" width="80" height="170" fill="#0F6B4F"/>
+    <rect x="40" y="710" width="80" height="100" fill="#7FB3D5"/>
+    <text x="140" y="160" font-size="24" font-weight="800" fill="#0E1A14">Above 85 °F (29 °C)</text>
+    <text x="140" y="192" font-size="20" fill="#3F5248">No tubers form (Texas A&amp;M)</text>
+    <text x="140" y="300" font-size="24" font-weight="800" fill="#0E1A14">Above 80 °F (27 °C)</text>
+    <text x="140" y="332" font-size="20" fill="#3F5248">Tubers inhibited (Maryland)</text>
+    <text x="140" y="430" font-size="24" font-weight="800" fill="#0E1A14">Above 68 °F (20 °C)</text>
+    <text x="140" y="462" font-size="20" fill="#3F5248">Tuber formation falls</text>
+    <text x="140" y="494" font-size="20" fill="#3F5248">(Texas A&amp;M)</text>
+    <text x="140" y="590" font-size="24" font-weight="800" fill="#0F6B4F">60–65 °F (16–18 °C)</text>
+    <text x="140" y="622" font-size="20" fill="#3F5248">Optimum mean (Texas A&amp;M);</text>
+    <text x="140" y="654" font-size="20" fill="#3F5248">NASA-funded trials ran</text>
+    <text x="140" y="686" font-size="20" fill="#3F5248">at 16–18 °C</text>
+    <text x="140" y="760" font-size="24" font-weight="800" fill="#0E1A14">Below 45 °F (7 °C)</text>
+    <text x="140" y="792" font-size="20" fill="#3F5248">Too cold to plant (Maryland)</text>
+  </g>
+</svg>

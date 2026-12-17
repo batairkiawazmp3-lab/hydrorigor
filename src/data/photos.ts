@@ -221,6 +221,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-light-schedule': 'led-lettuce-seedlings',
   // Water pouring into a clear glass: fresh water going in, which is what a solution change is; no photo of a home reservoir being drained in the registry yet.
   'how-often-change-hydroponic-water': 'water-pour-glass',
+  // Young plants held up with their roots and plugs exposed, like the plantlets that start most hydroponic potato trials; no photo of a potato plant or tubers in the registry yet.
+  'hydroponic-potatoes': 'seedlings-roots-hand',
   // A digital meter probe in a gloved hand: testing pH and EC in the runoff is the core routine of this guide; no photo of a blueberry plant in the registry yet.
   'hydroponic-blueberries': 'meter-probe',
   // Clear lab beakers and a flask: measuring a dose by strength is the core of this guide; no photo of a home reservoir being dosed in the registry yet.
