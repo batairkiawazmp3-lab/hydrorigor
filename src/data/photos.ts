@@ -223,6 +223,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'how-often-change-hydroponic-water': 'water-pour-glass',
   // Owner photo: Najeeb's basil in a glass Kratky jar, the setup this guide is about (queue item 44 asked for it).
   'mason-jar-hydroponics': 'basil-kratky-jar',
+  // Leafy greens and herbs on shelves under LED grow lights: a home setup of the kind this guide sizes lights for; no photo of a single grow light fixture in the registry yet.
+  'hydroponic-grow-light': 'systems-home-nft-lights',
 };
 
 /** Banner photo for each section landing, keyed by section id. */

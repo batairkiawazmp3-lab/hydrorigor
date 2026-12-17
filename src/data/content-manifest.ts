@@ -668,6 +668,18 @@ export const phase2ContentItems: readonly ContentItem[] = [
     seoDifficulty: 28,
     sourceIds: ['cornell-cce-kratky-jars-2019', 'ndsu-dakota-gardener-kratky-2025', 'psu-simple-hydroponics', 'unl-food-canning-jars-lids', 'ndsu-jar-it-right-fn2027', 'blunk-basil-soilless-systems-2023', 'kratky-suspended-pot-2004', 'ctahr-kratky-vc1', 'ifas-kratky-set-and-forget', 'unl-lunchbox-hydroponics', 'ucanr-kratky-starter-kits', 'umn-small-scale-hydroponics', 'osu-ph-ec-guide', 'walters-basil-dli-temperature-2023', 'nist-hb44-appendix-c-2026'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+    id: 65,
+    collection: 'articles',
+    category: 'best',
+    title: 'Grow Lights for Hydroponics: PPFD, Efficacy, Height & Cost',
+    route: 'hydroponic-grow-light',
+    primaryIntent: 'commercial research',
+    primaryTopic: 'grow lights for hydroponics',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 1300,
+    seoDifficulty: 28,
+    sourceIds: ['msu-selecting-led-fixture-2019', 'msu-led-efficacy-2022', 'msu-lighting-plants-indoors-2023', 'mizzou-understanding-grow-lights-g6987', 'umn-lighting-indoor-plants', 'vt-dli-spes-720', 'doe-ssl-horticulture-2017', 'kusuma-led-efficacy-2020', 'okstate-led-grow-lights-hla6450', 'eia-epm-table-5-6-a-2026-09'],
+    toolLinks: ['/tools/ph-ec-targets/'],
   },
 ];
 

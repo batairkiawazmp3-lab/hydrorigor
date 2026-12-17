@@ -235,7 +235,7 @@ pull request each, and held for his go-ahead before merge. Content runs: do not 
 if their PRs are open, take the next unblocked work instead and leave those PRs alone. Re-check
 the keyword figures before writing; never invent numbers.
 
-43. [ ] New guide, plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
+43. [x] New guide, published 2026-12-17 at `/best/hydroponic-grow-light/` ("Grow Lights for Hydroponics: PPFD, Efficacy, Height & Cost"; plan ID 65; approved by the owner, byline Najeeb; share image and pin drawn with a stand-in, re-render with Chromium). Was: plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
         hydroponics, proposed route `/best/hydroponic-grow-light/`. "grow lights for hydroponics" (1,300 / 28),
         "hydroponic grow lights" (880 / 31), "led grow lights for hydroponics" (320 / 28). Cover light type,
         PPFD and DLI targets, wattage, hanging distance and cost to run; hand hours and DLI by crop to the
