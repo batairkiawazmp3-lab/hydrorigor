@@ -77,7 +77,7 @@ for (const [label, values] of [
   if (new Set(values).size !== values.length) violations.push(`Content manifest ${label} are not unique across all phases.`);
 }
 for (const item of phase2ContentItems) {
-  if (!Number.isInteger(item.id) || item.id < 26 || item.id > 108) violations.push(`${getContentPath(item)}: Phase 2+ plan ID must be 26–108.`);
+  if (!Number.isInteger(item.id) || item.id < 26 || item.id > 109) violations.push(`${getContentPath(item)}: Phase 2+ plan ID must be 26–109.`);
 }
 const descriptions = new Set();
 const contentFiles = { articles: [], reviews: [], comparisons: [] };

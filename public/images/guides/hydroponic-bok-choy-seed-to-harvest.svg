@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 980" width="640" height="980" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponic bok choy from seed to harvest</title>
+  <desc id="d">Sow in cubes and transplant after 12 to 18 days (Tennessee) or 14 to 16 days (Singapore Food Agency). Baby heads were harvested 32 days after sowing in an ebb-and-flow trial and 35 days after sowing in an NFT trial. University of Guam harvests baby types within 5 weeks of germination. Full-size heads take 40 to 50 days from seeding (UF/IFAS) or 45 to 60 days (Ontario).</desc>
+  <rect width="640" height="980" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Bok choy: seed to harvest</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Days from sowing</text>
+    <line x1="60" y1="130" x2="60" y2="900" stroke="#2E8B63" stroke-width="6"/>
+    <circle cx="60" cy="140" r="18" fill="#2E8B63"/>
+    <text x="96" y="134" font-size="24" font-weight="800" fill="#0E1A14">Day 0: sow in cubes</text>
+    <text x="96" y="166" font-size="20" fill="#3F5248">Germinate at 70–75 °F</text>
+    <circle cx="60" cy="300" r="18" fill="#4FA27D"/>
+    <text x="96" y="294" font-size="24" font-weight="800" fill="#0E1A14">Days 12–18: transplant</text>
+    <text x="96" y="326" font-size="20" fill="#3F5248">Half-strength feed, EC 0.5–1.0</text>
+    <text x="96" y="356" font-size="20" fill="#3F5248">SFA: days 14–16</text>
+    <circle cx="60" cy="490" r="18" fill="#1F5E7A"/>
+    <text x="96" y="484" font-size="24" font-weight="800" fill="#0E1A14">Days 32–35: baby heads</text>
+    <text x="96" y="516" font-size="20" fill="#3F5248">Ebb and flow trial: day 32</text>
+    <text x="96" y="546" font-size="20" fill="#3F5248">NFT trial: 14 + 21 = 35 days</text>
+    <text x="96" y="576" font-size="20" fill="#3F5248">Guam: within 5 weeks</text>
+    <circle cx="60" cy="700" r="18" fill="#8A6D1F"/>
+    <text x="96" y="694" font-size="24" font-weight="800" fill="#0E1A14">Days 40–50: full size</text>
+    <text x="96" y="726" font-size="20" fill="#3F5248">UF/IFAS: 10–15 leaves</text>
+    <text x="96" y="756" font-size="20" fill="#3F5248">More than 15: a bit bitter</text>
+    <circle cx="60" cy="880" r="18" fill="#C2533A"/>
+    <text x="96" y="874" font-size="24" font-weight="800" fill="#C2533A">Days 45–60: field heads</text>
+    <text x="96" y="906" font-size="20" fill="#3F5248">Ontario field figure</text>
+  </g>
+</svg>
