@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" width="640" height="900" role="img" aria-labelledby="t d">
+  <title id="t">Longer days gave bigger garlic bulbs sooner</title>
+  <desc id="d">In growth chambers, garlic grown at 10 hours of light made 29.1 gram bulbs in 91.7 days, at 12 hours 33.1 grams in 67.0 days, and at 14 hours 39.4 grams in 53.4 days (Atif and others, 2020).</desc>
+  <rect width="640" height="900" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Day length and bulbs</text>
+    <text x="20" y="92" font-size="22" fill="#4A5A52">Bulb weight, grams</text>
+    <text x="20" y="150" font-size="22" font-weight="700" fill="#0E1A14">10 h light</text>
+    <rect x="20" y="166" width="372" height="44" rx="6" fill="#9CC9B4"/>
+    <text x="406" y="197" font-size="22" font-weight="700" fill="#0E1A14">29.1 g</text>
+    <text x="20" y="250" font-size="22" font-weight="700" fill="#0E1A14">12 h light</text>
+    <rect x="20" y="266" width="423" height="44" rx="6" fill="#5FAE8A"/>
+    <text x="457" y="297" font-size="22" font-weight="700" fill="#0E1A14">33.1 g</text>
+    <text x="20" y="350" font-size="22" font-weight="700" fill="#0E1A14">14 h light</text>
+    <rect x="20" y="366" width="504" height="44" rx="6" fill="#2E8B63"/>
+    <text x="538" y="397" font-size="22" font-weight="700" fill="#0E1A14">39.4 g</text>
+    <line x1="20" y1="460" x2="620" y2="460" stroke="#C9D3CC" stroke-width="2"/>
+    <text x="20" y="510" font-size="22" fill="#4A5A52">Days to finish, fewer is faster</text>
+    <text x="20" y="568" font-size="22" font-weight="700" fill="#0E1A14">10 h light</text>
+    <rect x="20" y="584" width="504" height="44" rx="6" fill="#8FB8C9"/>
+    <text x="538" y="615" font-size="22" font-weight="700" fill="#0E1A14">91.7 d</text>
+    <text x="20" y="668" font-size="22" font-weight="700" fill="#0E1A14">12 h light</text>
+    <rect x="20" y="684" width="368" height="44" rx="6" fill="#4F97B3"/>
+    <text x="402" y="715" font-size="22" font-weight="700" fill="#0E1A14">67.0 d</text>
+    <text x="20" y="768" font-size="22" font-weight="700" fill="#0E1A14">14 h light</text>
+    <rect x="20" y="784" width="293" height="44" rx="6" fill="#1F6E8C"/>
+    <text x="327" y="815" font-size="22" font-weight="700" fill="#0E1A14">53.4 d</text>
+    <text x="20" y="874" font-size="20" fill="#4A5A52">Atif et al. 2020, potted, not hydroponic</text>
+  </g>
+</svg>

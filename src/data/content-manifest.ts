@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 107,
+    collection: 'articles',
+    category: 'crops',
+    title: 'Hydroponic Garlic: Greens vs Bulbs, pH, Chilling & Harvest',
+    route: 'hydroponic-garlic',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic garlic',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 210,
+    seoDifficulty: 30,
+    sourceIds: ['nguyen-garlic-sulfur-solution-culture-2022', 'ai-garlic-seedlings-water-culture-2023', 'atif-garlic-photoperiod-temperature-2020', 'alsup-egbers-garlic-planting-dates-2020', 'desta-garlic-cold-storage-2022', 'ctahr-garlic-hawaii-vc8-2022', 'nmsu-garlic-h234', 'umass-garlic-factsheet', 'umn-garlic-home-gardens', 'uga-garlic-leek-c852', 'udel-green-garlic-late-winter-2023', 'wisc-mg-garlic-2016', 'osu-foodhero-garlic-spring-2020', 'illinois-extension-garlic', 'choi-garlic-microbulbs-hydroponic-1999', 'ali-hydroponic-garlic-review-2021', 'osu-ph-ec-guide', 'osu-hydro-hints-dwc', 'ifas-kratky-set-and-forget'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 960" width="640" height="960" role="img" aria-labelledby="t d">
+  <title id="t">Garlic greens or full bulbs: two routes</title>
+  <desc id="d">Greens: any clove will do, shoots of 1 to 2 inches in 1 to 7 or more days, plants spaced 2 by 2 centimeters, harvest at about 14 days. Bulbs: chill cloves 6 to 8 weeks below 40 °F, root them in a wet towel for about 7 days, grow 3 plants in 12 liters at pH 6.0, harvest at about 134 days, bulbs of 35 to 53 grams.</desc>
+  <rect width="640" height="960" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Greens or bulbs?</text>
+    <text x="20" y="102" font-size="24" font-weight="700" fill="#2E8B63">Garlic greens</text>
+    <line x1="50" y1="136" x2="50" y2="456" stroke="#2E8B63" stroke-width="4"/>
+    <circle cx="50" cy="146" r="14" fill="#2E8B63"/>
+    <text x="80" y="154" font-size="22" fill="#0E1A14">Any clove, no chilling</text>
+    <circle cx="50" cy="226" r="14" fill="#2E8B63"/>
+    <text x="80" y="234" font-size="22" fill="#0E1A14">Shoots 1–2 in: 1–7+ days</text>
+    <circle cx="50" cy="306" r="14" fill="#2E8B63"/>
+    <text x="80" y="314" font-size="22" fill="#0E1A14">Plants 2 × 2 cm apart</text>
+    <circle cx="50" cy="386" r="14" fill="#2E8B63"/>
+    <text x="80" y="394" font-size="22" fill="#0E1A14">Light 16 h, 77/68 °F</text>
+    <circle cx="50" cy="456" r="14" fill="#2E8B63"/>
+    <text x="80" y="464" font-size="22" font-weight="700" fill="#0E1A14">Cut at about 14 days</text>
+    <text x="20" y="548" font-size="24" font-weight="700" fill="#1F6E8C">Full bulbs</text>
+    <line x1="50" y1="582" x2="50" y2="902" stroke="#1F6E8C" stroke-width="4"/>
+    <circle cx="50" cy="592" r="14" fill="#1F6E8C"/>
+    <text x="80" y="600" font-size="22" fill="#0E1A14">Chill 6–8 weeks, &lt;40 °F</text>
+    <circle cx="50" cy="672" r="14" fill="#1F6E8C"/>
+    <text x="80" y="680" font-size="22" fill="#0E1A14">Root in wet towel, ~7 days</text>
+    <circle cx="50" cy="752" r="14" fill="#1F6E8C"/>
+    <text x="80" y="760" font-size="22" fill="#0E1A14">3 plants per 12 L, pH 6.0</text>
+    <circle cx="50" cy="832" r="14" fill="#1F6E8C"/>
+    <text x="80" y="840" font-size="22" fill="#0E1A14">Long days after the cold</text>
+    <circle cx="50" cy="902" r="14" fill="#1F6E8C"/>
+    <text x="80" y="910" font-size="22" font-weight="700" fill="#0E1A14">Bulbs at ~134 days</text>
+  </g>
+</svg>

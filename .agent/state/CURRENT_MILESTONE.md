@@ -262,7 +262,7 @@ the keyword figures before writing; never invent numbers.
 48. [ ] New guide: hydroponic potatoes, proposed route `/crops/hydroponic-potatoes/`. "hydroponic potatoes"
         (390 / 25), "growing hydroponic potatoes" (50 / 14). Say plainly which systems work for tubers and
         which do not. Links: Dutch buckets, ebb and flow, growing media, aeroponics vs hydroponics.
-49. [ ] New guide: hydroponic garlic, proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"
+49. [x] New guide: hydroponic garlic, published 2026-12-17 at `/crops/hydroponic-garlic/` ("Hydroponic Garlic: Greens vs Bulbs, pH, Chilling & Harvest"; plan ID 107; PR held for the owner's go-ahead). Was: proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"
         (210 / 30), "hydroponic garlic growing" (90 / 30). Greens from cloves vs full bulbs. Links: green
         onions, Kratky, best herbs.
 50. [ ] New guide: hydroponic rosemary, proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
