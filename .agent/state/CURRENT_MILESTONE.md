@@ -230,9 +230,10 @@ bottom, one per run, before going back to strengthening passes. Search Console s
 2026-12-11, so new URLs may take a while to be indexed. Except item 43 (plan ID 65), each is a new
 plan ID: rows 102–108 are already in `docs/research/PHASE2_CONTENT_PLAN.md` (44 = 102 through 50 = 108) and
 the manifest test and content validator bounds are raised to 108.
-In progress (2026-12-17): at the owner's request ("Now do these all") items 43–50 are being written now, one
-pull request each, and held for his go-ahead before merge. Content runs: do not start a duplicate of 43–50;
-if their PRs are open, take the next unblocked work instead and leave those PRs alone. Re-check
+Done (2026-12-17): at the owner's request ("Now do these all") items 43–50 were written, one pull request
+each, and published after he reviewed and approved them ("I reviewed and approved"); bylines are Najeeb.
+Their share images and pins were drawn with a sharp stand-in (no Chromium in that run): re-render them with
+`npm run images:share` on a machine with Chromium. Re-check
 the keyword figures before writing; never invent numbers.
 
 43. [x] New guide, published 2026-12-17 at `/best/hydroponic-grow-light/` ("Grow Lights for Hydroponics: PPFD, Efficacy, Height & Cost"; plan ID 65; approved by the owner, byline Najeeb; share image and pin drawn with a stand-in, re-render with Chromium). Was: plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
@@ -265,7 +266,7 @@ the keyword figures before writing; never invent numbers.
 49. [x] New guide: hydroponic garlic, published 2026-12-17 at `/crops/hydroponic-garlic/` ("Hydroponic Garlic: Greens vs Bulbs, pH, Chilling & Harvest"; plan ID 107; approved by the owner, byline Najeeb). Was: proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"
         (210 / 30), "hydroponic garlic growing" (90 / 30). Greens from cloves vs full bulbs. Links: green
         onions, Kratky, best herbs.
-50. [ ] New guide: hydroponic rosemary, proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
+50. [x] New guide: hydroponic rosemary, published 2026-12-17 after the owner approved it (byline Najeeb), "Hydroponic Rosemary: Cuttings, pH, EC, Light & Harvest" (plan ID 108; no extension EC/pH target exists, so the page shows what four soilless trials used and Oklahoma State's sage range, labelled as such). Was: proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
         (210 / 13). The best-herbs guide found no extension EC or pH target for rosemary: check sources first,
         and if none can be found, show the shared herb range and say so rather than inventing a target.
         Links: best herbs, mint (cuttings), light schedule, basil.

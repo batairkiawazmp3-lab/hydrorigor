@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" width="640" height="760" role="img" aria-labelledby="t d">
+  <title id="t">Dry rosemary leaf per plant over a year, by number of harvests</title>
+  <desc id="d">In a year-long sand-culture trial, one harvest at 365 days gave 68.69 grams of dry leaf per plant, two harvests 59.35 grams, three harvests 56.08 grams and four harvests every 90 days 11.25 grams in total.</desc>
+  <rect width="640" height="760" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Fewer cuts, more leaf</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Dry leaf per plant over one year</text>
+    <text x="40" y="160" font-size="24" font-weight="800" fill="#0E1A14">1 cut at 365 days</text>
+    <rect x="40" y="176" width="461" height="40" rx="6" fill="#2E8B63"/>
+    <text x="514" y="205" font-size="22" font-weight="800" fill="#0E1A14">68.69 g</text>
+    <text x="40" y="280" font-size="24" font-weight="800" fill="#0E1A14">2 cuts</text>
+    <rect x="40" y="296" width="398" height="40" rx="6" fill="#4FA27D"/>
+    <text x="452" y="325" font-size="22" font-weight="800" fill="#0E1A14">59.35 g</text>
+    <text x="40" y="400" font-size="24" font-weight="800" fill="#0E1A14">3 cuts</text>
+    <rect x="40" y="416" width="376" height="40" rx="6" fill="#4FA27D"/>
+    <text x="430" y="445" font-size="22" font-weight="800" fill="#0E1A14">56.08 g</text>
+    <text x="40" y="520" font-size="24" font-weight="800" fill="#C2533A">4 cuts, every 90 days</text>
+    <rect x="40" y="536" width="75" height="40" rx="6" fill="#C2533A"/>
+    <text x="128" y="565" font-size="22" font-weight="800" fill="#C2533A">11.25 g</text>
+    <line x1="40" y1="610" x2="600" y2="610" stroke="#3F5248" stroke-width="2"/>
+    <text x="20" y="664" font-size="20" fill="#3F5248">Sand culture, southern Brazil</text>
+    <text x="20" y="696" font-size="20" fill="#3F5248">Frescura et al. 2021</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1000" width="640" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Rooting a rosemary cutting, step by step</title>
+  <desc id="d">Cut a 3 to 4 inch tip. Strip the lower quarter to third of the leaves. Dip the base in 0.1 percent IBA. Keep the root zone at 70 to 75 degrees Fahrenheit under mist. Roots start in about 10 days and the cutting is ready to move on at 17 to 21 days. In a float tray, the University of Patras trial used pH 5.8 and EC 1.4.</desc>
+  <rect width="640" height="1000" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Rooting a rosemary cutting</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Under mist, from UMass Extension</text>
+    <line x1="80" y1="140" x2="80" y2="760" stroke="#9DBFAE" stroke-width="6"/>
+    <circle cx="80" cy="160" r="16" fill="#2E8B63"/>
+    <text x="120" y="156" font-size="24" font-weight="800" fill="#0E1A14">Cut a soft tip</text>
+    <text x="120" y="188" font-size="20" fill="#3F5248">3–4 in (8–10 cm) long</text>
+    <circle cx="80" cy="280" r="16" fill="#2E8B63"/>
+    <text x="120" y="276" font-size="24" font-weight="800" fill="#0E1A14">Strip the base</text>
+    <text x="120" y="308" font-size="20" fill="#3F5248">Lower ¼ to ⅓ of the leaves</text>
+    <circle cx="80" cy="400" r="16" fill="#2E8B63"/>
+    <text x="120" y="396" font-size="24" font-weight="800" fill="#0E1A14">Dip in rooting hormone</text>
+    <text x="120" y="428" font-size="20" fill="#3F5248">0.1% IBA</text>
+    <circle cx="80" cy="520" r="16" fill="#1F5E7A"/>
+    <text x="120" y="516" font-size="24" font-weight="800" fill="#0E1A14">Warm, humid root zone</text>
+    <text x="120" y="548" font-size="20" fill="#3F5248">70–75 °F (21–24 °C), mist</text>
+    <circle cx="80" cy="640" r="16" fill="#1F5E7A"/>
+    <text x="120" y="636" font-size="24" font-weight="800" fill="#0E1A14">Roots start</text>
+    <text x="120" y="668" font-size="20" fill="#3F5248">About 10 days</text>
+    <circle cx="80" cy="760" r="16" fill="#C2533A"/>
+    <text x="120" y="756" font-size="24" font-weight="800" fill="#C2533A">Move it on</text>
+    <text x="120" y="788" font-size="20" fill="#3F5248">17–21 days after sticking</text>
+    <rect x="20" y="840" width="600" height="130" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="44" y="884" font-size="22" font-weight="800" fill="#0E1A14">Float tray option</text>
+    <text x="44" y="916" font-size="20" fill="#3F5248">pH 5.8, EC 1.4, changed weekly</text>
+    <text x="44" y="946" font-size="20" fill="#3F5248">University of Patras, 2025</text>
+  </g>
+</svg>
