@@ -228,8 +228,11 @@ Added 2026-12-17 at the owner's request ("Add all 8", in reply to a shortlist of
 2026-12-17, monthly volume / SEO difficulty; none of these topics has a HydroRigor page yet. Take them top to
 bottom, one per run, before going back to strengthening passes. Search Console showed 37 pages not indexed on
 2026-12-11, so new URLs may take a while to be indexed. Except item 43 (plan ID 65), each is a new
-plan ID: add its row to `docs/research/PHASE2_CONTENT_PLAN.md` (next free ID from 102) and raise the
-manifest and plan test bounds in `tests/content-manifest.test.mjs` in the same PR, as item 31 did. Re-check
+plan ID: rows 102–108 are already in `docs/research/PHASE2_CONTENT_PLAN.md` (44 = 102 through 50 = 108) and
+the manifest test and content validator bounds are raised to 108.
+In progress (2026-12-17): at the owner's request ("Now do these all") items 43–50 are being written now, one
+pull request each, and held for his go-ahead before merge. Content runs: do not start a duplicate of 43–50;
+if their PRs are open, take the next unblocked work instead and leave those PRs alone. Re-check
 the keyword figures before writing; never invent numbers.
 
 43. [ ] New guide, plan ID 65 brought forward as a how-to-choose guide (as ID 66 was): grow lights for
