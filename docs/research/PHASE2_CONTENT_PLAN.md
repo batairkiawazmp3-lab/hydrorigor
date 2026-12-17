@@ -1,4 +1,4 @@
-# Phase 2+ content plan (plan IDs 26–101)
+# Phase 2+ content plan (plan IDs 26–108)
 
 Extracted on 2026-11-05 from the 100 Article Plan sheet in `docs/reference/HydroRigor_Master_Strategy.xlsx`.
 Use this list for new guides: take the plan ID as the manifest `id`, the proposed route as the
@@ -11,6 +11,7 @@ Stages from the workbook's Publishing Sequence:
 - **Stage 4 (56–80):** buyer guides and reviews, after affiliate approval and with the testing policy respected.
 - **Stage 5 (81–100):** troubleshooting and utility content.
 - **101:** added 2026-12-06 at the owner's request (wick hydroponics, queue item 31); not in the workbook.
+- **102–108:** added 2026-12-17 at the owner's request (queue items 44–50, from a keyword shortlist); not in the workbook.
 
 | ID | Stage | Section | Collection | Working title | Primary keyword | Intent | Validation | US volume | Difficulty | Proposed route | Notes |
 | ---: | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
@@ -53,7 +54,7 @@ Stages from the workbook's Publishing Sequence:
 | 62 | Stage 4 | best | articles | Best Hydroponic Systems for Lettuce | best hydroponic system for lettuce | Commercial | Suggestion-derived |  |  | `hydroponic-system-for-lettuce` | Publish after an affiliate programme is approved; research-based picks only |
 | 63 | Stage 4 | best | articles | Best Hydroponic Systems for Strawberries | best hydroponic system for strawberries | Commercial | Suggestion-derived |  |  | `hydroponic-system-for-strawberries` | Publish after an affiliate programme is approved; research-based picks only |
 | 64 | Stage 4 | best | articles | Best Hydroponic Systems for Tomatoes | best hydroponic system for tomatoes | Commercial | Suggestion-derived |  |  | `hydroponic-system-for-tomatoes` | Publish after an affiliate programme is approved; research-based picks only |
-| 65 | Stage 4 | best | articles | Best Grow Lights for Hydroponics | hydroponic grow light | Commercial | Metric-validated | 1300 | 38 | `hydroponic-grow-light` | Publish after an affiliate programme is approved; research-based picks only |
+| 65 | Stage 4 | best | articles | Best Grow Lights for Hydroponics | hydroponic grow light | Commercial | Metric-validated | 1300 | 38 | `hydroponic-grow-light` | Publish after an affiliate programme is approved; research-based picks only. Brought forward 2026-12-17 as a how-to-choose guide with no named products (queue item 43; Ubersuggest US 2026-12-17: "grow lights for hydroponics" 1300/28) |
 | 66 | Stage 3 | best | articles | pH Meter for Hydroponics: How to Choose & Calibrate | ph meter hydroponics | Commercial | Metric-validated | 590 | 15 | `hydroponic-ph-meter` | Brought forward 2026-11-06 (Ubersuggest: 590/15; workbook difficulty was 44). Published 2026-11-14 as a how-to-choose guide; add named picks only after an affiliate programme is approved |
 | 67 | Stage 4 | best | articles | Best EC/TDS Meters for Hydroponics | best ec meter for hydroponics | Commercial | Editorial gap |  |  | `ec-meter-for-hydroponics` | Publish after an affiliate programme is approved; research-based picks only |
 | 68 | Stage 4 | best | articles | Best Air Pumps for DWC Hydroponics | best air pump for dwc hydroponics | Commercial | Editorial gap |  |  | `air-pumps-for-dwc` | Publish after an affiliate programme is approved; research-based picks only |
@@ -90,3 +91,10 @@ Stages from the workbook's Publishing Sequence:
 | 99 | Stage 5 | tools | articles | Hydroponic Nutrient Mixing Calculator: Build the Right Strength | hydroponic nutrient calculator | Utility | Editorial gap |  |  | `hydroponic-nutrient-calculator` | Already covered by an existing tool page; improve that page instead of a new route |
 | 100 | Stage 5 | tools | articles | Hydroponic pH and EC Target Chart by Crop | hydroponic ph ec chart | Utility | Editorial gap |  |  | `hydroponic-ph-ec-chart` | Already covered by an existing tool page; improve that page instead of a new route |
 | 101 | Added 2026-12-06 | systems | articles | Wick Hydroponics: Wick Size, Media, Crops & Setup | wick hydroponics | Informational | Owner request (NoSoilSolutions gap) | 1000 | 36 | `wick-hydroponics` | Added by owner request, queue item 31; Ubersuggest US 2026-12-06; published 2026-12-06 |
+| 102 | Added 2026-12-17 | systems | articles | Mason Jar Hydroponics: Jar Size, Net Pots & Herbs | mason jar hydroponics | Informational | Owner request (keyword shortlist) | 390 | 28 | `mason-jar-hydroponics` | Added by owner request, queue item 44; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 103 | Added 2026-12-17 | nutrients | articles | EC to ppm: Conversion Chart for the 500 and 700 Scales | ec to ppm | Utility | Owner request (keyword shortlist) | 110 | 13 | `ec-to-ppm` | Added by owner request, queue item 45; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 104 | Added 2026-12-17 | nutrients | articles | Hydrogen Peroxide in Hydroponics: Dose, Uses & Risks | hydrogen peroxide hydroponics | Informational | Owner request (keyword shortlist) | 210 | 24 | `hydrogen-peroxide-hydroponics` | Added by owner request, queue item 46; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 105 | Added 2026-12-17 | crops | articles | Hydroponic Blueberries: pH, Media & Container Setup | hydroponic blueberries | Informational | Owner request (keyword shortlist) | 320 | 22 | `hydroponic-blueberries` | Added by owner request, queue item 47; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 106 | Added 2026-12-17 | crops | articles | Hydroponic Potatoes: Systems That Work for Tubers | hydroponic potatoes | Informational | Owner request (keyword shortlist) | 390 | 25 | `hydroponic-potatoes` | Added by owner request, queue item 48; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 107 | Added 2026-12-17 | crops | articles | Hydroponic Garlic: Greens From Cloves vs Full Bulbs | hydroponic garlic | Informational | Owner request (keyword shortlist) | 210 | 30 | `hydroponic-garlic` | Added by owner request, queue item 49; Ubersuggest US 2026-12-17; working title, the guide may refine it |
+| 108 | Added 2026-12-17 | crops | articles | Hydroponic Rosemary: Cuttings, pH, Light & Care | hydroponic rosemary | Informational | Owner request (keyword shortlist) | 210 | 13 | `hydroponic-rosemary` | Added by owner request, queue item 50; Ubersuggest US 2026-12-17; working title, the guide may refine it |
