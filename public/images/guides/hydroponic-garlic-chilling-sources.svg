@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">How long to chill garlic cloves, by source</title>
+  <desc id="d">New Mexico State: 6 to 8 weeks below 40 °F. University of Hawaii: 1 to 2 months at 40 °F. Bandara and others: 45 to 60 days at 39 °F. Missouri trial: 84 days at 33 °F. Ethiopian trial: 30 days at 45 °F raised yield 70 percent.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Chilling cloves for bulbs</text>
+    <text x="20" y="92" font-size="22" fill="#4A5A52">Days in the cold, by source</text>
+    <text x="20" y="150" font-size="22" font-weight="700" fill="#0E1A14">NMSU: below 40 °F</text>
+    <rect x="20" y="166" width="280" height="44" rx="6" fill="#2E8B63"/>
+    <text x="314" y="197" font-size="22" fill="#0E1A14">42–56 days</text>
+    <text x="20" y="260" font-size="22" font-weight="700" fill="#0E1A14">Hawaii: at 40 °F</text>
+    <rect x="20" y="276" width="300" height="44" rx="6" fill="#2E8B63"/>
+    <text x="334" y="307" font-size="22" fill="#0E1A14">1–2 months</text>
+    <text x="20" y="370" font-size="22" font-weight="700" fill="#0E1A14">Bandara: at 39 °F</text>
+    <rect x="20" y="386" width="300" height="44" rx="6" fill="#5FAE8A"/>
+    <text x="334" y="417" font-size="22" fill="#0E1A14">45–60 days</text>
+    <text x="20" y="480" font-size="22" font-weight="700" fill="#0E1A14">Missouri: at 33 °F</text>
+    <rect x="20" y="496" width="420" height="44" rx="6" fill="#1F6E8C"/>
+    <text x="454" y="527" font-size="22" fill="#0E1A14">84 days</text>
+    <text x="20" y="590" font-size="22" font-weight="700" fill="#0E1A14">Ethiopia: at 45 °F</text>
+    <rect x="20" y="606" width="150" height="44" rx="6" fill="#C98A2E"/>
+    <text x="184" y="637" font-size="22" fill="#0E1A14">30 days, +70% yield</text>
+    <line x1="20" y1="700" x2="620" y2="700" stroke="#C9D3CC" stroke-width="2"/>
+    <text x="20" y="750" font-size="22" font-weight="700" fill="#0E1A14">Greens need no chilling</text>
+    <text x="20" y="790" font-size="22" fill="#0E1A14">Chill only for bulbs</text>
+  </g>
+</svg>

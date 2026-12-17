@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1040" width="640" height="1040" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Four steps to size a grow light and its running cost</title>
+  <desc id="d3">Worked example for a 2 by 4 foot bed of lettuce: 250 micromoles per square meter per second times 0.74 square meters needs 186 micromoles per second. Divided by an efficacy of 2.5 micromoles per joule, that is 74 watts. At 16 hours a day it uses about 1.2 kilowatt-hours a day, and at the September 2026 US average residential price of 18.17 cents per kilowatt-hour it costs about 6.50 dollars a month. This assumes all the light lands on the plants.</desc>
+  <rect width="640" height="1040" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Size a light in four steps</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Example: lettuce on a 2 × 4 ft (0.74 m²) bed</text>
+    <rect x="20" y="120" width="600" height="170" rx="12" fill="#0F766E"/>
+    <text x="40" y="166" font-size="26" font-weight="800" fill="#FFFFFF">1  Light needed (PPF)</text>
+    <text x="40" y="210" font-size="22" fill="#FFFFFF">PPFD × area</text>
+    <text x="40" y="256" font-size="24" font-weight="800" fill="#FACC15">250 × 0.74 = 186 µmol/s</text>
+    <polygon points="300,298 340,298 320,322" fill="#3F5248"/>
+    <rect x="20" y="332" width="600" height="170" rx="12" fill="#0B4F48"/>
+    <text x="40" y="378" font-size="26" font-weight="800" fill="#FFFFFF">2  Watts</text>
+    <text x="40" y="422" font-size="22" fill="#FFFFFF">PPF ÷ efficacy (µmol/J)</text>
+    <text x="40" y="468" font-size="24" font-weight="800" fill="#FACC15">186 ÷ 2.5 ≈ 74 W</text>
+    <polygon points="300,510 340,510 320,534" fill="#3F5248"/>
+    <rect x="20" y="544" width="600" height="170" rx="12" fill="#0F766E"/>
+    <text x="40" y="590" font-size="26" font-weight="800" fill="#FFFFFF">3  Energy a day</text>
+    <text x="40" y="634" font-size="22" fill="#FFFFFF">Watts × hours ÷ 1,000</text>
+    <text x="40" y="680" font-size="24" font-weight="800" fill="#FACC15">74 × 16 ÷ 1,000 ≈ 1.2 kWh</text>
+    <polygon points="300,722 340,722 320,746" fill="#3F5248"/>
+    <rect x="20" y="756" width="600" height="170" rx="12" fill="#0B4F48"/>
+    <text x="40" y="802" font-size="26" font-weight="800" fill="#FFFFFF">4  Cost a month</text>
+    <text x="40" y="846" font-size="22" fill="#FFFFFF">kWh × 30 × price</text>
+    <text x="40" y="892" font-size="24" font-weight="800" fill="#FACC15">1.2 × 30 × $0.1817 ≈ $6.50</text>
+    <text x="20" y="984" font-size="20" fill="#3F5248">Assumes every photon lands on the bed;</text>
+    <text x="20" y="1014" font-size="20" fill="#3F5248">real fixtures spill light, so measure</text>
+  </g>
+</svg>
