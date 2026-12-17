@@ -265,7 +265,7 @@ the keyword figures before writing; never invent numbers.
 49. [ ] New guide: hydroponic garlic, proposed route `/crops/hydroponic-garlic/`. "hydroponic garlic"
         (210 / 30), "hydroponic garlic growing" (90 / 30). Greens from cloves vs full bulbs. Links: green
         onions, Kratky, best herbs.
-50. [ ] New guide: hydroponic rosemary, proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
+50. [x] New guide: hydroponic rosemary, published 2026-12-17, "Hydroponic Rosemary: Cuttings, pH, EC, Light & Harvest" (plan ID 108; no extension EC/pH target exists, so the page shows what four soilless trials used and Oklahoma State's sage range, labelled as such). Was: proposed route `/crops/hydroponic-rosemary/`. "hydroponic rosemary"
         (210 / 13). The best-herbs guide found no extension EC or pH target for rosemary: check sources first,
         and if none can be found, show the shared herb range and say so rather than inventing a target.
         Links: best herbs, mint (cuttings), light schedule, basil.

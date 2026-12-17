@@ -655,6 +655,20 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['ucanr-oc-wicking-hydroponics', 'semananda-capillary-irrigation-review-2018', 'ferrarezi-testezlaf-wick-lettuce-2016', 'medrano-wick-lettuce-bolivia-2019', 'mellisa-growick-wick-width-2023', 'gustiar-bokchoy-wick-number-2026', 'okstate-hydroponics-hla6442', 'illinois-good-growing-hydroponics-2026', 'illinois-hydroponics-handouts', 'uky-hydroponic-lettuce', 'ifas-kratky-set-and-forget'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
+    id: 108,
+    collection: 'articles',
+    category: 'crops',
+    title: 'Hydroponic Rosemary: Cuttings, pH, EC, Light & Harvest',
+    route: 'hydroponic-rosemary',
+    primaryIntent: 'informational',
+    primaryTopic: 'hydroponic rosemary',
+    metricStatus: 'UBERSUGGEST_2026-12-17',
+    volume: 210,
+    seoDifficulty: 13,
+    sourceIds: ['lykokanellos-rosemary-cuttings-soilless-2025', 'frescura-rosemary-nitrogen-harvests-2021', 'garcia-caparros-cascade-rosemary-2018', 'kohler-lopez-herb-cuttings-dli-2021', 'westervelt-rosemary-greenhouse-2003', 'umass-rosemary-container-production', 'psu-herb-garden-rosemary', 'tamu-easy-gardening-rosemary', 'osu-ph-ec-guide', 'mu-nutrient-solutions', 'isu-growing-herbs-indoors', 'vt-system-crop-comparisons'],
+    toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
+  },
 ];
 
 export const contentItems: readonly ContentItem[] = [
