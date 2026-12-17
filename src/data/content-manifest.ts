@@ -669,6 +669,7 @@ export const phase2ContentItems: readonly ContentItem[] = [
     sourceIds: ['lykokanellos-rosemary-cuttings-soilless-2025', 'frescura-rosemary-nitrogen-harvests-2021', 'garcia-caparros-cascade-rosemary-2018', 'kohler-lopez-herb-cuttings-dli-2021', 'westervelt-rosemary-greenhouse-2003', 'umass-rosemary-container-production', 'psu-herb-garden-rosemary', 'tamu-easy-gardening-rosemary', 'osu-ph-ec-guide', 'mu-nutrient-solutions', 'isu-growing-herbs-indoors', 'vt-system-crop-comparisons'],
     toolLinks: ['/tools/ph-ec-targets/', '/tools/nutrient-mixing-calculator/'],
   },
+  {
     id: 107,
     collection: 'articles',
     category: 'crops',

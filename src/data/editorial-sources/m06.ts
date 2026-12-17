@@ -3221,6 +3221,8 @@ export const m06EditorialSources = [
     accessedDate: '2026-12-17',
     sourceType: 'university-extension',
     locator: 'PDF read 2026-12-17 through a fetch tool. Soil: well-drained, slightly acidic, pH 6.0 to 7.0; at least 6 hours of sun a day. Watering: let soil dry between waterings; too much water can cause root rot. Cuttings: clip a 3-inch branch, strip lower leaves 1½ inches up, windowsill with indirect sun at 60–70 °F, rooted after about 8 weeks. Table 1, time to first harvest: nursery plant about 3 months, cuttings 1 year, seed 15 months. Harvest: a mature plant can lose several small branches without harm; several harvests per season with time to regrow; fresh cuttings keep best flavor 2 to 7 days refrigerated. Pests: spider mites, mealybugs and scales; sap-sucking insects more common where nitrogen is overapplied. Diseases: powdery mildew reported; pruning improves air circulation',
+  },
+  {
     id: 'nguyen-garlic-sulfur-solution-culture-2022',
     title: 'Sulfur Nutrition Affects Garlic Bulb Yield and Allicin Concentration',
     publisher: "Plants 11(19):2571 (B. T. Nguyen, S. M. Harper, T. J. O'Hare, N. W. Menzies and B. Wehr; University of Queensland), 2022",
