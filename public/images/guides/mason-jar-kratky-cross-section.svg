@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1080" width="640" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Inside a mason jar Kratky setup, day 1 and later</title>
+  <desc id="d">Two jar cross-sections. Day 1: a net pot hangs in the lid with its bottom 1 inch (2.5 cm) in the nutrient solution, and the jar is wrapped in foil, paper or black plastic to keep light off the solution. Later: the plant has drunk the solution down, an air gap has opened under the net pot, upper roots grow in moist air and lower roots stay in the solution. Never top the jar back up to the start line.</desc>
+  <rect width="640" height="1080" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">A Kratky mason jar</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="88" font-size="20" fill="#3F5248">Fill once, block the light, let it drop.</text>
+    <rect x="20" y="110" width="600" height="760" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="80" y="152" font-size="22" font-weight="700" fill="#0F6B4F">Day 1</text>
+    <text x="370" y="152" font-size="22" font-weight="700" fill="#0F6B4F">Weeks later</text>
+    <circle cx="140" cy="200" r="26" fill="#2E8B63"/>
+    <circle cx="118" cy="214" r="18" fill="#0F6B4F"/>
+    <circle cx="162" cy="214" r="18" fill="#0F6B4F"/>
+    <rect x="72" y="236" width="136" height="16" rx="4" fill="#3F5248"/>
+    <rect x="114" y="236" width="52" height="96" fill="#E5E7EB" stroke="#0E1A14" stroke-width="2"/>
+    <path d="M76 252 L76 640 Q76 660 96 660 L184 660 Q204 660 204 640 L204 252" fill="#BFE0EC" stroke="#0E1A14" stroke-width="4"/>
+    <rect x="78" y="254" width="124" height="52" fill="#FFFFFF"/>
+    <path d="M78 306 L202 306" stroke="#1D4E89" stroke-width="3"/>
+    <path d="M128 332 Q124 370 122 400 M140 332 L140 410 M152 332 Q156 370 158 396" fill="none" stroke="#8A6D3B" stroke-width="3"/>
+    <rect x="60" y="252" width="12" height="408" fill="#9CA3AF"/>
+    <rect x="208" y="252" width="12" height="408" fill="#9CA3AF"/>
+    <circle cx="430" cy="186" r="34" fill="#2E8B63"/>
+    <circle cx="398" cy="206" r="24" fill="#0F6B4F"/>
+    <circle cx="462" cy="206" r="24" fill="#0F6B4F"/>
+    <rect x="362" y="236" width="136" height="16" rx="4" fill="#3F5248"/>
+    <rect x="404" y="236" width="52" height="96" fill="#E5E7EB" stroke="#0E1A14" stroke-width="2"/>
+    <path d="M366 252 L366 640 Q366 660 386 660 L474 660 Q494 660 494 640 L494 252" fill="#FFFFFF" stroke="#0E1A14" stroke-width="4"/>
+    <rect x="368" y="480" width="124" height="178" fill="#BFE0EC"/>
+    <path d="M368 480 L492 480" stroke="#1D4E89" stroke-width="3"/>
+    <path d="M418 332 Q404 400 396 470 M430 332 L430 640 M442 332 Q460 420 470 470 M424 360 Q410 520 404 630 M438 360 Q452 520 458 630" fill="none" stroke="#8A6D3B" stroke-width="3"/>
+    <rect x="350" y="252" width="12" height="408" fill="#9CA3AF"/>
+    <rect x="498" y="252" width="12" height="408" fill="#9CA3AF"/>
+    <text x="230" y="330" font-size="20" fill="#1D4E89">1 in (2.5 cm)</text>
+    <text x="230" y="354" font-size="20" fill="#1D4E89">of pot in</text>
+    <text x="520" y="400" font-size="20" font-weight="700" fill="#0E1A14">Air gap</text>
+    <text x="520" y="424" font-size="20" fill="#3F5248">roots in</text>
+    <text x="520" y="448" font-size="20" fill="#3F5248">moist air</text>
+    <text x="520" y="560" font-size="20" fill="#3F5248">Solution</text>
+    <text x="40" y="706" font-size="20" font-weight="700" fill="#4B5563">Gray: wrap</text>
+    <text x="40" y="732" font-size="20" fill="#3F5248">foil, paper or black plastic</text>
+    <text x="360" y="706" font-size="20" font-weight="700" fill="#C2410C">Don't refill</text>
+    <text x="360" y="732" font-size="20" fill="#3F5248">to the start line</text>
+    <text x="40" y="790" font-size="20" fill="#3F5248">Lid holes: 1¾ in for a 2-in pot,</text>
+    <text x="40" y="818" font-size="20" fill="#3F5248">2¾ in for a 3-in pot</text>
+    <rect x="20" y="894" width="600" height="166" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="938" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#0F6B4F">Three rules</text>
+    <text x="44" y="976" font-size="21" fill="#0E1A14">1. Only the pot's bottom in solution.</text>
+    <text x="44" y="1008" font-size="21" fill="#0E1A14">2. No light on the solution.</text>
+    <text x="44" y="1040" font-size="21" fill="#0E1A14">3. Never raise the level more than 2 cm.</text>
+  </g>
+</svg>
