@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1060" width="640" height="1060" role="img" aria-labelledby="t d">
+  <title id="t">Which hydroponic systems work for potato tubers</title>
+  <desc id="d">Seven systems rated for tubers from published trials. Work well: aeroponics, about 45 minitubers per plant in Peru and 19.9 per plant at 25 plants per square meter in Turkey; NFT with a shallow layer of media, 213 g tuber dry weight per plant against 83 g without media; ebb and flow in sand, about 5.9 minitubers per plant; media buckets such as Dutch buckets, 6 to 8 per plant in conventional substrate beds. Mixed: wick boxes, 8.71 per plant with eight wicks. Risky: deep water culture and Kratky, where stolons above the solution died back and tubers began only when the container was full of roots and stolons, although flowing deep-water trials still made many small tubers.</desc>
+  <rect width="640" height="1060" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Which systems grow tubers?</text>
+  <text x="20" y="90" font-family="Inter, Arial, sans-serif" font-size="20" fill="#3F5248">Tubers per plant or tuber weight in trials</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="20" y="116" width="600" height="112" rx="16" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <rect x="20" y="116" width="14" height="112" rx="6" fill="#0F6B4F"/>
+    <text x="52" y="156" font-size="24" font-weight="800" fill="#0E1A14">Aeroponics</text>
+    <text x="440" y="156" font-size="22" font-weight="700" fill="#0F6B4F">Works</text>
+    <text x="52" y="194" font-size="20" fill="#3F5248">Most tubers: about 45 per plant (Peru);</text>
+    <text x="52" y="218" font-size="20" fill="#3F5248">19.9 per plant at 25 plants/m²</text>
+    <rect x="20" y="244" width="600" height="112" rx="16" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <rect x="20" y="244" width="14" height="112" rx="6" fill="#0F6B4F"/>
+    <text x="52" y="284" font-size="24" font-weight="800" fill="#0E1A14">NFT + shallow media</text>
+    <text x="440" y="284" font-size="22" font-weight="700" fill="#0F6B4F">Works</text>
+    <text x="52" y="322" font-size="20" fill="#3F5248">213 g tuber dry weight per plant</text>
+    <text x="52" y="346" font-size="20" fill="#3F5248">with media vs 83 g without</text>
+    <rect x="20" y="372" width="600" height="112" rx="16" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <rect x="20" y="372" width="14" height="112" rx="6" fill="#0F6B4F"/>
+    <text x="52" y="412" font-size="24" font-weight="800" fill="#0E1A14">Ebb and flow in sand</text>
+    <text x="440" y="412" font-size="22" font-weight="700" fill="#0F6B4F">Works</text>
+    <text x="52" y="450" font-size="20" fill="#3F5248">About 5.9 minitubers per plant,</text>
+    <text x="52" y="474" font-size="20" fill="#3F5248">harvested at 49 days</text>
+    <rect x="20" y="500" width="600" height="112" rx="16" fill="#FFFFFF" stroke="#0F6B4F" stroke-width="3"/>
+    <rect x="20" y="500" width="14" height="112" rx="6" fill="#0F6B4F"/>
+    <text x="52" y="540" font-size="24" font-weight="800" fill="#0E1A14">Media buckets</text>
+    <text x="440" y="540" font-size="22" font-weight="700" fill="#0F6B4F">Works</text>
+    <text x="52" y="578" font-size="20" fill="#3F5248">6–8 per plant in substrate beds;</text>
+    <text x="52" y="602" font-size="20" fill="#3F5248">fewer, larger tubers</text>
+    <rect x="20" y="628" width="600" height="112" rx="16" fill="#FFFFFF" stroke="#B7791F" stroke-width="3"/>
+    <rect x="20" y="628" width="14" height="112" rx="6" fill="#E9C46A"/>
+    <text x="52" y="668" font-size="24" font-weight="800" fill="#0E1A14">Wick box</text>
+    <text x="440" y="668" font-size="22" font-weight="700" fill="#8A5A00">Mixed</text>
+    <text x="52" y="706" font-size="20" fill="#3F5248">8.71 per plant with 8 wicks;</text>
+    <text x="52" y="730" font-size="20" fill="#3F5248">one small trial only</text>
+    <rect x="20" y="756" width="600" height="138" rx="16" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+    <rect x="20" y="756" width="14" height="138" rx="6" fill="#C2410C"/>
+    <text x="52" y="796" font-size="24" font-weight="800" fill="#0E1A14">DWC and Kratky</text>
+    <text x="440" y="796" font-size="22" font-weight="700" fill="#C2410C">Risky</text>
+    <text x="52" y="834" font-size="20" fill="#3F5248">Stolons above the water died back;</text>
+    <text x="52" y="858" font-size="20" fill="#3F5248">tubers only once roots filled</text>
+    <text x="52" y="882" font-size="20" fill="#3F5248">the whole container</text>
+    <text x="20" y="946" font-size="20" fill="#0E1A14">Rule: stolons need darkness and a moist</text>
+    <text x="20" y="976" font-size="20" fill="#0E1A14">place to swell, not open water.</text>
+    <text x="20" y="1030" font-size="20" fill="#3F5248">Sources listed under the diagram.</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1000" width="640" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Cross-section of a potato plant in an NFT tray with shallow media</title>
+  <desc id="d">The leafy shoot grows up through a hole in an opaque cover. Under the cover, in darkness, stolons grow sideways through a 2 to 4 cm layer of media such as gravel or calcined clay, and tubers swell at their tips. Below the media a thin film of nutrient solution flows down a tray sloped 3 to 5 degrees, at pH 5.5 and EC 1.1. Light on a tuber turns it green; a stolon tip that dries out can die back.</desc>
+  <rect width="640" height="1000" fill="#F5F7F2"/>
+  <text x="20" y="54" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Where potatoes form tubers</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <ellipse cx="320" cy="190" rx="150" ry="80" fill="#4C9A5B"/>
+    <ellipse cx="250" cy="230" rx="80" ry="50" fill="#3E8B4E"/>
+    <ellipse cx="395" cy="225" rx="80" ry="50" fill="#3E8B4E"/>
+    <rect x="312" y="250" width="16" height="150" fill="#2F6B3B"/>
+    <text x="40" y="120" font-size="22" font-weight="700" fill="#0E1A14">Leaves in light</text>
+    <rect x="60" y="400" width="520" height="22" fill="#1F2A24"/>
+    <text x="60" y="390" font-size="20" font-weight="700" fill="#0E1A14">Opaque cover blocks light</text>
+    <rect x="60" y="422" width="520" height="250" fill="#3B3F3A"/>
+    <rect x="60" y="560" width="520" height="112" fill="#8C7B65"/>
+    <circle cx="90" cy="590" r="6" fill="#6E604E"/><circle cx="140" cy="620" r="7" fill="#6E604E"/>
+    <circle cx="200" cy="600" r="6" fill="#6E604E"/><circle cx="460" cy="630" r="7" fill="#6E604E"/>
+    <circle cx="520" cy="600" r="6" fill="#6E604E"/><circle cx="560" cy="640" r="6" fill="#6E604E"/>
+    <path d="M320 422 C 300 520, 220 560, 150 600" fill="none" stroke="#F2E8D5" stroke-width="5"/>
+    <path d="M320 422 C 340 520, 420 560, 490 600" fill="none" stroke="#F2E8D5" stroke-width="5"/>
+    <ellipse cx="140" cy="608" rx="34" ry="24" fill="#D9B77E" stroke="#7A5A2B" stroke-width="2"/>
+    <ellipse cx="500" cy="608" rx="34" ry="24" fill="#D9B77E" stroke="#7A5A2B" stroke-width="2"/>
+    <path d="M320 430 L 300 660 M320 430 L 330 665 M320 430 L 350 660 M320 430 L 270 655" stroke="#E8E2D2" stroke-width="2" fill="none"/>
+    <text x="80" y="470" font-size="22" font-weight="700" fill="#FFFFFF">Dark root zone</text>
+    <text x="400" y="510" font-size="20" fill="#FFFFFF">Stolons</text>
+    <text x="80" y="540" font-size="20" fill="#FFFFFF">Tubers swell at tips</text>
+    <polygon points="60,672 580,700 580,730 60,702" fill="#2B7DA8"/>
+    <text x="60" y="768" font-size="22" font-weight="700" fill="#0E1A14">Media layer: 2–4 cm</text>
+    <text x="60" y="798" font-size="20" fill="#3F5248">gravel, calcined clay or sphagnum</text>
+    <text x="60" y="846" font-size="22" font-weight="700" fill="#0E1A14">Nutrient film below</text>
+    <text x="60" y="876" font-size="20" fill="#3F5248">tray sloped 3–5°; pH 5.5, EC 1.1</text>
+    <text x="60" y="930" font-size="20" fill="#C2410C">Light on a tuber turns it green.</text>
+    <text x="60" y="962" font-size="20" fill="#C2410C">A dry stolon tip dies back.</text>
+  </g>
+</svg>
