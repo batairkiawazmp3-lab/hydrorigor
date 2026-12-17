@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 840" width="640" height="840" role="img" aria-labelledby="t d">
+  <title id="t">A drip-fed blueberry container: the parts and the numbers</title>
+  <desc id="d">Cross-section of a hydroponic blueberry container. Two drip emitters sit on the substrate surface. A layer of bark mulch covers a peat or coir mix with more than 30 percent air-filled porosity (UF/IFAS HS1476). The pot holds 5 to 7 gallons, 19 to 26 liters (UF/IFAS HS1476). Water drains from holes in the base into a tray: aim for 10 to 25 percent runoff (Nunez 2022; UF/IFAS HS1476). Test the runoff: pH 4.5 to 5.5 and EC below 2.0 dS/m (UF/IFAS HS1476).</desc>
+  <rect width="640" height="840" fill="#F5F7F2"/>
+  <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">A drip-fed blueberry pot</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="86" font-size="20" fill="#3F5248">Substrate in a pot, fed by drip, drained to waste</text>
+    <path d="M240 330 L240 200 M240 260 L190 170 M240 250 L295 165 M240 290 L180 230 M240 285 L305 225" stroke="#6B4F2A" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <ellipse cx="185" cy="165" rx="46" ry="30" fill="#2F7D4F"/>
+    <ellipse cx="240" cy="175" rx="44" ry="32" fill="#3B9160"/>
+    <ellipse cx="298" cy="160" rx="46" ry="30" fill="#2F7D4F"/>
+    <ellipse cx="178" cy="228" rx="38" ry="24" fill="#3B9160"/>
+    <ellipse cx="304" cy="222" rx="38" ry="24" fill="#3B9160"/>
+    <circle cx="205" cy="196" r="8" fill="#3B4C9B"/>
+    <circle cx="219" cy="203" r="8" fill="#3B4C9B"/>
+    <circle cx="278" cy="192" r="8" fill="#3B4C9B"/>
+    <circle cx="290" cy="248" r="8" fill="#3B4C9B"/>
+    <path d="M120 330 L360 330 L335 640 L145 640 Z" fill="#E7DCC8" stroke="#0E1A14" stroke-width="3"/>
+    <path d="M122 330 L358 330 L356 352 L124 352 Z" fill="#8A6A44"/>
+    <path d="M60 300 L400 300" stroke="#1F6FB2" stroke-width="5" fill="none"/>
+    <path d="M170 300 L170 334 M310 300 L310 334" stroke="#1F6FB2" stroke-width="5"/>
+    <circle cx="170" cy="336" r="8" fill="#1F6FB2"/>
+    <circle cx="310" cy="336" r="8" fill="#1F6FB2"/>
+    <path d="M180 640 L180 662 M240 640 L240 668 M300 640 L300 662" stroke="#1F6FB2" stroke-width="4" stroke-dasharray="6 6"/>
+    <path d="M110 672 L370 672 L362 704 L118 704 Z" fill="#CFE3F2" stroke="#0E1A14" stroke-width="2"/>
+    <path d="M318 336 L400 324" stroke="#0E1A14" stroke-width="2"/>
+    <text x="406" y="318" font-size="21" font-weight="700" fill="#1F6FB2">2 drip emitters</text>
+    <path d="M356 342 L400 368" stroke="#0E1A14" stroke-width="2"/>
+    <text x="406" y="376" font-size="21" fill="#0E1A14">Bark mulch</text>
+    <path d="M340 450 L400 450" stroke="#0E1A14" stroke-width="2"/>
+    <text x="406" y="444" font-size="21" font-weight="700" fill="#0E1A14">Peat or coir mix</text>
+    <text x="406" y="472" font-size="20" fill="#3F5248">over 30% air space</text>
+    <path d="M338 560 L400 560" stroke="#0E1A14" stroke-width="2"/>
+    <text x="406" y="554" font-size="21" font-weight="700" fill="#0E1A14">5–7 gal pot</text>
+    <text x="406" y="582" font-size="20" fill="#3F5248">(19–26 L)</text>
+    <path d="M370 688 L400 688" stroke="#0E1A14" stroke-width="2"/>
+    <text x="406" y="682" font-size="21" font-weight="700" fill="#1F6FB2">Runoff 10–25%</text>
+    <text x="406" y="710" font-size="20" fill="#3F5248">of water applied</text>
+    <rect x="20" y="732" width="600" height="92" rx="16" fill="#FFFFFF" stroke="#CFE3D6" stroke-width="2"/>
+    <text x="44" y="770" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#0F6B4F">Test the runoff, not the tank</text>
+    <text x="44" y="804" font-size="21" fill="#0E1A14">pH 4.5–5.5 · EC under 2.0 dS/m</text>
+  </g>
+</svg>
