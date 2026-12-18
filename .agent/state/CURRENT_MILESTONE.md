@@ -276,7 +276,7 @@ the keyword figures before writing; never invent numbers.
 Added 2026-12-18 at the owner's request ("future runs should write the arugula guide next and do more updates
 to existing pages"): item 52 first, then item 53, one page per run.
 
-52. [ ] New guide: hydroponic arugula, proposed route `/crops/hydroponic-arugula/`, plan ID 110. "hydroponic
+52. [x] New guide: hydroponic arugula, published 2026-12-18 at `/crops/hydroponic-arugula/` ("Hydroponic Arugula: pH, EC, Light, Spacing & Regrowth"; plan ID 110; Friday scheduled run; byline HydroRigor Editorial until the owner approves). Was: proposed route `/crops/hydroponic-arugula/`, plan ID 110. "hydroponic
         arugula" (170 / 29, same shortlist data as items 44–51). Add plan row 110 to
         `docs/research/PHASE2_CONTENT_PLAN.md` and raise the manifest test and content validator bounds to 110 in
         the same PR. Cover pH, EC, temperature, light/DLI, spacing, days to harvest, baby vs full leaf,

@@ -225,6 +225,8 @@ export const guidePhotoKeys: Record<string, PhotoKey> = {
   'hydroponic-rosemary': 'test-tube-cuttings',
   // Bok choy growing in a white indoor unit: the crop itself in a home-scale system; no hydroponic bok choy photo of our own yet.
   'hydroponic-bok-choy': 'bok-choy-indoor-unit',
+  // Leafy greens and herbs in white channels under LED lights: the kind of home NFT setup arugula grows in; no arugula photo in the registry yet.
+  'hydroponic-arugula': 'systems-home-nft-lights',
   // A sprouted seed growing roots in a clear glass of water: the same water-only start as garlic greens from a clove; no garlic photo in the registry yet.
   'hydroponic-garlic': 'cutting-in-water',
   // Young plants held up with their roots and plugs exposed, like the plantlets that start most hydroponic potato trials; no photo of a potato plant or tubers in the registry yet.
