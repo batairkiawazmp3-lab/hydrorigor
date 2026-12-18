@@ -273,7 +273,30 @@ the keyword figures before writing; never invent numbers.
 
 51. [x] New guide: hydroponic bok choy, published 2026-12-17 at `/crops/hydroponic-bok-choy/` ("Hydroponic Bok Choy: pH, EC, Spacing, Light & Harvest"; plan ID 109; Thursday afternoon scheduled run, taken from the reserve below because no other item was open; reviewed and approved by the owner the same day, byline Najeeb). "hydroponic bok choy" (170 / 29, same shortlist data). Direct answer: pH 5.5–6.5, EC 1.5–2.0 (Singapore Food Agency 2.0–2.5 shown as a conflict), 64–68 °F, about 6 in apart, baby heads 32–35 days from sowing. Eight new sources (Singapore Food Agency x2, Wageningen 2025 photoperiod trial, UF/IFAS HS1337, University of Guam FPP-07, Ontario OMAFRA, Tennessee W 844-B, SARE Northeast manual); three diagrams.
 
-Reserve for later (same data): hydroponic arugula (170 / 29); bok choy shipped as item 51. Strawberry pH
+Added 2026-12-18 at the owner's request ("future runs should write the arugula guide next and do more updates
+to existing pages"): item 52 first, then item 53, one page per run.
+
+52. [ ] New guide: hydroponic arugula, proposed route `/crops/hydroponic-arugula/`, plan ID 110. "hydroponic
+        arugula" (170 / 29, same shortlist data as items 44–51). Add plan row 110 to
+        `docs/research/PHASE2_CONTENT_PLAN.md` and raise the manifest test and content validator bounds to 110 in
+        the same PR. Cover pH, EC, temperature, light/DLI, spacing, days to harvest, baby vs full leaf,
+        cut-and-come-again regrowth and bolting, from extension or peer-reviewed sources; if a figure is not
+        published for arugula, say so rather than borrowing lettuce numbers unlabeled. Links: bok choy, lettuce,
+        kale, spinach, microgreens, lettuce bolting, tip burn, light schedule, pH and EC chart.
+53. [ ] Strengthening passes on published pages that have never had one, one page per run, in this order
+        (Search Console 2026-12-17 check, Nov 18–Dec 15, impressions at average position):
+        `/crops/hydroponic-tomatoes/` (22 at 53.7; rebuilt 2026-11-10, no pass since),
+        `/problems/hydroponic-nutrient-burn/` (22 at 71.0), `/equipment/hydroponic-water-pumps/` (10 at 57.9),
+        `/systems/ebb-and-flow-hydroponics/` (9 at 66.9), `/equipment/leca-hydroponics/` (8 at 27.1),
+        `/equipment/rockwool-vs-coco-coir/` (7 at 20.1), `/crops/hydroponic-lettuce-systems/` (6 at 23.3).
+        Before each pass, check the latest file in `docs/research/search-console/` and take a page that has
+        moved into positions 8–20 with 30+ impressions first (the standing ranking-work rule). Same pattern as
+        items 38–42: keep the route and title intent, answer the page's matching queries in the first
+        sentence, add sourced sections, a diagram, a source-conflict table where sources disagree, and internal
+        links; no invented figures. Tick each page here as it ships; when the list is done, the next run adds
+        the next never-strengthened pages from the latest check.
+
+Reserve for later: none left from the shortlist (bok choy shipped as item 51; arugula is item 52). Strawberry pH
 ("strawberry ph" 260 / 29, mostly soil intent) belongs in the strawberries guide at item 32's 2027-01-01 check,
 not a new page.
 
