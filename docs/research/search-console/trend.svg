@@ -9,40 +9,41 @@
 <line x1="70" x2="680" y1="256" y2="256" class="grid"/>
 <text x="60" y="263" text-anchor="end" class="axis">0</text>
 <line x1="70" x2="680" y1="156" y2="156" class="grid"/>
-<text x="60" y="163" text-anchor="end" class="axis">20</text>
+<text x="60" y="163" text-anchor="end" class="axis">30</text>
 <line x1="70" x2="680" y1="56" y2="56" class="grid"/>
-<text x="60" y="63" text-anchor="end" class="axis">40</text>
-<polyline points="70,236 84.5,191 113.6,131 128.1,108 142.6,99.5 157.1,100.5 171.7,89.5 186.2,89.5 215.2,82.5 229.8,82 244.3,91.5 273.3,101.5 287.9,105.5 302.4,111 316.9,115.5 331.4,118 346,120 375,114 389.5,112.5 418.6,112.5 447.6,103 462.1,98.5 476.7,91.5 491.2,88.5 505.7,81 563.8,76.5 592.9,79.5 665.5,65 680,57" class="line"/>
-<circle cx="70" cy="236" r="5" class="dot"><title>2026-11-05: 4</title></circle>
-<circle cx="84.5" cy="191" r="5" class="dot"><title>2026-11-06: 13</title></circle>
-<circle cx="113.6" cy="131" r="5" class="dot"><title>2026-11-08: 25</title></circle>
-<circle cx="128.1" cy="108" r="5" class="dot"><title>2026-11-09: 29.6</title></circle>
-<circle cx="142.6" cy="99.5" r="5" class="dot"><title>2026-11-10: 31.3</title></circle>
-<circle cx="157.1" cy="100.5" r="5" class="dot"><title>2026-11-11: 31.1</title></circle>
-<circle cx="171.7" cy="89.5" r="5" class="dot"><title>2026-11-13: 33.3</title></circle>
-<circle cx="186.2" cy="89.5" r="5" class="dot"><title>2026-11-14: 33.3</title></circle>
-<circle cx="215.2" cy="82.5" r="5" class="dot"><title>2026-11-15: 34.7</title></circle>
-<circle cx="229.8" cy="82" r="5" class="dot"><title>2026-11-16: 34.8</title></circle>
-<circle cx="244.3" cy="91.5" r="5" class="dot"><title>2026-11-17: 32.9</title></circle>
-<circle cx="273.3" cy="101.5" r="5" class="dot"><title>2026-11-19: 30.9</title></circle>
-<circle cx="287.9" cy="105.5" r="5" class="dot"><title>2026-11-20: 30.1</title></circle>
-<circle cx="302.4" cy="111" r="5" class="dot"><title>2026-11-21: 29</title></circle>
-<circle cx="316.9" cy="115.5" r="5" class="dot"><title>2026-11-22: 28.1</title></circle>
-<circle cx="331.4" cy="118" r="5" class="dot"><title>2026-11-23: 27.6</title></circle>
-<circle cx="346" cy="120" r="5" class="dot"><title>2026-11-24: 27.2</title></circle>
-<circle cx="375" cy="114" r="5" class="dot"><title>2026-11-26: 28.4</title></circle>
-<circle cx="389.5" cy="112.5" r="5" class="dot"><title>2026-11-27: 28.7</title></circle>
-<circle cx="418.6" cy="112.5" r="5" class="dot"><title>2026-11-29: 28.7</title></circle>
-<circle cx="447.6" cy="103" r="5" class="dot"><title>2026-12-01: 30.6</title></circle>
-<circle cx="462.1" cy="98.5" r="5" class="dot"><title>2026-12-02: 31.5</title></circle>
-<circle cx="476.7" cy="91.5" r="5" class="dot"><title>2026-12-03: 32.9</title></circle>
-<circle cx="491.2" cy="88.5" r="5" class="dot"><title>2026-12-05: 33.5</title></circle>
-<circle cx="505.7" cy="81" r="5" class="dot"><title>2026-12-05: 35</title></circle>
-<circle cx="563.8" cy="76.5" r="5" class="dot"><title>2026-12-09: 35.9</title></circle>
-<circle cx="592.9" cy="79.5" r="5" class="dot"><title>2026-12-11: 35.3</title></circle>
-<circle cx="665.5" cy="65" r="5" class="dot"><title>2026-12-16: 38.2</title></circle>
-<circle cx="680" cy="57" r="5" class="dot"><title>2026-12-17: 39.8</title></circle>
-<text x="680" y="43" text-anchor="end" class="label">39.8</text>
+<text x="60" y="63" text-anchor="end" class="axis">60</text>
+<polyline points="70,242.7 84.2,212.7 112.6,172.7 126.7,157.3 140.9,151.7 155.1,152.3 169.3,145 183.5,145 211.9,140.3 226,140 240.2,146.3 268.6,153 282.8,155.7 297,159.3 311.2,162.3 325.3,164 339.5,165.3 367.9,161.3 382.1,160.3 410.5,160.3 438.8,154 453,151 467.2,146.3 481.4,144.3 495.6,139.3 552.3,136.3 580.7,138.3 651.6,128.7 665.8,123.3 680,121" class="line"/>
+<circle cx="70" cy="242.7" r="5" class="dot"><title>2026-11-05: 4</title></circle>
+<circle cx="84.2" cy="212.7" r="5" class="dot"><title>2026-11-06: 13</title></circle>
+<circle cx="112.6" cy="172.7" r="5" class="dot"><title>2026-11-08: 25</title></circle>
+<circle cx="126.7" cy="157.3" r="5" class="dot"><title>2026-11-09: 29.6</title></circle>
+<circle cx="140.9" cy="151.7" r="5" class="dot"><title>2026-11-10: 31.3</title></circle>
+<circle cx="155.1" cy="152.3" r="5" class="dot"><title>2026-11-11: 31.1</title></circle>
+<circle cx="169.3" cy="145" r="5" class="dot"><title>2026-11-13: 33.3</title></circle>
+<circle cx="183.5" cy="145" r="5" class="dot"><title>2026-11-14: 33.3</title></circle>
+<circle cx="211.9" cy="140.3" r="5" class="dot"><title>2026-11-15: 34.7</title></circle>
+<circle cx="226" cy="140" r="5" class="dot"><title>2026-11-16: 34.8</title></circle>
+<circle cx="240.2" cy="146.3" r="5" class="dot"><title>2026-11-17: 32.9</title></circle>
+<circle cx="268.6" cy="153" r="5" class="dot"><title>2026-11-19: 30.9</title></circle>
+<circle cx="282.8" cy="155.7" r="5" class="dot"><title>2026-11-20: 30.1</title></circle>
+<circle cx="297" cy="159.3" r="5" class="dot"><title>2026-11-21: 29</title></circle>
+<circle cx="311.2" cy="162.3" r="5" class="dot"><title>2026-11-22: 28.1</title></circle>
+<circle cx="325.3" cy="164" r="5" class="dot"><title>2026-11-23: 27.6</title></circle>
+<circle cx="339.5" cy="165.3" r="5" class="dot"><title>2026-11-24: 27.2</title></circle>
+<circle cx="367.9" cy="161.3" r="5" class="dot"><title>2026-11-26: 28.4</title></circle>
+<circle cx="382.1" cy="160.3" r="5" class="dot"><title>2026-11-27: 28.7</title></circle>
+<circle cx="410.5" cy="160.3" r="5" class="dot"><title>2026-11-29: 28.7</title></circle>
+<circle cx="438.8" cy="154" r="5" class="dot"><title>2026-12-01: 30.6</title></circle>
+<circle cx="453" cy="151" r="5" class="dot"><title>2026-12-02: 31.5</title></circle>
+<circle cx="467.2" cy="146.3" r="5" class="dot"><title>2026-12-03: 32.9</title></circle>
+<circle cx="481.4" cy="144.3" r="5" class="dot"><title>2026-12-05: 33.5</title></circle>
+<circle cx="495.6" cy="139.3" r="5" class="dot"><title>2026-12-05: 35</title></circle>
+<circle cx="552.3" cy="136.3" r="5" class="dot"><title>2026-12-09: 35.9</title></circle>
+<circle cx="580.7" cy="138.3" r="5" class="dot"><title>2026-12-11: 35.3</title></circle>
+<circle cx="651.6" cy="128.7" r="5" class="dot"><title>2026-12-16: 38.2</title></circle>
+<circle cx="665.8" cy="123.3" r="5" class="dot"><title>2026-12-17: 39.8</title></circle>
+<circle cx="680" cy="121" r="5" class="dot"><title>2026-12-18: 40.5</title></circle>
+<text x="680" y="107" text-anchor="end" class="label">40.5</text>
 <text x="70" y="322" class="title">Average position (axis flipped: up is better)</text>
 <line x1="70" x2="680" y1="346" y2="346" class="grid"/>
 <text x="60" y="353" text-anchor="end" class="axis">30</text>
@@ -50,45 +51,46 @@
 <text x="60" y="453" text-anchor="end" class="axis">40</text>
 <line x1="70" x2="680" y1="546" y2="546" class="grid"/>
 <text x="60" y="553" text-anchor="end" class="axis">50</text>
-<polyline points="70,530 84.5,349 113.6,349 128.1,376 142.6,399 157.1,405 171.7,398 186.2,401 215.2,421 229.8,425 244.3,424 273.3,421 287.9,414 302.4,413 316.9,414 331.4,413 346,411 375,426 389.5,433 418.6,446 447.6,453 462.1,457 476.7,455 491.2,468 505.7,477 563.8,484 592.9,492 665.5,495 680,497" class="line"/>
+<polyline points="70,530 84.2,349 112.6,349 126.7,376 140.9,399 155.1,405 169.3,398 183.5,401 211.9,421 226,425 240.2,424 268.6,421 282.8,414 297,413 311.2,414 325.3,413 339.5,411 367.9,426 382.1,433 410.5,446 438.8,453 453,457 467.2,455 481.4,468 495.6,477 552.3,484 580.7,492 651.6,495 665.8,497 680,501" class="line"/>
 <circle cx="70" cy="530" r="5" class="dot"><title>2026-11-05: 48.4</title></circle>
-<circle cx="84.5" cy="349" r="5" class="dot"><title>2026-11-06: 30.3</title></circle>
-<circle cx="113.6" cy="349" r="5" class="dot"><title>2026-11-08: 30.3</title></circle>
-<circle cx="128.1" cy="376" r="5" class="dot"><title>2026-11-09: 33</title></circle>
-<circle cx="142.6" cy="399" r="5" class="dot"><title>2026-11-10: 35.3</title></circle>
-<circle cx="157.1" cy="405" r="5" class="dot"><title>2026-11-11: 35.9</title></circle>
-<circle cx="171.7" cy="398" r="5" class="dot"><title>2026-11-13: 35.2</title></circle>
-<circle cx="186.2" cy="401" r="5" class="dot"><title>2026-11-14: 35.5</title></circle>
-<circle cx="215.2" cy="421" r="5" class="dot"><title>2026-11-15: 37.5</title></circle>
-<circle cx="229.8" cy="425" r="5" class="dot"><title>2026-11-16: 37.9</title></circle>
-<circle cx="244.3" cy="424" r="5" class="dot"><title>2026-11-17: 37.8</title></circle>
-<circle cx="273.3" cy="421" r="5" class="dot"><title>2026-11-19: 37.5</title></circle>
-<circle cx="287.9" cy="414" r="5" class="dot"><title>2026-11-20: 36.8</title></circle>
-<circle cx="302.4" cy="413" r="5" class="dot"><title>2026-11-21: 36.7</title></circle>
-<circle cx="316.9" cy="414" r="5" class="dot"><title>2026-11-22: 36.8</title></circle>
-<circle cx="331.4" cy="413" r="5" class="dot"><title>2026-11-23: 36.7</title></circle>
-<circle cx="346" cy="411" r="5" class="dot"><title>2026-11-24: 36.5</title></circle>
-<circle cx="375" cy="426" r="5" class="dot"><title>2026-11-26: 38</title></circle>
-<circle cx="389.5" cy="433" r="5" class="dot"><title>2026-11-27: 38.7</title></circle>
-<circle cx="418.6" cy="446" r="5" class="dot"><title>2026-11-29: 40</title></circle>
-<circle cx="447.6" cy="453" r="5" class="dot"><title>2026-12-01: 40.7</title></circle>
-<circle cx="462.1" cy="457" r="5" class="dot"><title>2026-12-02: 41.1</title></circle>
-<circle cx="476.7" cy="455" r="5" class="dot"><title>2026-12-03: 40.9</title></circle>
-<circle cx="491.2" cy="468" r="5" class="dot"><title>2026-12-05: 42.2</title></circle>
-<circle cx="505.7" cy="477" r="5" class="dot"><title>2026-12-05: 43.1</title></circle>
-<circle cx="563.8" cy="484" r="5" class="dot"><title>2026-12-09: 43.8</title></circle>
-<circle cx="592.9" cy="492" r="5" class="dot"><title>2026-12-11: 44.6</title></circle>
-<circle cx="665.5" cy="495" r="5" class="dot"><title>2026-12-16: 44.9</title></circle>
-<circle cx="680" cy="497" r="5" class="dot"><title>2026-12-17: 45.1</title></circle>
-<text x="680" y="483" text-anchor="end" class="label">45.1</text>
+<circle cx="84.2" cy="349" r="5" class="dot"><title>2026-11-06: 30.3</title></circle>
+<circle cx="112.6" cy="349" r="5" class="dot"><title>2026-11-08: 30.3</title></circle>
+<circle cx="126.7" cy="376" r="5" class="dot"><title>2026-11-09: 33</title></circle>
+<circle cx="140.9" cy="399" r="5" class="dot"><title>2026-11-10: 35.3</title></circle>
+<circle cx="155.1" cy="405" r="5" class="dot"><title>2026-11-11: 35.9</title></circle>
+<circle cx="169.3" cy="398" r="5" class="dot"><title>2026-11-13: 35.2</title></circle>
+<circle cx="183.5" cy="401" r="5" class="dot"><title>2026-11-14: 35.5</title></circle>
+<circle cx="211.9" cy="421" r="5" class="dot"><title>2026-11-15: 37.5</title></circle>
+<circle cx="226" cy="425" r="5" class="dot"><title>2026-11-16: 37.9</title></circle>
+<circle cx="240.2" cy="424" r="5" class="dot"><title>2026-11-17: 37.8</title></circle>
+<circle cx="268.6" cy="421" r="5" class="dot"><title>2026-11-19: 37.5</title></circle>
+<circle cx="282.8" cy="414" r="5" class="dot"><title>2026-11-20: 36.8</title></circle>
+<circle cx="297" cy="413" r="5" class="dot"><title>2026-11-21: 36.7</title></circle>
+<circle cx="311.2" cy="414" r="5" class="dot"><title>2026-11-22: 36.8</title></circle>
+<circle cx="325.3" cy="413" r="5" class="dot"><title>2026-11-23: 36.7</title></circle>
+<circle cx="339.5" cy="411" r="5" class="dot"><title>2026-11-24: 36.5</title></circle>
+<circle cx="367.9" cy="426" r="5" class="dot"><title>2026-11-26: 38</title></circle>
+<circle cx="382.1" cy="433" r="5" class="dot"><title>2026-11-27: 38.7</title></circle>
+<circle cx="410.5" cy="446" r="5" class="dot"><title>2026-11-29: 40</title></circle>
+<circle cx="438.8" cy="453" r="5" class="dot"><title>2026-12-01: 40.7</title></circle>
+<circle cx="453" cy="457" r="5" class="dot"><title>2026-12-02: 41.1</title></circle>
+<circle cx="467.2" cy="455" r="5" class="dot"><title>2026-12-03: 40.9</title></circle>
+<circle cx="481.4" cy="468" r="5" class="dot"><title>2026-12-05: 42.2</title></circle>
+<circle cx="495.6" cy="477" r="5" class="dot"><title>2026-12-05: 43.1</title></circle>
+<circle cx="552.3" cy="484" r="5" class="dot"><title>2026-12-09: 43.8</title></circle>
+<circle cx="580.7" cy="492" r="5" class="dot"><title>2026-12-11: 44.6</title></circle>
+<circle cx="651.6" cy="495" r="5" class="dot"><title>2026-12-16: 44.9</title></circle>
+<circle cx="665.8" cy="497" r="5" class="dot"><title>2026-12-17: 45.1</title></circle>
+<circle cx="680" cy="501" r="5" class="dot"><title>2026-12-18: 45.5</title></circle>
+<text x="680" y="487" text-anchor="end" class="label">45.5</text>
 <text x="70" y="580" text-anchor="middle" class="axis">11-03</text>
-<text x="128.1" y="580" text-anchor="middle" class="axis">11-07</text>
-<text x="186.2" y="580" text-anchor="middle" class="axis">11-11</text>
-<text x="244.3" y="580" text-anchor="middle" class="axis">11-15</text>
-<text x="302.4" y="580" text-anchor="middle" class="axis">11-19</text>
-<text x="418.6" y="580" text-anchor="middle" class="axis">11-27</text>
-<text x="476.7" y="580" text-anchor="middle" class="axis">12-01</text>
-<text x="592.9" y="580" text-anchor="middle" class="axis">12-09</text>
-<text x="680" y="580" text-anchor="middle" class="axis">12-15</text>
+<text x="126.7" y="580" text-anchor="middle" class="axis">11-07</text>
+<text x="183.5" y="580" text-anchor="middle" class="axis">11-11</text>
+<text x="240.2" y="580" text-anchor="middle" class="axis">11-15</text>
+<text x="297" y="580" text-anchor="middle" class="axis">11-19</text>
+<text x="410.5" y="580" text-anchor="middle" class="axis">11-27</text>
+<text x="467.2" y="580" text-anchor="middle" class="axis">12-01</text>
+<text x="580.7" y="580" text-anchor="middle" class="axis">12-09</text>
+<text x="680" y="580" text-anchor="middle" class="axis">12-16</text>
 <text x="360" y="602" text-anchor="middle" class="axis">last data day of each check</text>
 </svg>
