@@ -1,4 +1,4 @@
-# Phase 2+ content plan (plan IDs 26–109)
+# Phase 2+ content plan (plan IDs 26–110)
 
 Extracted on 2026-11-05 from the 100 Article Plan sheet in `docs/reference/HydroRigor_Master_Strategy.xlsx`.
 Use this list for new guides: take the plan ID as the manifest `id`, the proposed route as the
@@ -13,6 +13,7 @@ Stages from the workbook's Publishing Sequence:
 - **101:** added 2026-12-06 at the owner's request (wick hydroponics, queue item 31); not in the workbook.
 - **102–108:** added 2026-12-17 at the owner's request (queue items 44–50, from a keyword shortlist); not in the workbook.
 - **109:** added 2026-12-17 by the afternoon content run from the queue's reserve list (hydroponic bok choy, queue item 51); not in the workbook.
+- **110:** added 2026-12-18 at the owner's request (hydroponic arugula, queue item 52); not in the workbook.
 
 | ID | Stage | Section | Collection | Working title | Primary keyword | Intent | Validation | US volume | Difficulty | Proposed route | Notes |
 | ---: | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
@@ -100,3 +101,4 @@ Stages from the workbook's Publishing Sequence:
 | 107 | Added 2026-12-17 | crops | articles | Hydroponic Garlic: Greens vs Bulbs, pH, Chilling & Harvest | hydroponic garlic | Informational | Owner request (keyword shortlist) | 210 | 30 | `hydroponic-garlic` | Added by owner request, queue item 49; Ubersuggest US 2026-12-17; working title, the guide may refine it |
 | 108 | Added 2026-12-17 | crops | articles | Hydroponic Rosemary: Cuttings, pH, EC, Light & Harvest | hydroponic rosemary | Informational | Owner request (keyword shortlist) | 210 | 13 | `hydroponic-rosemary` | Added by owner request, queue item 50; Ubersuggest US 2026-12-17; working title, the guide may refine it |
 | 109 | Added 2026-12-17 | crops | articles | Hydroponic Bok Choy: pH, EC, Spacing, Light & Harvest | hydroponic bok choy | Informational | Queue reserve (same keyword shortlist) | 170 | 29 | `hydroponic-bok-choy` | Queue item 51, taken by the afternoon content run when the queue was empty; Ubersuggest US figures from the 2026-12-17 shortlist; published 2026-12-17 |
+| 110 | Added 2026-12-18 | crops | articles | Hydroponic Arugula: pH, EC, Light, Spacing & Regrowth | hydroponic arugula | Informational | Owner request (same keyword shortlist) | 170 | 29 | `hydroponic-arugula` | Queue item 52; Ubersuggest US figures from the 2026-12-17 shortlist; published 2026-12-18 |

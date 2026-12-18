@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 940" width="640" height="940" role="img" aria-labelledby="t d">
+  <title id="t">Hydroponic arugula from seed to harvest</title>
+  <desc id="d">Arugula germinates in 1 to 2 days at 70 to 75 degrees Fahrenheit. Baby leaf was harvested 13 days after sowing in two Cornell raft trials. Seedlings for full plants were transplanted at 14 days in a Georgia trial and 3 weeks in an Ohio trial. Full plants were cut about 35 days from sowing in Georgia and about 49 days in Ohio. Cut 2 to 3 centimeters above the base to let plants regrow.</desc>
+  <rect width="640" height="940" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Arugula: seed to harvest</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Days from sowing, hydroponic trials</text>
+    <line x1="60" y1="130" x2="60" y2="860" stroke="#2E8B63" stroke-width="6"/>
+    <circle cx="60" cy="140" r="18" fill="#2E8B63"/>
+    <text x="96" y="134" font-size="24" font-weight="800" fill="#0E1A14">Day 0: sow</text>
+    <text x="96" y="166" font-size="20" fill="#3F5248">Up in 1–2 days at 70–75 °F</text>
+    <circle cx="60" cy="290" r="18" fill="#4FA27D"/>
+    <text x="96" y="284" font-size="24" font-weight="800" fill="#0E1A14">Day 13: baby leaf</text>
+    <text x="96" y="316" font-size="20" fill="#3F5248">Cornell rafts: 3 + 10 days</text>
+    <text x="96" y="346" font-size="20" fill="#3F5248">and 2 + 11 days</text>
+    <circle cx="60" cy="470" r="18" fill="#1F5E7A"/>
+    <text x="96" y="464" font-size="24" font-weight="800" fill="#0E1A14">Days 14–21: transplant</text>
+    <text x="96" y="496" font-size="20" fill="#3F5248">Georgia: day 14</text>
+    <text x="96" y="526" font-size="20" fill="#3F5248">Ohio State: 3 weeks</text>
+    <circle cx="60" cy="650" r="18" fill="#8A6D1F"/>
+    <text x="96" y="644" font-size="24" font-weight="800" fill="#0E1A14">Days 35–49: full plants</text>
+    <text x="96" y="676" font-size="20" fill="#3F5248">Georgia: 14 + 21 days</text>
+    <text x="96" y="706" font-size="20" fill="#3F5248">Ohio State NFT: 3 weeks + 28 days</text>
+    <circle cx="60" cy="840" r="18" fill="#C2533A"/>
+    <text x="96" y="834" font-size="24" font-weight="800" fill="#C2533A">Then: cut and regrow</text>
+    <text x="96" y="866" font-size="20" fill="#3F5248">Cut 2–3 cm (1 in) above the base</text>
+  </g>
+</svg>

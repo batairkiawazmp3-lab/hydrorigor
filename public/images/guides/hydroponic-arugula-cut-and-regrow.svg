@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" width="640" height="860" role="img" aria-labelledby="t d">
+  <title id="t">Cut-and-come-again arugula in a floating system</title>
+  <desc id="d">In a Greek floating-system trial, rocket was cut 2 to 3 centimeters above the plug at about 10 centimeters of leaf. The first cut came at 34 days, the second 22 days later, and cuts three to five every 8 to 10 days. Five cuts gave about the same total leaf mass as three separate crops, with 8 percent more nitrate and 25 percent more phenolics.</desc>
+  <rect width="640" height="860" fill="#F5F7F2"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="20" y="52" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#0E1A14">Cut and regrow</text>
+    <text x="20" y="88" font-size="20" fill="#3F5248">Floating-system trial, Greece (2021)</text>
+    <rect x="20" y="120" width="600" height="150" rx="14" fill="#FFFFFF" stroke="#2E8B63" stroke-width="3"/>
+    <text x="44" y="166" font-size="24" font-weight="800" fill="#0E1A14">1. First cut: day 34</text>
+    <text x="44" y="202" font-size="20" fill="#3F5248">Leaves about 10 cm (4 in) long</text>
+    <text x="44" y="236" font-size="20" fill="#3F5248">Cut 2–3 cm (1 in) above the plug</text>
+    <rect x="20" y="300" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#4FA27D" stroke-width="3"/>
+    <text x="44" y="346" font-size="24" font-weight="800" fill="#0E1A14">2. Second cut: 22 days later</text>
+    <text x="44" y="382" font-size="20" fill="#3F5248">Regrowth from the base</text>
+    <rect x="20" y="450" width="600" height="120" rx="14" fill="#FFFFFF" stroke="#1F5E7A" stroke-width="3"/>
+    <text x="44" y="496" font-size="24" font-weight="800" fill="#0E1A14">3–5. Every 8–10 days</text>
+    <text x="44" y="532" font-size="20" fill="#3F5248">Three more cuts, five in all</text>
+    <rect x="20" y="600" width="600" height="210" rx="14" fill="#E8F1EC"/>
+    <text x="44" y="646" font-size="24" font-weight="800" fill="#0E1A14">Five cuts vs three crops</text>
+    <text x="44" y="686" font-size="20" fill="#3F5248">Total leaf mass: about the same</text>
+    <text x="44" y="722" font-size="20" fill="#3F5248">Nitrate: 8% higher</text>
+    <text x="44" y="758" font-size="20" fill="#3F5248">Phenolics: 25% higher</text>
+  </g>
+</svg>
