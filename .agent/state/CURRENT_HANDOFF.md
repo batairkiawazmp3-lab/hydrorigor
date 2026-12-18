@@ -112,6 +112,10 @@ Updated: 2026-12-18
   2026-11-05 title "Beginner Setup Guide"). `scripts/pinterest-csv.mjs` now adds `?v=<hash of the
   jpg>` to every Media URL, and the not-yet-uploaded files (2026-12-28 onward) were rewritten with
   it, so Pinterest fetches the current picture whenever a pin image changes.
+- Pins dated 2026-12-28 to 2027-01-16 (21 rows, microgreens through EC too low, with the `?v=`
+  Media URLs): uploaded by Claude in the owner's Chrome on 2026-12-18 at his request as one combined
+  file; Pinterest reported "Upload successful". Do not upload those files again. Next batch starts
+  with the files dated 2027-01-17 (algae) and needs the owner's go-ahead.
 - Search Console: `sitemap-index.xml` resubmitted on 2026-12-04 (Google: "Sitemap submitted
   successfully"; last read before that 2026-11-24, 80 discovered pages).
 - Author profiles: send real LinkedIn / organisation URLs to add as `sameAs` in `src/data/authors.ts`.
