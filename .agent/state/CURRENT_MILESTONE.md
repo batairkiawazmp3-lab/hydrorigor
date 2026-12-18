@@ -295,8 +295,71 @@ to existing pages"): item 52 first, then item 53, one page per run.
         sentence, add sourced sections, a diagram, a source-conflict table where sources disagree, and internal
         links; no invented figures. Tick each page here as it ships; when the list is done, the next run adds
         the next never-strengthened pages from the latest check.
+        From 2026-12-18 these passes take turns with the new guides in items 54–68: after item 52, one new
+        guide, then one page from this list, then the next new guide, and so on.
 
-Reserve for later: none left from the shortlist (bok choy shipped as item 51; arugula is item 52). Strawberry pH
+Added 2026-12-18, approved by the owner ("Add all 15"), from a search-data shortlist (Ubersuggest, US, 2026-12-18, volume / SEO difficulty).
+Take these in order after item 52, taking turns with item 53's page passes (one new guide, then one pass).
+Each guide's PR adds its plan row (IDs 111–125 in this order) to `docs/research/PHASE2_CONTENT_PLAN.md` and
+raises the manifest test and content validator bounds to that ID. Same rules as items 44–52: extension or
+peer-reviewed sources, say so when a figure is not published for the crop rather than borrowing another crop's
+numbers unlabeled, and add internal links both ways.
+
+54. [ ] New guide: how to use rockwool cubes, proposed route `/equipment/rockwool-cubes/`, plan ID 111.
+        "rockwool cubes" (1,900 / 13), "hydroponics rockwool cubes" (480 / 31), "growing in rockwool cubes" (170
+        / 23), "how to use rockwool cubes" (70 / 25), "rockwool cubes for seeds" (70 / 24), "mold on rockwool
+        cubes" (50 / 17). Cover cube sizes, soaking and pH conditioning, seeding depth, watering, transplanting
+        into net pots, mold, and reuse; link to and from `/equipment/rockwool-vs-coco-coir/` (which keeps the
+        media comparison) so the two pages do not compete.
+55. [ ] New guide: aquaponics vs hydroponics, proposed route `/systems/aquaponics-vs-hydroponics/`, plan ID 112.
+        "aquaponics vs hydroponics" (1,600 / 37), "aquaponics vs hydroponics vs aeroponics" (170 / 20). Compare
+        yields, nutrient control, start-up time, cost, upkeep and food safety from extension or peer-reviewed
+        sources; link to the aeroponics comparison.
+56. [ ] New guide: starting seeds for hydroponics, proposed route `/systems/hydroponic-seed-starting/`, plan ID
+        113. "hydroponic seed starting" (720 / 30), "germinating seeds for hydroponics" (110 / 37), "hydroponic
+        seed starting system" (70 / 27). Cover starter media, germination temperature, light, when to start
+        feeding, and when to transplant; link to rockwool cubes, seedlings dying and lettuce seeds.
+57. [ ] New guide: fruits you can grow hydroponically, proposed route `/crops/hydroponic-fruits/`, plan ID 114.
+        "hydroponic fruit" (260 / 24), "hydroponic fruits" (210 / 13), "list of hydroponic fruits and
+        vegetables" (90 / 15). A list with the system, space and light each fruit needs; link to strawberries,
+        tomatoes, peppers, cucumbers, blueberries and watermelon.
+58. [ ] New guide: hydroponic carrots, proposed route `/crops/hydroponic-carrots/`, plan ID 115. "hydroponic
+        carrots" (320 / 29), "growing hydroponic carrots" (40 / 29), "how to grow hydroponic carrots" (30 / 18).
+        Cover media depth, short-rooted varieties, pH, EC and days to harvest.
+59. [ ] New guide: hydroponic watercress, proposed route `/crops/hydroponic-watercress/`, plan ID 116.
+        "hydroponic watercress" (320 / 31; figure from the 2026-12-17 shortlist data). Cover pH, EC, water
+        temperature, light, spacing and cut-and-come-again harvest.
+60. [ ] New guide: hydroponic broccoli, proposed route `/crops/hydroponic-broccoli/`, plan ID 117. "hydroponic
+        broccoli" (170 / 30), "hydroponic broccoli seeds" (70 / 23). Cover heading vs microgreens, pH, EC,
+        spacing, temperature and days to harvest.
+61. [ ] New guide: hydroponic watermelon, proposed route `/crops/hydroponic-watermelon/`, plan ID 118.
+        "hydroponic watermelon" (170 / 31). Cover system (Dutch buckets or other media beds), pollination,
+        support, pH, EC and realistic indoor limits.
+62. [ ] New guide: hydroponic corn, proposed route `/crops/hydroponic-corn/`, plan ID 119. "hydroponic corn"
+        (140 / 20). Cover whether it is worth growing indoors, system, pollination, pH, EC and space.
+63. [ ] New guide: are hydroponic vegetables as nutritious?, proposed route
+        `/systems/are-hydroponic-vegetables-nutritious/`, plan ID 120. "are hydroponic vegetables as nutritious"
+        (50 / 26), "are hydroponic vegetables healthy" (40 / 18), "do hydroponic vegetables taste different" (40
+        / 11), "do hydroponic vegetables have less nutrients" (30 / 28). Answer from peer-reviewed comparisons
+        of hydroponic and soil-grown crops; show where studies disagree.
+64. [ ] New guide: hydroponic cabbage, proposed route `/crops/hydroponic-cabbage/`, plan ID 121. "hydroponic
+        cabbage" (110 / 23), "hydroponic cabbage growing" (30 / 15). Cover pH, EC, spacing, temperature and days
+        to harvest; link to bok choy and kale.
+65. [ ] New guide: hydroponic dill, proposed route `/crops/hydroponic-dill/`, plan ID 122. "hydroponic dill"
+        (110 / 20), "hydroponic dill seeds" (70 / 22). Cover pH, EC, light, bolting and harvest; link to the
+        herbs guide.
+66. [ ] New guide: hydroponic onions, proposed route `/crops/hydroponic-onions/`, plan ID 123. "hydroponic
+        onions" (110 / 19), "hydroponic onions growing" (40 / 24). Bulb onions; link to green onions and keep
+        that page for scallions.
+67. [ ] New guide: hydroponic radishes, proposed route `/crops/hydroponic-radishes/`, plan ID 124. "hydroponic
+        radishes" (110 / 26; figure from the 2026-12-17 shortlist data). Cover media depth, pH, EC and days to
+        harvest.
+68. [ ] New guide: hydroponic celery, proposed route `/crops/hydroponic-celery/`, plan ID 125. "hydroponic
+        celery" (110 / 25; figure from the 2026-12-17 shortlist data). Cover pH, EC, temperature, blanching and
+        days to harvest.
+
+Reserve for later: none left from the 2026-12-17 shortlist (bok choy shipped as item 51; arugula is item 52; watercress,
+radishes and celery are items 59, 67 and 68). Strawberry pH
 ("strawberry ph" 260 / 29, mostly soil intent) belongs in the strawberries guide at item 32's 2027-01-01 check,
 not a new page.
 
