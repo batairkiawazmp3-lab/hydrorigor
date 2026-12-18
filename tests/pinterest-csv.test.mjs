@@ -11,7 +11,7 @@ test('Pinterest rows follow the bulk-upload rules and point at real pin images',
     assert.ok(row.Description.length <= 500, row.Title);
     assert.ok(row['Pinterest board'], row.Title);
     assert.equal(row.Thumbnail, '');
-    assert.match(row['Media URL'], /^https:\/\/hydrorigor\.com\/pins\/[a-z0-9-]+\.jpg$/u);
+    assert.match(row['Media URL'], /^https:\/\/hydrorigor\.com\/pins\/[a-z0-9-]+\.jpg\?v=[0-9a-f]{10}$/u, 'versioned so Pinterest fetches the current picture');
     assert.ok(existsSync(`public${new URL(row['Media URL']).pathname}`), row['Media URL']);
     assert.match(row.Link, /^https:\/\/hydrorigor\.com\/[a-z-]+\/[a-z0-9-]+\/\?utm_source=pinterest&utm_medium=social&utm_campaign=guide-pins$/u);
     assert.match(row['Publish date'], /^\d{4}-\d{2}-\d{2}$/u);

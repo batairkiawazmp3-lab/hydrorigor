@@ -104,6 +104,14 @@ Updated: 2026-12-18
   owner's Chrome on 2026-12-04 at his request; Pinterest reported "Upload successful". Do not upload
   those files again. Next batch (files dated 2026-12-28 onward, starting with microgreens) needs the
   owner's Chrome open and his go-ahead; do not upload from a scheduled run.
+- Pinterest check 2026-12-18 (public board pages, signed out): the bulk uploads do publish. The
+  Hydroponic Nutrients & pH board shows the 2026-12-02 to 2026-12-10 Pins in date order. Pinterest's
+  "Success! ... 0 Pins were created" email counts only Pins posted at once, not Pins scheduled for
+  later dates, so 0 is normal for a future-dated file. Found instead: a Pin whose Media URL Pinterest
+  had already fetched shows the picture it fetched first (the 2026-12-10 Masterblend Pin shows the
+  2026-11-05 title "Beginner Setup Guide"). `scripts/pinterest-csv.mjs` now adds `?v=<hash of the
+  jpg>` to every Media URL, and the not-yet-uploaded files (2026-12-28 onward) were rewritten with
+  it, so Pinterest fetches the current picture whenever a pin image changes.
 - Search Console: `sitemap-index.xml` resubmitted on 2026-12-04 (Google: "Sitemap submitted
   successfully"; last read before that 2026-11-24, 80 discovered pages).
 - Author profiles: send real LinkedIn / organisation URLs to add as `sameAs` in `src/data/authors.ts`.
