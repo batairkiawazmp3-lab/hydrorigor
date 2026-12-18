@@ -15,10 +15,21 @@
  * Only guides of 1,500+ words are included: short launch guides get a Pin once rebuilt (--only).
  */
 import { readFileSync, readdirSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { contentItems, getContentPath } from '../src/data/content-manifest.ts';
 import { absoluteUrl } from '../src/lib/site.ts';
+
+/**
+ * Pinterest keeps the picture it first fetched for an address and reuses it for every later Pin
+ * with that address, so a guide re-pinned after a retitle showed its old title. A short hash of
+ * the file in the address makes Pinterest fetch the current picture whenever the image changes.
+ */
+export function pinMediaUrl(media) {
+  const hash = createHash('sha256').update(readFileSync(`public${media}`)).digest('hex').slice(0, 10);
+  return `${absoluteUrl(media)}?v=${hash}`;
+}
 
 export const HEADER = ['Title', 'Media URL', 'Pinterest board', 'Thumbnail', 'Description', 'Link', 'Publish date', 'Keywords'];
 export const MIN_WORDS = 1500;
@@ -81,7 +92,7 @@ export function pinRows({ start, perDay = 1, only } = {}) {
     const keywords = [...new Set([item.primaryTopic, 'hydroponics', 'indoor gardening', keyword])].join(', ');
     return {
       Title: item.title,
-      'Media URL': absoluteUrl(media),
+      'Media URL': pinMediaUrl(media),
       'Pinterest board': board,
       Thumbnail: '',
       Description: `${description} Free guide from HydroRigor, with figures from university and extension research.`,
