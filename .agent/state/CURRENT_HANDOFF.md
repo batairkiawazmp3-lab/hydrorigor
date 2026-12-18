@@ -1,6 +1,6 @@
 # Current Handoff
 
-Updated: 2026-12-17
+Updated: 2026-12-18
 
 ## State
 
@@ -220,4 +220,7 @@ and approves, switch its byline to `Najeeb`.
 ## Next agent instruction
 
 Follow `CLAUDE.md`: take the first open item in `.agent/state/CURRENT_MILESTONE.md`,
-one pull request per item.
+one pull request per item. Owner decision (2026-12-18): write the arugula guide next (queue item 52), then
+strengthening passes on published pages that have never had one (queue item 53, one page per run, in the
+listed order). This answers the open question under "Content queue" about whether runs should pause, take
+strengthening passes or start new topics.
