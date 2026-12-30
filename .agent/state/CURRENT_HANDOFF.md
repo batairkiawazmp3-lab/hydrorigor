@@ -1,6 +1,6 @@
 # Current Handoff
 
-Updated: 2026-12-18
+Updated: 2026-12-30
 
 ## State
 
@@ -208,7 +208,11 @@ Updated: 2026-12-18
 - `/crops/best-hydroponic-plants-for-beginners/` — "Best Hydroponic Plants for Beginners: 8 Easy Crops & Targets" (new guide, plan ID 55, 2026-11-29, PR #144); byline switched to Najeeb on 2026-11-29 after the owner approved it in conversation. Photo reuses `bok-choy-indoor-unit`; Pinterest row `docs/marketing/pinterest/pins-beginner-plants-2027-01-08.csv` still to upload by Jan 8. A link to it from `/best/hydroponic-systems-for-beginners/` is still proposed, not made.
 - `/problems/hydroponic-ph-too-low/` — "Hydroponic pH Too Low: Causes, Fixes & How to Raise It" (new guide, plan ID 82, 2026-11-30, PR #147); byline switched to Najeeb on 2026-11-30 after the owner approved it in conversation. Photo reuses `beaker-measure`; Pinterest row `docs/marketing/pinterest/pins-ph-too-low-2027-01-10.csv` still to upload by Jan 10.
 
-## Awaiting owner review
+## Owner-approved bylines (2026-12-30)
+
+PR #232 holds these bylines but is not merged: CI blocks on two new high advisories in `domutils` (GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr), pulled in by Astro's build-time svgo chain. The only automatic fix downgrades Astro to 5.x, so the owner chose to wait for an upstream fix. Each run: recheck `npm audit --omit=dev`; once it passes, rebase #232 and merge.
+
+Najeeb approved the guides below on 2026-12-30; each now carries his byline. The notes under each entry are from when it was published.
 
 Guides published by automated runs under `HydroRigor Editorial`. When Najeeb has read one
 and approves, switch its byline to `Najeeb`.
